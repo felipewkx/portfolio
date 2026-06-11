@@ -1,0 +1,232 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ═══════════════════════════════════════════════════════════════════
+   DESIGN TOKENS — LUXURY BRIGHT MODE ONLY
+   Pearl white / soft ivory base, warm + champagne gold accents
+   ═══════════════════════════════════════════════════════════════════ */
+@layer base {
+  :root {
+    --background: 40 33% 97%;
+    --foreground: 30 12% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 30 12% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 12% 16%;
+    --primary: 38 64% 52%;
+    --primary-foreground: 40 40% 98%;
+    --secondary: 36 30% 92%;
+    --secondary-foreground: 30 12% 20%;
+    --muted: 38 24% 94%;
+    --muted-foreground: 30 8% 44%;
+    --accent: 42 70% 58%;
+    --accent-foreground: 30 20% 16%;
+    --destructive: 0 70% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 38 22% 88%;
+    --input: 38 22% 88%;
+    --ring: 38 64% 52%;
+    --radius: 1rem;
+    --font-heading: "Poppins", ui-sans-serif, system-ui, sans-serif;
+    --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+    /* Gold palette */
+    --gold: 38 64% 52%;
+    --gold-soft: 42 70% 64%;
+    --champagne: 40 50% 80%;
+    --pearl: 40 33% 97%;
+    --ivory: 42 40% 95%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply text-foreground font-body antialiased;
+    background:
+      radial-gradient(
+        ellipse 80% 50% at 50% -10%,
+        hsl(42 70% 90% / 0.6),
+        transparent 60%
+      ),
+      radial-gradient(
+        ellipse 60% 40% at 90% 20%,
+        hsl(38 60% 88% / 0.5),
+        transparent 55%
+      ),
+      radial-gradient(
+        ellipse 50% 40% at 5% 70%,
+        hsl(40 50% 90% / 0.45),
+        transparent 55%
+      ),
+      hsl(var(--background));
+    background-attachment: fixed;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   CRYSTAL GLASS UTILITIES
+   ═══════════════════════════════════════════════════════════════════ */
+.glass-panel {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.72),
+    rgba(255, 255, 255, 0.42)
+  );
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 8px 32px rgba(180, 140, 70, 0.12),
+    0 2px 8px rgba(120, 90, 40, 0.06);
+}
+
+.glass-strong {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.86),
+    rgba(255, 252, 245, 0.66)
+  );
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.95) inset,
+    0 10px 40px rgba(180, 140, 70, 0.14);
+}
+
+.gold-border {
+  border: 1px solid hsl(var(--gold) / 0.35);
+}
+
+.gold-glow {
+  box-shadow:
+    0 0 0 1px hsl(var(--gold) / 0.25),
+    0 8px 36px hsl(var(--gold) / 0.18);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(
+    100deg,
+    hsl(36 50% 42%),
+    hsl(42 75% 55%),
+    hsl(38 60% 46%)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   FLOATING + SHIMMER MOTION
+   ═══════════════════════════════════════════════════════════════════ */
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(-0.4deg);
+  }
+}
+@keyframes float-medium {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes gold-shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+@keyframes soft-glow {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 7s ease-in-out infinite;
+}
+.animate-float-medium {
+  animation: float-medium 5s ease-in-out infinite;
+}
+.animate-soft-glow {
+  animation: soft-glow 5s ease-in-out infinite;
+}
+
+.shimmer-line {
+  background: linear-gradient(
+    100deg,
+    transparent 20%,
+    hsl(42 80% 75% / 0.7) 50%,
+    transparent 80%
+  );
+  background-size: 200% 100%;
+  animation: gold-shimmer 4s linear infinite;
+}
+
+/* Native details/summary luxury styling */
+.resume-item summary {
+  list-style: none;
+  cursor: pointer;
+}
+.resume-item summary::-webkit-details-marker {
+  display: none;
+}
+.resume-item[open] .resume-chevron {
+  transform: rotate(180deg);
+}
+.resume-item summary:focus-visible {
+  outline: 2px solid hsl(var(--gold) / 0.6);
+  outline-offset: 4px;
+  border-radius: 0.75rem;
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   SCROLLBAR
+   ═══════════════════════════════════════════════════════════════════ */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(40 30% 94%);
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(38 45% 72%);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(38 55% 62%);
+}
+
+::selection {
+  background: hsl(var(--gold) / 0.25);
+  color: hsl(30 20% 16%);
+}
