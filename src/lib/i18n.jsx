@@ -1,6 +1,6 @@
-import React, { createContext, useContext, useEffect, useState } from "react"
+import React, { createContext, useContext, useEffect, useState } from "react";
 
-const STORAGE_KEY = "fw-portfolio-lang"
+const STORAGE_KEY = "fw-portfolio-lang";
 
 const translations = {
   en: {
@@ -12,20 +12,20 @@ const translations = {
     },
     hero: {
       eyebrow: "AI · System Development · Audiovisual",
-      titleA: "Systems built",
-      titleB: "where logic meets",
-      titleC: "creative aesthetics",
-      lead: "I'm Felipe Walker — a Systems Developer bridging the gap between AI, Vibe Coding and UX/UI Design. With a background in audiovisual production, I combine creative aesthetics with robust logic to build high-performance, scalable and visually engaging digital solutions.",
-      ctaPrimary: "View Selected Work",
+      titleA: "Code engineering.",
+      titleB: "",
+      titleC: "Art sensitivity.",
+      lead: "Combining Software Development, Artificial Intelligence and Audiovisual to build high-quality digital products. The code and visual design work together to deliver fast, fluid, and visually striking applications.",
+      ctaPrimary: "View Featured Work",
       ctaSecondary: "Get in Touch",
-      stat1: "Core disciplines",
-      stat2: "Projects shipped",
-      stat3: "Built client-side",
+      stat1: "Degrees & Certifications",
+      stat2: "Years of Experience",
+      stat3: "Satisfied Clients",
     },
     summary: {
-      eyebrow: "Professional Summary",
-      title: "Bridging AI, code and creative design",
-      body: "I'm a Systems Developer working at the intersection of Artificial Intelligence, Vibe Coding and UX/UI Design. My audiovisual background shapes how I approach every product — pairing a strong visual sensibility with robust engineering to deliver solutions that are fast, scalable and genuinely engaging.",
+      eyebrow: "Felipe Walker",
+      title: "About Me",
+      body: "Hybrid professional with over 10 years of experience connecting Audiovisual and Technology, focused on multiplatform content, Front-End development, and UX/UI. With a background in AI (UFMS), Audiovisual (Ulbra), and Systems Dev (SENAC), I use advanced prompt engineering to optimize code and automate editing workflows. As a Content Strategist and Multimedia Manager, I unify visual narrative, technology, and branding to deliver functional products and high-impact campaigns for your brand.",
       point1Title: "AI & System Development",
       point1Body:
         "Building scalable, high-performance systems powered by modern AI and clean architecture.",
@@ -38,8 +38,9 @@ const translations = {
     },
     skills: {
       eyebrow: "Skills & Expertise",
-      title: "Where AI, code and design converge",
-      subtitle: "Explore each discipline — every section expands in place.",
+      title: "Professional Summary",
+      subtitle:
+        "Hybrid professional with over 10 years of experience connecting Audiovisual and Technology, focused on multiplatform content, Front-End development, and UX/UI. With a background in AI (UFMS), Audiovisual (Ulbra), and Systems Dev (SENAC), I utilize advanced prompt engineering to optimize code and automate editing workflows. As a Content Strategist and Multimedia Manager, I unify visual storytelling, technology, and branding to deliver functional products and high-impact campaigns for your brand.",
     },
     projects: {
       eyebrow: "Featured Work",
@@ -72,20 +73,20 @@ const translations = {
     },
     hero: {
       eyebrow: "IA · Desenvolvimento de Sistemas · Audiovisual",
-      titleA: "Sistemas onde a",
-      titleB: "lógica encontra a",
-      titleC: "estética criativa",
-      lead: "Sou Felipe Walker — Desenvolvedor de Sistemas conectando IA, Vibe Coding e Design UX/UI. Com formação em produção audiovisual, uno estética criativa e lógica robusta para construir soluções digitais de alta performance, escaláveis e visualmente envolventes.",
-      ctaPrimary: "Ver Projetos",
+      titleA: "Engenharia dos códigos.",
+      titleB: "",
+      titleC: "Sensibilidade da arte.",
+      lead: "Combinando Desenvolvimento de Sistemas, Inteligência Artificial e Audiovisual para construir produtos digitais de alta qualidade. O código e o design visual trabalham juntos para entregar aplicações rápidas, fluidas e visualmente marcantes.",
+      ctaPrimary: "Ver Projetos Destacados",
       ctaSecondary: "Entrar em Contato",
-      stat1: "Áreas de atuação",
-      stat2: "Projetos entregues",
-      stat3: "Feito client-side",
+      stat1: "Diplomas e Certificações",
+      stat2: "Anos de Experiência",
+      stat3: "Clientes Satisfeitos",
     },
     summary: {
-      eyebrow: "Resumo Profissional",
-      title: "Conectando IA, código e design criativo",
-      body: "Sou Desenvolvedor de Sistemas atuando na interseção entre Inteligência Artificial, Vibe Coding e Design UX/UI. Minha formação audiovisual molda como abordo cada produto — unindo forte sensibilidade visual a uma engenharia robusta para entregar soluções rápidas, escaláveis e realmente envolventes.",
+      eyebrow: "Felipe Walker",
+      title: "Sobre Mim",
+      body: "Meu gosto por artes e tecnologia nasceu logo cedo: dividindo o tempo entre maratonar filmes, mexer no computador, escrever roteiros e divagar sobre os mistérios do universo. Essa veia criativa se reflete até hoje no meu gosto por programação, games, e pela cultura nostálgica dos anos 90 e 2000. Como cinéfilo, acredito que a arte e a tecnologia andam de mãos dadas, pois sempre ditaram o ritmo da minha vida pessoal e profissional.",
       point1Title: "IA & Desenvolvimento",
       point1Body:
         "Construção de sistemas escaláveis e de alta performance com IA moderna e arquitetura limpa.",
@@ -98,9 +99,9 @@ const translations = {
     },
     skills: {
       eyebrow: "Habilidades & Especialidades",
-      title: "Onde IA, código e design se encontram",
+      title: "Resumo Profissional",
       subtitle:
-        "Explore cada disciplina — cada seção expande na própria página.",
+        "Profissional híbrido com mais de 10 anos de experiência conectando Audiovisual e Tecnologia, focado em conteúdo multiplataforma, desenvolvimento Front-End e UX/UI. Com formação em IA (UFMS), Audiovisual (Ulbra) e Dev de Sistemas (SENAC), utilizo engenharia de prompts avançada para otimizar códigos e automatizar fluxos de edição. Como Estrategista de Conteúdo e Gestor Multimídia, unifico narrativa visual, tecnologia e branding para entregar produtos funcionais e campanhas de alto impacto para sua marca.",
     },
     projects: {
       eyebrow: "Trabalhos em Destaque",
@@ -124,39 +125,39 @@ const translations = {
       social: "Conecte-se",
     },
   },
-}
+};
 
-const I18nContext = createContext(null)
+const I18nContext = createContext(null);
 
 export function I18nProvider({ children }) {
-  const [lang, setLang] = useState("en")
+  const [lang, setLang] = useState("en");
 
   useEffect(() => {
     const saved =
-      typeof window !== "undefined" ? localStorage.getItem(STORAGE_KEY) : null
+      typeof window !== "undefined" ? localStorage.getItem(STORAGE_KEY) : null;
     if (saved === "en" || saved === "pt") {
-      setLang(saved)
+      setLang(saved);
     }
-  }, [])
+  }, []);
 
   const changeLang = (next) => {
-    setLang(next)
+    setLang(next);
     if (typeof window !== "undefined") {
-      localStorage.setItem(STORAGE_KEY, next)
+      localStorage.setItem(STORAGE_KEY, next);
     }
-  }
+  };
 
-  const t = translations[lang]
+  const t = translations[lang];
 
   return (
     <I18nContext.Provider value={{ lang, setLang: changeLang, t }}>
       {children}
     </I18nContext.Provider>
-  )
+  );
 }
 
 export function useI18n() {
-  const ctx = useContext(I18nContext)
-  if (!ctx) throw new Error("useI18n must be used within I18nProvider")
-  return ctx
+  const ctx = useContext(I18nContext);
+  if (!ctx) throw new Error("useI18n must be used within I18nProvider");
+  return ctx;
 }

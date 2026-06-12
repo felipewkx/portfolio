@@ -1,27 +1,27 @@
-import { useEffect, useState } from "react"
-import { motion, AnimatePresence } from "framer-motion"
-import { Menu, X } from "lucide-react"
-import { useI18n } from "@/lib/i18n"
-import LanguageSwitcher from "@/components/portfolio/LanguageSwitcher"
+import { useEffect, useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { Menu, X } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
+import LanguageSwitcher from "@/components/portfolio/LanguageSwitcher";
 
 export default function Header() {
-  const { t } = useI18n()
-  const [scrolled, setScrolled] = useState(false)
-  const [open, setOpen] = useState(false)
+  const { t } = useI18n();
+  const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24)
-    onScroll()
-    window.addEventListener("scroll", onScroll, { passive: true })
-    return () => window.removeEventListener("scroll", onScroll)
-  }, [])
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const links = [
     { href: "#about", label: t.nav.summary },
     { href: "#expertise", label: t.nav.skills },
     { href: "#work", label: t.nav.projects },
     { href: "#contact", label: t.nav.contact },
-  ]
+  ];
 
   return (
     <motion.header
@@ -37,8 +37,9 @@ export default function Header() {
       >
         <a href="#top" className="flex items-center gap-2.5">
           <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(42_75%_62%)] to-[hsl(36_58%_46%)] font-heading text-lg font-bold text-white shadow-[0_4px_14px_hsl(38_64%_52%/0.45)]">
-            F
+            ⭐
           </span>
+
           <span className="font-heading text-lg font-semibold tracking-tight">
             Felipe Walker
           </span>
@@ -93,5 +94,5 @@ export default function Header() {
         )}
       </AnimatePresence>
     </motion.header>
-  )
+  );
 }

@@ -1,15 +1,15 @@
-import { motion } from "framer-motion"
-import { ArrowDown, Sparkles } from "lucide-react"
-import { useI18n } from "@/lib/i18n"
+import { motion } from "framer-motion";
+import { ArrowDown, Sparkles } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
 
 export default function Hero() {
-  const { t } = useI18n()
+  const { t } = useI18n();
 
   const stats = [
-    { value: "3", label: t.hero.stat1 },
+    { value: "3+", label: t.hero.stat1 },
     { value: "10+", label: t.hero.stat2 },
     { value: "100%", label: t.hero.stat3 },
-  ]
+  ];
 
   return (
     <section
@@ -28,7 +28,7 @@ export default function Hero() {
           {t.hero.eyebrow}
         </span>
 
-        <h1 className="mt-6 text-balance font-heading text-5xl font-semibold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
+        <h1 className="mt-6 text-balance font-heading text-4xl font-semibold leading-[1.05] tracking-tight">
           {t.hero.titleA}
           <br />
           {t.hero.titleB}{" "}
@@ -122,5 +122,5 @@ export default function Hero() {
         </div>
       </motion.div>
     </section>
-  )
+  );
 }

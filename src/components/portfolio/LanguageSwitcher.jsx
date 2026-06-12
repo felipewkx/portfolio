@@ -1,12 +1,12 @@
-import { useI18n } from "@/lib/i18n"
+import { useI18n } from "@/lib/i18n";
 
 export default function LanguageSwitcher() {
-  const { lang, setLang } = useI18n()
+  const { lang, setLang } = useI18n();
 
   const options = [
     { code: "en", label: "EN" },
-    { code: "pt", label: "PT" },
-  ]
+    { code: "pt", label: "BR" },
+  ];
 
   return (
     <div
@@ -15,7 +15,7 @@ export default function LanguageSwitcher() {
       aria-label="Language selector"
     >
       {options.map((opt) => {
-        const active = lang === opt.code
+        const active = lang === opt.code;
         return (
           <button
             key={opt.code}
@@ -30,8 +30,8 @@ export default function LanguageSwitcher() {
           >
             {opt.label}
           </button>
-        )
+        );
       })}
     </div>
-  )
+  );
 }
