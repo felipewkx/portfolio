@@ -44,13 +44,13 @@ const translations = {
     },
     projects: {
       eyebrow: "Featured Work",
-      title: "Selected projects",
-      subtitle: "A curated selection of products shaped end-to-end.",
-      viewLabel: "View case",
+      title: "Main Projects",
+      subtitle: "A selection of highlights.",
+      viewLabel: "Access",
     },
     contact: {
       eyebrow: "Let's Talk",
-      title: "Let's build something exceptional",
+      title: "Contact",
       body: "Available for select projects and collaborations. Reach out and let's create something memorable together.",
       cta: "Send a message",
       email: "Email",
@@ -58,7 +58,7 @@ const translations = {
       locationValue: "Brazil · Remote",
     },
     footer: {
-      tagline: "Premium technology, crafted with intention.",
+      tagline: "Creative Spirit. Trusted Results.",
       rights: "All rights reserved.",
       nav: "Navigation",
       social: "Connect",
@@ -105,12 +105,12 @@ const translations = {
     },
     projects: {
       eyebrow: "Trabalhos em Destaque",
-      title: "Projetos selecionados",
-      subtitle: "Uma seleção curada de produtos moldados do início ao fim.",
-      viewLabel: "Ver case",
+      title: "Projetos Principais",
+      subtitle: "Uma seleção de highlights.",
+      viewLabel: "Acessar",
     },
     contact: {
-      eyebrow: "Vamos Conversar",
+      eyebrow: "Contato",
       title: "Vamos construir algo excepcional",
       body: "Disponível para projetos e colaborações selecionadas. Entre em contato e vamos criar algo memorável juntos.",
       cta: "Enviar mensagem",
@@ -119,7 +119,7 @@ const translations = {
       locationValue: "Brasil · Remoto",
     },
     footer: {
-      tagline: "Tecnologia premium, criada com intenção.",
+      tagline: "Espírito Criativo. Resultados Confiáveis.",
       rights: "Todos os direitos reservados.",
       nav: "Navegação",
       social: "Conecte-se",
