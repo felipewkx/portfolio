@@ -1,16 +1,16 @@
-import { Github, Linkedin, Instagram } from "lucide-react"
-import { useI18n } from "@/lib/i18n"
+import { Github, Linkedin, Instagram } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
 
 export default function Footer() {
-  const { t } = useI18n()
-  const year = new Date().getFullYear()
+  const { t } = useI18n();
+  const year = new Date().getFullYear();
 
   const navLinks = [
     { href: "#about", label: t.nav.summary },
     { href: "#expertise", label: t.nav.skills },
     { href: "#work", label: t.nav.projects },
     { href: "#contact", label: t.nav.contact },
-  ]
+  ];
 
   const socials = [
     { icon: Github, label: "GitHub", href: "https://github.com/felipewkx" },
@@ -24,7 +24,7 @@ export default function Footer() {
       label: "Instagram",
       href: "https://instagram.com/dev.felipewkx",
     },
-  ]
+  ];
 
   return (
     <footer className="px-4 pb-6 sm:px-6">
@@ -33,7 +33,7 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2.5">
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(42_75%_62%)] to-[hsl(36_58%_46%)] font-heading text-lg font-bold text-white">
-                F
+                ⭐
               </span>
               <span className="font-heading text-lg font-semibold tracking-tight">
                 Felipe Walker
@@ -68,7 +68,7 @@ export default function Footer() {
             </h4>
             <div className="mt-4 flex flex-wrap gap-2">
               {socials.map((s) => {
-                const Icon = s.icon
+                const Icon = s.icon;
                 return (
                   <a
                     key={s.label}
@@ -80,7 +80,7 @@ export default function Footer() {
                   >
                     <Icon size={17} />
                   </a>
-                )
+                );
               })}
             </div>
           </div>
@@ -91,11 +91,9 @@ export default function Footer() {
           <span>
             © {year} Felipe Walker. {t.footer.rights}
           </span>
-          <span className="font-heading italic">
-            {t.footer.tagline}
-          </span>
+          <span className="font-heading italic">{t.footer.tagline}</span>
         </div>
       </div>
     </footer>
-  )
+  );
 }
