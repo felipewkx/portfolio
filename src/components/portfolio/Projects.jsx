@@ -6,8 +6,8 @@ const projects = [
   {
     id: "p1",
     image: "/project-1.png",
-    year: "2025",
-    href: "https://lovable.app",
+    year: "2026",
+    href: "https://orioncoldres.lovable.app/",
     en: {
       title: "Orion Coldres",
       category: "Commercial Catalog",
@@ -22,15 +22,15 @@ const projects = [
   {
     id: "p2",
     image: "/project-2.png",
-    year: "2024",
-    href: "https://vercel.app",
+    year: "2026",
+    href: "https://psicoferwalker.vercel.app/",
     en: {
-      title: "Fernanda W. – Psicóloga",
+      title: "Psychologist Fernanda W.",
       category: "Professional Website",
       desc: "Professional psychology website.",
     },
     pt: {
-      title: "Fernanda W. – Psicóloga",
+      title: "Psicóloga Fernanda W.",
       category: "Site Profissional",
       desc: "Site profissional de psicologia.",
     },

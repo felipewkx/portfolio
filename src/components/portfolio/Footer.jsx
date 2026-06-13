@@ -92,7 +92,7 @@ export default function Footer() {
             © {year} Felipe Walker. {t.footer.rights}
           </span>
           <span className="font-heading italic">
-            Crafted with intention &amp; gold.
+            {t.footer.tagline}
           </span>
         </div>
       </div>
