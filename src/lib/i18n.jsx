@@ -25,7 +25,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "About Me",
-      body: "My passion for art and technology started early on, as I divided my time between binge-watching movies, messing around on the computer, writing scripts, and pondering the mysteries of the universe. This creative streak still shows today in my love for programming, gaming, and the nostalgic culture of the '90s and 2000s. As a cinephile, I believe that art and technology go hand in hand, as they have always set the pace for both my personal and professional life.",
+      body: "My passion for art and technology started early on, as I divided my time between binge-watching movies, messing around on the computer, writing scripts, and pondering the mysteries of the universe. This creative streak still shows today in my love for programming, gaming, and the nostalgic culture of the '90s and 2000s. As a cinephile, I believe that art and technology go hand in hand, as the intersection between the two has always dictated the rhythm of my personal and professional life.",
       point1Title: "AI & System Development",
       point1Body:
         "Building scalable, high-performance systems powered by modern AI and clean architecture.",
@@ -86,7 +86,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "Sobre Mim",
-      body: "Meu gosto por artes e tecnologia nasceu logo cedo: dividindo o tempo entre maratonar filmes, mexer no computador, escrever roteiros e divagar sobre os mistérios do universo. Essa veia criativa se reflete até hoje no meu gosto por programação, games, e pela cultura nostálgica dos anos 90 e 2000. Como cinéfilo, acredito que a arte e a tecnologia andam de mãos dadas, pois sempre ditaram o ritmo da minha vida pessoal e profissional.",
+      body: "Meu gosto por artes e tecnologia nasceu logo cedo: dividindo o tempo entre maratonar filmes, mexer no computador, escrever roteiros e divagar sobre os mistérios do universo. Essa veia criativa se reflete até hoje no meu gosto por programação, games, e pela cultura nostálgica dos anos 90 e 2000. Como cinéfilo, acredito que a arte e a tecnologia andam de mãos dadas, pois a intersecção entre ambas sempre ditou o ritmo da minha vida pessoal e profissional.",
       point1Title: "IA & Desenvolvimento",
       point1Body:
         "Construção de sistemas escaláveis e de alta performance com IA moderna e arquitetura limpa.",
