@@ -121,6 +121,13 @@
     0 8px 32px hsla(71, 100%, 50%, 0.1);
 }
 
+/* Brilho azul-escuro navy (específico para o Hero) */
+.navy-glow {
+  box-shadow:
+    0 0 0 1px hsla(220, 80%, 25%, 0.3),
+    0 8px 32px hsla(220, 80%, 25%, 0.2);
+}
+
 /* Gradiente futurista para palavras de destaque */
 .text-gradient-gold {
   background: linear-gradient(120deg, #ffffff 40%, hsl(var(--cyber-lime)) 100%);

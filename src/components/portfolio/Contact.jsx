@@ -17,8 +17,6 @@ export default function Contact() {
         transition={{ duration: 0.8 }}
         className="glass-strong relative overflow-hidden rounded-[2.5rem] px-6 py-14 text-center gold-glow sm:px-14 sm:py-20"
       >
-        <div className="absolute -top-20 left-1/2 -z-10 h-56 w-56 -translate-x-1/2 rounded-full bg-gradient-to-br from-[hsl(42_80%_82%/0.7)] to-transparent blur-3xl animate-soft-glow" />
-
         <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(36_55%_45%)]">
           {t.contact.eyebrow}
         </span>

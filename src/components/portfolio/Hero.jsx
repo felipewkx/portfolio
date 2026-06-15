@@ -80,9 +80,9 @@ export default function Hero() {
         className="relative mt-14 flex-1 lg:mt-0"
       >
         <div className="relative mx-auto max-w-sm">
-          <div className="absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-br from-[hsl(42_80%_82%/0.7)] to-[hsl(38_60%_72%/0.4)] blur-2xl animate-soft-glow" />
+          <div className="absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-br from-[hsl(220_80%_20%/0.7)] to-[hsl(240_70%_10%/0.4)] blur-2xl animate-soft-glow" />
           <div className="animate-float-slow">
-            <div className="glass-strong overflow-hidden rounded-[2rem] p-3 gold-glow">
+            <div className="glass-strong overflow-hidden rounded-[2rem] p-3 navy-glow">
               <img
                 src="/hero-portrait.png"
                 alt="Portrait of Felipe Walker"
