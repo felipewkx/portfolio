@@ -42,14 +42,11 @@ export default function Hero() {
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
           <a
             href="#work"
-            className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-[hsl(42_72%_58%)] to-[hsl(36_58%_46%)] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_8px_28px_hsl(38_64%_52%/0.4)] transition-all duration-300 hover:shadow-[0_12px_36px_hsl(38_64%_52%/0.55)] hover:brightness-105"
+            className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-[hsl(210_100%_50%/0.25)] to-[hsl(220_90%_35%/0.15)] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_8px_28px_hsl(215_100%_45%/0.15)] transition-all duration-300 hover:shadow-[0_12px_36px_hsl(215_100%_45%/0.25)] hover:brightness-105"
           >
             {t.hero.ctaPrimary}
-            <ArrowDown
-              size={16}
-              className="transition-transform group-hover:translate-y-0.5"
-            />
           </a>
+
           <a
             href="#contact"
             className="glass-panel inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-foreground transition-all duration-300 hover:gold-glow"

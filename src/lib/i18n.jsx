@@ -45,7 +45,7 @@ const translations = {
     projects: {
       eyebrow: "Featured Work",
       title: "Main Projects",
-      subtitle: "A selection of highlights.",
+      subtitle: "See some of my work.",
       viewLabel: "Access",
     },
     contact: {
@@ -78,7 +78,7 @@ const translations = {
       titleC: "Resultados Confiáveis.",
       lead: "Combinando Desenvolvimento de Sistemas, Inteligência Artificial e Audiovisual para construir produtos digitais de alta qualidade. O código e o design visual trabalham juntos para entregar aplicações rápidas, fluidas e visualmente marcantes.",
       ctaPrimary: "Principais Projetos",
-      ctaSecondary: "Fale Comigo",
+      ctaSecondary: "Entrar em Contato",
       stat1: "Diplomas e Certificações",
       stat2: "Anos de Experiência",
       stat3: "Clientes Satisfeitos",
@@ -106,11 +106,11 @@ const translations = {
     projects: {
       eyebrow: "Trabalhos em Destaque",
       title: "Principais Projetos",
-      subtitle: "Uma seleção de highlights.",
+      subtitle: "Veja alguns dos meus trabalhos.",
       viewLabel: "Acessar",
     },
     contact: {
-      eyebrow: "Fale Comigo",
+      eyebrow: "Vamos Conversar",
       title: "Contato",
       body: "Disponível para projetos e colaborações selecionadas. Entre em contato e vamos criar algo memorável juntos.",
       cta: "Enviar mensagem",

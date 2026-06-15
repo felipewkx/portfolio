@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import LanguageSwitcher from "@/components/portfolio/LanguageSwitcher";
+import { Zap } from "lucide-react";
 
 export default function Header() {
   const { t } = useI18n();
@@ -36,8 +37,8 @@ export default function Header() {
         }`}
       >
         <a href="#top" className="flex items-center gap-2.5">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(42_75%_62%)] to-[hsl(36_58%_46%)] font-heading text-lg font-bold text-white shadow-[0_4px_14px_hsl(38_64%_52%/0.45)]">
-            ⭐
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(150_60%_25%)] to-[hsl(165_70%_15%)] text-white">
+            <Zap className="h-5 w-5 fill-current" />
           </span>
 
           <span className="font-heading text-lg font-semibold tracking-tight">

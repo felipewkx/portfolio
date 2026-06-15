@@ -1,5 +1,6 @@
 import { Github, Linkedin, Instagram } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
+import { Zap } from "lucide-react";
 
 export default function Footer() {
   const { t } = useI18n();
@@ -32,9 +33,10 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(42_75%_62%)] to-[hsl(36_58%_46%)] font-heading text-lg font-bold text-white">
-                ⭐
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(150_60%_25%)] to-[hsl(165_70%_15%)] text-white">
+                <Zap className="h-5 w-5 fill-current" />
               </span>
+
               <span className="font-heading text-lg font-semibold tracking-tight">
                 Felipe Walker
               </span>
@@ -78,7 +80,7 @@ export default function Footer() {
                     aria-label={s.label}
                     className="glass-panel flex h-10 w-10 items-center justify-center rounded-full text-foreground transition-all duration-300 hover:gold-glow hover:-translate-y-0.5"
                   >
-                    <Icon size={17} />
+                    <Icon size={59} />
                   </a>
                 );
               })}
@@ -89,9 +91,9 @@ export default function Footer() {
         <div className="mt-10 h-px shimmer-line" />
         <div className="mt-6 flex flex-col items-center justify-between gap-2 text-xs text-muted-foreground sm:flex-row">
           <span>
-            © {year} Felipe Walker. {t.footer.rights}
+            © {year} - {t.footer.rights}
           </span>
-          <span className="font-heading italic">{t.footer.tagline}</span>
+          <span className="font-heading italic"></span>
         </div>
       </div>
     </footer>

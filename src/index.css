@@ -5,40 +5,39 @@
 @tailwind utilities;
 
 /* ═══════════════════════════════════════════════════════════════════
-   DESIGN TOKENS — LUXURY BRIGHT MODE ONLY
-   Pearl white / soft ivory base, warm + champagne gold accents
+   DESIGN TOKENS — CYBER TECH DARK MODE
+   Deep matte obsidian base, neon lime & electric tech accents
    ═══════════════════════════════════════════════════════════════════ */
 @layer base {
   :root {
-    --background: 40 33% 97%;
-    --foreground: 30 12% 16%;
-    --card: 0 0% 100%;
-    --card-foreground: 30 12% 16%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 30 12% 16%;
-    --primary: 38 64% 52%;
-    --primary-foreground: 40 40% 98%;
-    --secondary: 36 30% 92%;
-    --secondary-foreground: 30 12% 20%;
-    --muted: 38 24% 94%;
-    --muted-foreground: 30 8% 44%;
-    --accent: 42 70% 58%;
-    --accent-foreground: 30 20% 16%;
-    --destructive: 0 70% 52%;
+    --background: 240 10% 3.5%; /* #0A0A0C - Fundo ultra escuro premium */
+    --foreground: 240 5% 96%; /* #FFFFFF - Texto principal muito limpo */
+    --card: 240 10% 7%; /* #121216 - Fundo dos blocos/cards */
+    --card-foreground: 240 5% 90%;
+    --popover: 240 10% 7%;
+    --popover-foreground: 240 5% 95%;
+    --primary: 71 100% 50%; /* #D4FF00 - O Verde-Limão Cyber da referência */
+    --primary-foreground: 240 10% 4%;
+    --secondary: 240 6% 13%; /* Cinza escuro para componentes secundários */
+    --secondary-foreground: 240 5% 90%;
+    --muted: 240 6% 11%;
+    --muted-foreground: 240 4% 60%; /* Cinza médio para textos longos (não cansa a vista) */
+    --accent: 71 100% 45%;
+    --accent-foreground: 240 10% 4%;
+    --destructive: 350 100% 60%; /* Vermelho de erro/bugfix voltado para Dev */
     --destructive-foreground: 0 0% 100%;
-    --border: 38 22% 88%;
-    --input: 38 22% 88%;
-    --ring: 38 64% 52%;
-    --radius: 1rem;
+    --border: 240 6% 16%; /* #22222A - Linhas finas separadoras de seções */
+    --input: 240 6% 16%;
+    --ring: 71 100% 50%;
+    --radius: 0.75rem; /* Bordas levemente mais fechadas e modernas */
     --font-heading: "Poppins", ui-sans-serif, system-ui, sans-serif;
     --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
 
-    /* Gold palette */
-    --gold: 38 64% 52%;
-    --gold-soft: 42 70% 64%;
-    --champagne: 40 50% 80%;
-    --pearl: 40 33% 97%;
-    --ivory: 42 40% 95%;
+    /* Tech Digital Palette */
+    --cyber-lime: 71 100% 50%; /* Substitui o antigo Gold */
+    --cyber-glow: 71 100% 50% / 0.15;
+    --obsidian: 240 10% 3.5%; /* Substitui o antigo Pearl */
+    --panel-dark: 240 10% 6%; /* Substitui o antigo Ivory */
   }
 }
 
@@ -51,21 +50,22 @@
   }
   body {
     @apply text-foreground font-body antialiased;
+    /* Efeito Glow / Manchas de luz discretas de fundo conforme a referência do Dribbble */
     background:
       radial-gradient(
-        ellipse 80% 50% at 50% -10%,
-        hsl(42 70% 90% / 0.6),
+        ellipse 60% 40% at 50% -10%,
+        hsla(71, 100%, 50%, 0.07),
         transparent 60%
       ),
       radial-gradient(
-        ellipse 60% 40% at 90% 20%,
-        hsl(38 60% 88% / 0.5),
-        transparent 55%
+        ellipse 50% 40% at 90% 20%,
+        hsla(240, 40%, 15%, 0.4),
+        transparent 50%
       ),
       radial-gradient(
-        ellipse 50% 40% at 5% 70%,
-        hsl(40 50% 90% / 0.45),
-        transparent 55%
+        ellipse 40% 40% at 10% 70%,
+        hsla(71, 100%, 50%, 0.03),
+        transparent 60%
       ),
       hsl(var(--background));
     background-attachment: fixed;
@@ -74,66 +74,63 @@
   h2,
   h3,
   h4 {
-    @apply font-heading;
+    @apply font-heading tracking-tight;
   }
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   CRYSTAL GLASS UTILITIES
+   PREMIUM BENTO GRID & TERMINAL GLASS UTILITIES
    ═══════════════════════════════════════════════════════════════════ */
 .glass-panel {
   background: linear-gradient(
     135deg,
-    rgba(255, 255, 255, 0.72),
-    rgba(255, 255, 255, 0.42)
+    rgba(18, 18, 22, 0.75),
+    rgba(10, 10, 12, 0.45)
   );
-  backdrop-filter: blur(18px) saturate(140%);
-  -webkit-backdrop-filter: blur(18px) saturate(140%);
-  border: 1px solid rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px) saturate(120%);
+  -webkit-backdrop-filter: blur(20px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.04);
   box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.9) inset,
-    0 8px 32px rgba(180, 140, 70, 0.12),
-    0 2px 8px rgba(120, 90, 40, 0.06);
+    0 1px 0 rgba(255, 255, 255, 0.05) inset,
+    0 12px 40px rgba(0, 0, 0, 0.4);
 }
 
 .glass-strong {
   background: linear-gradient(
     135deg,
-    rgba(255, 255, 255, 0.86),
-    rgba(255, 252, 245, 0.66)
+    rgba(15, 15, 15, 0.993),
+    rgba(2, 2, 2, 0.925)
   );
-  backdrop-filter: blur(24px) saturate(150%);
-  -webkit-backdrop-filter: blur(24px) saturate(150%);
-  border: 1px solid rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(28px) saturate(130%);
+  -webkit-backdrop-filter: blur(28px) saturate(130%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
   box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.95) inset,
-    0 10px 40px rgba(180, 140, 70, 0.14);
+    0 1px 0 rgba(255, 255, 255, 0.08) inset,
+    0 16px 48px rgba(0, 0, 0, 0.5);
 }
 
+/* Bordas finas de Terminal Tech */
 .gold-border {
-  border: 1px solid hsl(var(--gold) / 0.35);
+  border: 1px solid hsla(71, 100%, 50%, 0.2);
 }
 
+/* Efeito de Brilho de Energia de Software */
 .gold-glow {
   box-shadow:
-    0 0 0 1px hsl(var(--gold) / 0.25),
-    0 8px 36px hsl(var(--gold) / 0.18);
+    0 0 0 1px hsla(71, 100%, 50%, 0.15),
+    0 8px 32px hsla(71, 100%, 50%, 0.1);
 }
 
+/* Gradiente futurista para palavras de destaque */
 .text-gradient-gold {
-  background: linear-gradient(
-    100deg,
-    hsl(36 50% 42%),
-    hsl(42 75% 55%),
-    hsl(38 60% 46%)
-  );
+  background: linear-gradient(120deg, #ffffff 40%, hsl(var(--cyber-lime)) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   FLOATING + SHIMMER MOTION
+   FLOATING + NEON SHIMMER MOTION
    ═══════════════════════════════════════════════════════════════════ */
 @keyframes float-slow {
   0%,
@@ -141,7 +138,7 @@
     transform: translateY(0) rotate(0deg);
   }
   50% {
-    transform: translateY(-14px) rotate(-0.4deg);
+    transform: translateY(-10px) rotate(-0.2deg);
   }
 }
 @keyframes float-medium {
@@ -150,10 +147,10 @@
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-10px);
+    transform: translateY(-7px);
   }
 }
-@keyframes gold-shimmer {
+@keyframes cyber-shimmer {
   0% {
     background-position: -200% center;
   }
@@ -164,35 +161,36 @@
 @keyframes soft-glow {
   0%,
   100% {
-    opacity: 0.55;
+    opacity: 0.35;
   }
   50% {
-    opacity: 0.9;
+    opacity: 0.7;
   }
 }
 
 .animate-float-slow {
-  animation: float-slow 7s ease-in-out infinite;
+  animation: float-slow 8s ease-in-out infinite;
 }
 .animate-float-medium {
-  animation: float-medium 5s ease-in-out infinite;
+  animation: float-medium 6s ease-in-out infinite;
 }
 .animate-soft-glow {
-  animation: soft-glow 5s ease-in-out infinite;
+  animation: soft-glow 6s ease-in-out infinite;
 }
 
+/* Linha de varredura que passa pelos cards (Efeito Matrix/Tech) */
 .shimmer-line {
   background: linear-gradient(
     100deg,
     transparent 20%,
-    hsl(42 80% 75% / 0.7) 50%,
+    hsla(71, 100%, 50%, 0.4) 50%,
     transparent 80%
   );
   background-size: 200% 100%;
-  animation: gold-shimmer 4s linear infinite;
+  animation: cyber-shimmer 4s linear infinite;
 }
 
-/* Native details/summary luxury styling */
+/* Customização dos Toggles/Acordeons do Portfólio */
 .resume-item summary {
   list-style: none;
   cursor: pointer;
@@ -204,29 +202,29 @@
   transform: rotate(180deg);
 }
 .resume-item summary:focus-visible {
-  outline: 2px solid hsl(var(--gold) / 0.6);
+  outline: 2px solid hsl(var(--cyber-lime) / 0.6);
   outline-offset: 4px;
-  border-radius: 0.75rem;
+  border-radius: 0.5rem;
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   SCROLLBAR
+   SCROLLBAR DE TERMINAL
    ═══════════════════════════════════════════════════════════════════ */
 ::-webkit-scrollbar {
-  width: 7px;
+  width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: hsl(40 30% 94%);
+  background: hsl(240 10% 5%);
 }
 ::-webkit-scrollbar-thumb {
-  background: hsl(38 45% 72%);
+  background: hsl(240 6% 20%);
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: hsl(38 55% 62%);
+  background: hsl(var(--cyber-lime));
 }
 
 ::selection {
-  background: hsl(var(--gold) / 0.25);
-  color: hsl(30 20% 16%);
+  background: hsl(var(--cyber-lime) / 0.2);
+  color: #ffffff;
 }

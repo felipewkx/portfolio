@@ -1,9 +1,9 @@
-import { motion } from "framer-motion"
-import { Mail, MapPin, ArrowUpRight } from "lucide-react"
-import { useI18n } from "@/lib/i18n"
+import { motion } from "framer-motion";
+import { Mail, MapPin, ArrowUpRight } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
 
 export default function Contact() {
-  const { t } = useI18n()
+  const { t } = useI18n();
 
   return (
     <section
@@ -31,7 +31,7 @@ export default function Contact() {
 
         <a
           href="mailto:felipewlk@hotmail.com"
-          className="group mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-[hsl(42_72%_58%)] to-[hsl(36_58%_46%)] px-8 py-4 text-sm font-semibold text-white shadow-[0_8px_28px_hsl(38_64%_52%/0.4)] transition-all duration-300 hover:shadow-[0_12px_36px_hsl(38_64%_52%/0.55)] hover:brightness-105"
+          className="group mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-[hsl(150_60%_25%)] to-[hsl(165_70%_15%)] px-8 py-4 text-sm font-semibold text-white shadow-[0_8px_28px_hsl(155_65%_20%/0.5)] transition-all duration-300 hover:shadow-[0_12px_36px_hsl(155_65%_20%/0.65)] hover:brightness-105"
         >
           {t.contact.cta}
           <ArrowUpRight
@@ -73,5 +73,5 @@ export default function Contact() {
         </div>
       </motion.div>
     </section>
-  )
+  );
 }
