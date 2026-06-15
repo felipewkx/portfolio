@@ -1,6 +1,6 @@
-import { motion } from "framer-motion"
-import { ArrowUpRight } from "lucide-react"
-import { useI18n } from "@/lib/i18n"
+import { motion } from "framer-motion";
+import { ArrowUpRight } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
 
 const projects = [
   {
@@ -25,23 +25,26 @@ const projects = [
     year: "2026",
     href: "https://psicoferwalker.vercel.app/",
     en: {
-      title: "Psychologist Fernanda W.",
+      title: "Psychologist Fernanda",
       category: "Professional Website",
       desc: "Professional psychology website.",
     },
     pt: {
-      title: "Psicóloga Fernanda W.",
+      title: "Psicóloga Fernanda",
       category: "Site Profissional",
       desc: "Site profissional de psicologia.",
     },
   },
-]
+];
 
 export default function Projects() {
-  const { t, lang } = useI18n()
+  const { t, lang } = useI18n();
 
   return (
-    <section id="work" className="mx-auto max-w-6xl px-4 py-24 sm:px-6 sm:py-32">
+    <section
+      id="work"
+      className="mx-auto max-w-6xl px-4 py-24 sm:px-6 sm:py-32"
+    >
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -60,7 +63,7 @@ export default function Projects() {
 
       <div className="mx-auto mt-14 grid max-w-3xl gap-7 sm:grid-cols-2">
         {projects.map((p, i) => {
-          const c = p[lang]
+          const c = p[lang];
           return (
             <motion.article
               key={p.id}
@@ -106,9 +109,9 @@ export default function Projects() {
                 </a>
               </div>
             </motion.article>
-          )
+          );
         })}
       </div>
     </section>
-  )
+  );
 }
