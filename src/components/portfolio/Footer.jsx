@@ -68,9 +68,10 @@ export default function Footer() {
             <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(36_55%_45%)]">
               {t.footer.social}
             </h4>
-            <div className="mt-4 flex flex-wrap gap-2">
+            <div className="mt-4 flex flex-col gap-2">
               {socials.map((s) => {
                 const Icon = s.icon;
+
                 return (
                   <a
                     key={s.label}
@@ -78,9 +79,13 @@ export default function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={s.label}
-                    className="glass-panel flex h-10 w-10 items-center justify-center rounded-full text-foreground transition-all duration-300 hover:gold-glow hover:-translate-y-0.5"
+                    className="glass-panel inline-flex w-fit items-center gap-2 rounded-full px-6 py-3 text-foreground transition-all duration-300 hover:gold-glow hover:-translate-y-0.5"
                   >
-                    <Icon size={59} />
+                    <Icon size={16} />
+
+                    <span className="text-[11px] font-medium tracking-wide text-muted-foreground">
+                      {s.label}
+                    </span>
                   </a>
                 );
               })}
