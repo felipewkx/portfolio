@@ -45,7 +45,7 @@ const translations = {
     projects: {
       eyebrow: "Featured Work",
       title: "Main Projects",
-      subtitle: "Take a look at some creations",
+      subtitle: "",
       viewLabel: "Access",
     },
     contact: {
@@ -106,7 +106,7 @@ const translations = {
     projects: {
       eyebrow: "Trabalhos em Destaque",
       title: "Principais Projetos",
-      subtitle: "Confira algumas criações",
+      subtitle: "",
       viewLabel: "Acessar",
     },
     contact: {
