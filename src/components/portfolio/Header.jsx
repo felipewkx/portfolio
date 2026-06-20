@@ -37,8 +37,14 @@ export default function Header() {
         }`}
       >
         <a href="#top" className="flex items-center gap-2.5">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(150_60%_25%)] to-[hsl(165_70%_15%)] text-white">
-            <Zap className="h-5 w-5 fill-current" />
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#0A0A0C] via-[#021102] to-[#0A0A0C] border border-[#00FF41]/10 shadow-[0_0_15px_rgba(0,255,65,0.05)]">
+            <svg width="0" height="0" className="absolute">
+              <linearGradient id="matrix-g" x1="0%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stopColor="#003B00" />
+                <stop offset="100%" stopColor="#00FF41" />
+              </linearGradient>
+            </svg>
+            <Zap className="h-5 w-5" stroke="url(#matrix-g)" />
           </span>
 
           <span className="font-heading text-lg font-semibold tracking-tight">

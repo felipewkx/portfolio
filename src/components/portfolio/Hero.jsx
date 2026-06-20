@@ -28,11 +28,10 @@ export default function Hero() {
           {t.hero.eyebrow}
         </span>
 
-        <h1 className="mt-6 text-balance font-heading text-2xl font-semibold leading-[1.05] tracking-tight pr-2">
-          {" "}{t.hero.titleA}{" "}
-          <br />
-          {" "}{t.hero.titleB}{" "}
-          <span className="text-gradient-gold italic pr-2">{" "}{t.hero.titleC}{" "}</span>
+        <h1 className="mt-6 text-balance font-heading text-4xl font-semibold leading-[1.05] tracking-tight pr-4">
+          {" "}
+          {t.hero.titleA} <br /> {t.hero.titleB}{" "}
+          <span className="text-gradient-gold pr-2"> {t.hero.titleC} </span>
         </h1>
 
         <p className="mx-auto mt-6 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg lg:mx-0">

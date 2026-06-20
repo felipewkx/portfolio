@@ -11,33 +11,40 @@
 @layer base {
   :root {
     --background: 240 10% 3.5%; /* #0A0A0C - Fundo ultra escuro premium */
-    --foreground: 240 5% 96%; /* #FFFFFF - Texto principal muito limpo */
+    --foreground: 240 5% 96%; /* #F5F5F7 - Texto principal limpo e legível */
+
     --card: 240 10% 7%; /* #121216 - Fundo dos blocos/cards */
     --card-foreground: 240 5% 90%;
     --popover: 240 10% 7%;
     --popover-foreground: 240 5% 95%;
-    --primary: 71 100% 50%; /* #D4FF00 - O Verde-Limão Cyber da referência */
+
+    --primary: 71 100% 50%; /* #D4FF00 - O Verde-Limão Cyber */
     --primary-foreground: 240 10% 4%;
-    --secondary: 240 6% 13%; /* Cinza escuro para componentes secundários */
+    --secondary: 240 6% 13%; /* #16161C - Cinza escuro para componentes secundários */
     --secondary-foreground: 240 5% 90%;
+
     --muted: 240 6% 11%;
-    --muted-foreground: 240 4% 60%; /* Cinza médio para textos longos (não cansa a vista) */
-    --accent: 71 100% 45%;
+    --muted-foreground: 240 4% 60%; /* Cinza médio para textos longos */
+
+    --accent: 71 100% 45%; /* Verde Tech de destaque */
     --accent-foreground: 240 10% 4%;
+
     --destructive: 350 100% 60%; /* Vermelho de erro/bugfix voltado para Dev */
     --destructive-foreground: 0 0% 100%;
-    --border: 240 6% 16%; /* #22222A - Linhas finas separadoras de seções */
+
+    --border: 240 6% 16%; /* #22222A - Linhas finas separadoras */
     --input: 240 6% 16%;
     --ring: 71 100% 50%;
+
     --radius: 0.75rem; /* Bordas levemente mais fechadas e modernas */
     --font-heading: "Poppins", ui-sans-serif, system-ui, sans-serif;
     --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
 
-    /* Tech Digital Palette */
-    --cyber-lime: 71 100% 50%; /* Substitui o antigo Gold */
+    /* Tech Digital Palette Customizada */
+    --cyber-lime: 71 100% 50%;
     --cyber-glow: 71 100% 50% / 0.15;
-    --obsidian: 240 10% 3.5%; /* Substitui o antigo Pearl */
-    --panel-dark: 240 10% 6%; /* Substitui o antigo Ivory */
+    --obsidian: 240 10% 3.5%;
+    --panel-dark: 240 10% 6%;
   }
 }
 
@@ -45,31 +52,44 @@
   * {
     @apply border-border;
   }
+
   html {
     scroll-behavior: smooth;
   }
+
   body {
     @apply text-foreground font-body antialiased;
-    /* Efeito Glow / Manchas de luz discretas de fundo conforme a referência do Dribbble */
-    background:
+    /* Efeito Glow + Mistura fluida de Laranja, Azul Navy e Verde Tech */
+    background: 
+      /* Ponto de foco Laranja Tech Superior Direito */
       radial-gradient(
-        ellipse 60% 40% at 50% -10%,
-        hsla(71, 100%, 50%, 0.07),
-        transparent 60%
+        ellipse 50% 35% at 85% 15%,
+        hsla(28, 100%, 55%, 0.18),
+        transparent 70%
       ),
-      radial-gradient(
-        ellipse 50% 40% at 90% 20%,
-        hsla(240, 40%, 15%, 0.4),
-        transparent 50%
-      ),
-      radial-gradient(
-        ellipse 40% 40% at 10% 70%,
-        hsla(71, 100%, 50%, 0.03),
-        transparent 60%
-      ),
-      hsl(var(--background));
+      /* Ponto de foco Azul Navy Tech Inferior Esquerdo */
+        radial-gradient(
+          ellipse 60% 40% at 20% 80%,
+          hsla(220, 90%, 50%, 0.15),
+          transparent 70%
+        ),
+      /* Glow Verde Tech */
+        radial-gradient(
+          ellipse 60% 40% at 50% -10%,
+          hsla(71, 100%, 50%, 0.07),
+          transparent 60%
+        ),
+      /* Gradiente principal indo do Cinza Escuro ao Preto Puro */
+        linear-gradient(
+          to bottom,
+          #141418 0%,
+          #0d0d10 40%,
+          #08080a 70%,
+          #000000 100%
+        );
     background-attachment: fixed;
   }
+
   h1,
   h2,
   h3,

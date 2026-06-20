@@ -14,16 +14,57 @@ export default function Footer() {
   ];
 
   const socials = [
-    { icon: Github, label: "GitHub", href: "https://github.com/felipewkx" },
     {
-      icon: Linkedin,
-      label: "LinkedIn",
-      href: "https://linkedin.com/in/felipewkx",
+      icon: (props) => (
+        <>
+          <svg width="0" height="0" className="absolute">
+            <defs>
+              <linearGradient id="git-g" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stopColor="#9ca3af" />
+                <stop offset="100%" stopColor="#ffffff" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <Github {...props} stroke="url(#git-g)" />
+        </>
+      ),
+      label: "GitHub",
+      href: "https://github.com",
     },
     {
-      icon: Instagram,
+      icon: (props) => (
+        <>
+          <svg width="0" height="0" className="absolute">
+            <defs>
+              <linearGradient id="lnk-g" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stopColor="#0077B5" />
+                <stop offset="100%" stopColor="#00A0DC" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <Linkedin {...props} stroke="url(#lnk-g)" />
+        </>
+      ),
+      label: "LinkedIn",
+      href: "https://linkedin.com",
+    },
+    {
+      icon: (props) => (
+        <>
+          <svg width="0" height="0" className="absolute">
+            <defs>
+              <linearGradient id="ins-g" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stopColor="#f9ce34" />
+                <stop offset="50%" stopColor="#ee2a7b" />
+                <stop offset="100%" stopColor="#6228d7" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <Instagram {...props} stroke="url(#ins-g)" />
+        </>
+      ),
       label: "Instagram",
-      href: "https://instagram.com/dev.felipewkx",
+      href: "https://instagram.com",
     },
   ];
 
@@ -33,8 +74,20 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(150_60%_25%)] to-[hsl(165_70%_15%)] text-white">
-                <Zap className="h-5 w-5 fill-current" />
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#0A0A0C] via-[#021102] to-[#0A0A0C] border border-[#00FF41]/10 shadow-[0_0_15px_rgba(0,255,65,0.05)]">
+                <svg width="0" height="0" className="absolute">
+                  <linearGradient
+                    id="matrix-g"
+                    x1="0%"
+                    y1="100%"
+                    x2="0%"
+                    y2="0%"
+                  >
+                    <stop offset="0%" stopColor="#003B00" />
+                    <stop offset="100%" stopColor="#00FF41" />
+                  </linearGradient>
+                </svg>
+                <Zap className="h-5 w-5" stroke="url(#matrix-g)" />
               </span>
 
               <span className="font-heading text-lg font-semibold tracking-tight">

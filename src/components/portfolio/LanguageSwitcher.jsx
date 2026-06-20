@@ -22,7 +22,7 @@ export default function LanguageSwitcher() {
             type="button"
             onClick={() => setLang(opt.code)}
             aria-pressed={active}
-            className={`relative rounded-full px-3 py-1 text-xs font-semibold tracking-wide transition-all duration-300 ${active ? "bg-gradient-to-br from-[hsl(210_100%_50%/0.25)] to-[hsl(220_90%_35%/0.15)] text-white shadow-[0_2px_10px_hsl(215_100%_45%/0.15)]" : "text-muted-foreground hover:text-foreground"}`}
+            className={`relative rounded-full px-3 py-1 text-xs font-semibold tracking-wide transition-all duration-300 ${active ? "bg-gradient-to-br from-[#00FF41]/20 to-[#003B00]/30 text-[#00FF41] border border-[#00FF41]/30 shadow-[0_0_12px_rgba(0,255,65,0.2)]" : "text-muted-foreground hover:text-foreground"}`}
           >
             {opt.label}
           </button>
