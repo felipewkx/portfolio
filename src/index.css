@@ -87,7 +87,7 @@
           #08080a 70%,
           #000000 100%
         );
-    background-attachment: fixed;
+    background-attachment: scroll;
   }
 
   h1,
