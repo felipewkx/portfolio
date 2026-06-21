@@ -25,7 +25,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "About Me",
-      body: "My passion for art and technology started early on, as I divided my time between binge-watching movies, messing around on the computer, writing scripts, and pondering the mysteries of the universe. This creative streak still shows today in my love for programming, gaming, and the nostalgic culture of the '90s and 2000s. As a cinephile, I believe that art and technology go hand in hand, as the intersection between the two has always dictated the rhythm of my personal and professional life.",
+      body: "My passion for art and technology started early on, as I divided my time between binge-watching movies, messing around on the computer, writing scripts, and pondering the mysteries of the universe. This creative streak still shows today in my love for programming, gaming, and the nostalgic culture of the '90s and 2000s.",
       point1Title: "AI & System Development",
       point1Body:
         "Building scalable, high-performance systems powered by modern AI and clean architecture.",
@@ -40,7 +40,7 @@ const translations = {
       eyebrow: "Skills & Expertise",
       title: "Professional Summary",
       subtitle:
-        "Hybrid professional with over 10 years of experience connecting Audiovisual and Technology, focused on multiplatform content, Front-End development, and UX/UI. With a background in AI (UFMS), Audiovisual (Ulbra), and Systems Dev (SENAC), I utilize advanced prompt engineering to optimize code and automate editing workflows. As a Content Strategist and Multimedia Manager, I unify visual storytelling, technology, and branding to deliver functional products and high-impact campaigns for your brand.",
+        "Hybrid professional with over 10 years of experience connecting Audiovisual and Technology, focused on multiplatform content, Front-End development, and UX/UI. With a background in AI (UFMS), Audiovisual (Ulbra), and Systems Dev (SENAC), I utilize advanced prompt engineering to optimize code and automate editing workflows.",
     },
     projects: {
       eyebrow: "Featured Work",
@@ -86,7 +86,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "Sobre Mim",
-      body: "Meu gosto por artes e tecnologia nasceu logo cedo: dividindo o tempo entre maratonar filmes, mexer no computador, escrever roteiros e divagar sobre os mistérios do universo. Essa veia criativa se reflete até hoje no meu gosto por programação, games, e pela cultura nostálgica dos anos 90 e 2000. Como cinéfilo, acredito que a arte e a tecnologia andam de mãos dadas, pois a intersecção entre ambas sempre ditou o ritmo da minha vida pessoal e profissional.",
+      body: "Meu gosto por artes e tecnologia nasceu logo cedo: dividindo o tempo entre maratonar filmes, mexer no computador, escrever roteiros e divagar sobre os mistérios do universo. Essa veia criativa se reflete até hoje no meu gosto por programação, games, e pela cultura nostálgica dos anos 90 e 2000.",
       point1Title: "IA & Desenvolvimento",
       point1Body:
         "Construção de sistemas escaláveis e de alta performance com IA moderna e arquitetura limpa.",
@@ -101,7 +101,7 @@ const translations = {
       eyebrow: "Habilidades & Especialidades",
       title: "Resumo Profissional",
       subtitle:
-        "Profissional híbrido com mais de 10 anos de experiência conectando Audiovisual e Tecnologia, focado em conteúdo multiplataforma, desenvolvimento Front-End e UX/UI. Com formação em IA (UFMS), Audiovisual (Ulbra) e Dev de Sistemas (SENAC), utilizo engenharia de prompts avançada para otimizar códigos e automatizar fluxos de edição. Como Estrategista de Conteúdo e Gestor Multimídia, unifico narrativa visual, tecnologia e branding para entregar produtos funcionais e campanhas de alto impacto para sua marca.",
+        "Profissional híbrido com mais de 10 anos de experiência conectando Audiovisual e Tecnologia, focado em conteúdo multiplataforma, desenvolvimento Front-End e UX/UI. Com formação em IA (UFMS), Audiovisual (Ulbra) e Dev de Sistemas (SENAC), utilizo engenharia de prompts avançada para otimizar códigos e automatizar fluxos de edição.",
     },
     projects: {
       eyebrow: "Trabalhos em Destaque",
