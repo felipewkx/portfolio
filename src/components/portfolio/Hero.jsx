@@ -6,7 +6,7 @@ export default function Hero() {
   const { t } = useI18n();
 
   const stats = [
-    { value: "3+", label: t.hero.stat1 },
+    { value: "5+", label: t.hero.stat1 },
     { value: "10+", label: t.hero.stat2 },
     { value: "100%", label: t.hero.stat3 },
   ];

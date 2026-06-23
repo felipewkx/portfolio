@@ -10,33 +10,43 @@
    ═══════════════════════════════════════════════════════════════════ */
 @layer base {
   :root {
-    --background: 240 10% 3.5%; /* #0A0A0C - Fundo ultra escuro premium */
-    --foreground: 240 5% 96%; /* #F5F5F7 - Texto principal limpo e legível */
+    --background: 240 10% 3.5%;
+    /* #0A0A0C - Fundo ultra escuro premium */
+    --foreground: 240 5% 96%;
+    /* #F5F5F7 - Texto principal limpo e legível */
 
-    --card: 240 10% 7%; /* #121216 - Fundo dos blocos/cards */
+    --card: 240 10% 7%;
+    /* #121216 - Fundo dos blocos/cards */
     --card-foreground: 240 5% 90%;
     --popover: 240 10% 7%;
     --popover-foreground: 240 5% 95%;
 
-    --primary: 71 100% 50%; /* #D4FF00 - O Verde-Limão Cyber */
+    --primary: 71 100% 50%;
+    /* #D4FF00 - O Verde-Limão Cyber */
     --primary-foreground: 240 10% 4%;
-    --secondary: 240 6% 13%; /* #16161C - Cinza escuro para componentes secundários */
+    --secondary: 240 6% 13%;
+    /* #16161C - Cinza escuro para componentes secundários */
     --secondary-foreground: 240 5% 90%;
 
     --muted: 240 6% 11%;
-    --muted-foreground: 240 4% 60%; /* Cinza médio para textos longos */
+    --muted-foreground: 240 4% 60%;
+    /* Cinza médio para textos longos */
 
-    --accent: 71 100% 45%; /* Verde Tech de destaque */
+    --accent: 71 100% 45%;
+    /* Verde Tech de destaque */
     --accent-foreground: 240 10% 4%;
 
-    --destructive: 350 100% 60%; /* Vermelho de erro/bugfix voltado para Dev */
+    --destructive: 350 100% 60%;
+    /* Vermelho de erro/bugfix voltado para Dev */
     --destructive-foreground: 0 0% 100%;
 
-    --border: 240 6% 16%; /* #22222A - Linhas finas separadoras */
+    --border: 240 6% 16%;
+    /* #22222A - Linhas finas separadoras */
     --input: 240 6% 16%;
     --ring: 71 100% 50%;
 
-    --radius: 0.75rem; /* Bordas levemente mais fechadas e modernas */
+    --radius: 0.75rem;
+    /* Bordas levemente mais fechadas e modernas */
     --font-heading: "Poppins", ui-sans-serif, system-ui, sans-serif;
     --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
 
@@ -60,29 +70,23 @@
   body {
     @apply text-foreground font-body antialiased;
     /* Efeito Glow + Mistura fluida de Verdinho, Azul Navy e Verde Tech */
-    background: 
+    background:
       /* Ponto de foco Verde Tech Superior Direito */
-      radial-gradient(ellipse 50% 35% at 85% 15%, #07931017, transparent 70%),
+      radial-gradient(ellipse 50% 35% at 85% 15%, #0922012f, transparent 70%),
       /* Ponto de foco Azul Navy Tech Inferior Esquerdo */
-        radial-gradient(
-          ellipse 60% 40% at 20% 80%,
-          hsla(220, 90%, 50%, 0.15),
-          transparent 70%
-        ),
+      radial-gradient(ellipse 60% 40% at 20% 80%,
+        hsla(220, 90%, 50%, 0.15),
+        transparent 70%),
       /* Glow Verde Tech */
-        radial-gradient(
-          ellipse 60% 40% at 50% -10%,
-          hsla(71, 100%, 50%, 0.07),
-          transparent 60%
-        ),
+      radial-gradient(ellipse 60% 40% at 50% -10%,
+        hsla(71, 100%, 50%, 0.07),
+        transparent 60%),
       /* Gradiente principal indo do Cinza Escuro ao Preto Puro */
-        linear-gradient(
-          to bottom,
-          #141418 0%,
-          #0d0d10 40%,
-          #08080a 70%,
-          #000000 100%
-        );
+      linear-gradient(to bottom,
+        #141418 0%,
+        #0d0d10 40%,
+        #08080a 70%,
+        #000000 100%);
     background-attachment: scroll;
   }
 
@@ -98,11 +102,9 @@
    PREMIUM BENTO GRID & TERMINAL GLASS UTILITIES
    ═══════════════════════════════════════════════════════════════════ */
 .glass-panel {
-  background: linear-gradient(
-    135deg,
-    rgba(18, 18, 22, 0.75),
-    rgba(10, 10, 12, 0.45)
-  );
+  background: linear-gradient(135deg,
+      rgba(18, 18, 22, 0.75),
+      rgba(10, 10, 12, 0.45));
   backdrop-filter: blur(20px) saturate(120%);
   -webkit-backdrop-filter: blur(20px) saturate(120%);
   border: 1px solid rgba(255, 255, 255, 0.04);
@@ -112,11 +114,9 @@
 }
 
 .glass-strong {
-  background: linear-gradient(
-    135deg,
-    rgba(15, 15, 15, 0.993),
-    rgba(2, 2, 2, 0.925)
-  );
+  background: linear-gradient(135deg,
+      rgba(15, 15, 15, 0.993),
+      rgba(2, 2, 2, 0.925));
   backdrop-filter: blur(28px) saturate(130%);
   -webkit-backdrop-filter: blur(28px) saturate(130%);
   border: 1px solid rgba(255, 255, 255, 0.07);
@@ -156,36 +156,46 @@
    FLOATING + NEON SHIMMER MOTION
    ═══════════════════════════════════════════════════════════════════ */
 @keyframes float-slow {
+
   0%,
   100% {
     transform: translateY(0) rotate(0deg);
   }
+
   50% {
     transform: translateY(-10px) rotate(-0.2deg);
   }
 }
+
 @keyframes float-medium {
+
   0%,
   100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-7px);
   }
 }
+
 @keyframes cyber-shimmer {
   0% {
     background-position: -200% center;
   }
+
   100% {
     background-position: 200% center;
   }
 }
+
 @keyframes soft-glow {
+
   0%,
   100% {
     opacity: 0.35;
   }
+
   50% {
     opacity: 0.7;
   }
@@ -194,21 +204,21 @@
 .animate-float-slow {
   animation: float-slow 8s ease-in-out infinite;
 }
+
 .animate-float-medium {
   animation: float-medium 6s ease-in-out infinite;
 }
+
 .animate-soft-glow {
   animation: soft-glow 6s ease-in-out infinite;
 }
 
 /* Linha de varredura que passa pelos cards (Efeito Matrix/Tech) */
 .shimmer-line {
-  background: linear-gradient(
-    100deg,
-    transparent 20%,
-    hsla(71, 100%, 50%, 0.4) 50%,
-    transparent 80%
-  );
+  background: linear-gradient(100deg,
+      transparent 20%,
+      hsla(71, 100%, 50%, 0.4) 50%,
+      transparent 80%);
   background-size: 200% 100%;
   animation: cyber-shimmer 4s linear infinite;
 }
@@ -218,12 +228,15 @@
   list-style: none;
   cursor: pointer;
 }
+
 .resume-item summary::-webkit-details-marker {
   display: none;
 }
+
 .resume-item[open] .resume-chevron {
   transform: rotate(180deg);
 }
+
 .resume-item summary:focus-visible {
   outline: 2px solid hsl(var(--cyber-lime) / 0.6);
   outline-offset: 4px;
@@ -236,13 +249,16 @@
 ::-webkit-scrollbar {
   width: 6px;
 }
+
 ::-webkit-scrollbar-track {
   background: hsl(240 10% 5%);
 }
+
 ::-webkit-scrollbar-thumb {
   background: hsl(240 6% 20%);
   border-radius: 4px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background: hsl(var(--cyber-lime));
 }
