@@ -29,7 +29,7 @@ export default function Footer() {
         </>
       ),
       label: "GitHub",
-      href: "https://github.com",
+      href: "https://github.com/felipewkx",
     },
     {
       icon: (props) => (
@@ -46,7 +46,7 @@ export default function Footer() {
         </>
       ),
       label: "LinkedIn",
-      href: "https://linkedin.com",
+      href: "https://linkedin.com/in/felipewkx",
     },
     {
       icon: (props) => (
@@ -64,7 +64,7 @@ export default function Footer() {
         </>
       ),
       label: "Instagram",
-      href: "https://instagram.com",
+      href: "https://instagram.com/dev.felipewkx",
     },
   ];
 
