@@ -7,7 +7,7 @@ const projects = [
     id: "p1",
     image: "/project-1.png",
     year: "2026",
-    href: "https://orioncoldres.lovable.app/",
+    href: "https://orioncoldres.com.br/",
     en: {
       title: "Orion Coldres",
       category: "Commercial Catalog",
