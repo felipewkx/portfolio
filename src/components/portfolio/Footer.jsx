@@ -100,7 +100,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(36_55%_45%)]">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(217_91%_45%)]">
               {t.footer.nav}
             </h4>
             <ul className="mt-4 flex flex-col gap-2.5">
@@ -118,7 +118,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(36_55%_45%)]">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(217_91%_45%)]">
               {t.footer.social}
             </h4>
             <div className="mt-4 flex flex-col gap-2">

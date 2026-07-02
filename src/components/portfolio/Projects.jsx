@@ -52,7 +52,7 @@ export default function Projects() {
         transition={{ duration: 0.7 }}
         className="mx-auto max-w-3xl text-center"
       >
-        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(36_55%_45%)]">
+        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(217_91%_45%)]">
           {t.projects.eyebrow}
         </span>
         <h2 className="mt-4 text-balance font-heading text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">

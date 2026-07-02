@@ -23,7 +23,7 @@ export default function Hero() {
         transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         className="flex-1 text-center lg:text-left"
       >
-        <span className="glass-panel inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium tracking-wide text-[hsl(36_55%_40%)]">
+        <span className="glass-panel inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium tracking-wide text-[hsl(217_91%_40%)]">
           <Sparkles size={14} />
           {t.hero.eyebrow}
         </span>
