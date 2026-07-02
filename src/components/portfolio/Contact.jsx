@@ -40,7 +40,7 @@ export default function Contact() {
 
         <div className="mt-12 grid gap-4 sm:grid-cols-2">
           <div className="glass-panel flex items-center gap-4 rounded-2xl px-6 py-5 text-left">
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(42_75%_64%)] to-[hsl(36_58%_48%)] text-white">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(217_91%_64%)] to-[hsl(217_91%_48%)] text-white">
               <Mail size={18} />
             </span>
             <div>
@@ -49,14 +49,14 @@ export default function Contact() {
               </div>
               <a
                 href="mailto:felipewlk@hotmail.com"
-                className="font-medium text-foreground transition-colors hover:text-[hsl(34_60%_34%)]"
+                className="font-medium text-foreground transition-colors hover:text-[hsl(217_91%_45%)]"
               >
                 felipewlk@hotmail.com
               </a>
             </div>
           </div>
           <div className="glass-panel flex items-center gap-4 rounded-2xl px-6 py-5 text-left">
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(42_75%_64%)] to-[hsl(36_58%_48%)] text-white">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(217_91%_64%)] to-[hsl(217_91%_48%)] text-white">
               <MapPin size={18} />
             </span>
             <div>

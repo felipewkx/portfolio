@@ -99,7 +99,7 @@ export default function Projects() {
                   href={p.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-[hsl(34_50%_42%)] transition-colors hover:text-[hsl(34_60%_34%)]"
+                  className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-[hsl(34_50%_42%)] transition-colors hover:text-[hsl(217_91%_45%)]"
                 >
                   {t.projects.viewLabel}
                   <ArrowUpRight
