@@ -134,9 +134,9 @@ export default function Footer() {
                     aria-label={s.label}
                     className="glass-panel inline-flex w-fit items-center gap-2 rounded-full px-6 py-3 text-foreground transition-all duration-300 hover:gold-glow hover:-translate-y-0.5"
                   >
-                    <Icon size={16} />
+                    <Icon size={20} />
 
-                    <span className="text-[11px] font-medium tracking-wide text-muted-foreground">
+                    <span className="text-[13px] font-medium tracking-wide text-muted-foreground">
                       {s.label}
                     </span>
                   </a>
