@@ -154,33 +154,32 @@
     0 8px 32px hsla(220, 80%, 25%, 0.2);
 }
 
-/* Gradiente futurista premium com brilho em loop infinito lento */
+/* Gradiente cibernético premium com pulso laser ultra rápido */
 .text-gradient-gold {
   background: linear-gradient(
     125deg,
-    #ffffff 0%,
-    /* Branco puro: ponto de luz */ #fff3d1 20%,
-    /* Ouro champagne clarinho */ #e8bf5e 50%,
-    /* Ouro base brilhante */ hsl(200, 100%, 50%) 80%,
-    /* Azul neon cibernético */ #ffffff 100%
-      /* Retorno ao ponto de luz para loop perfeito */
+    hsl(200, 100%, 50%) 0%,
+    /* Azul neon base */ #ffffff 45%,
+    /* Branco puro: feixe de luz laser ultra rápido */ #ffffff 55%,
+    /* Sustentação do brilho no centro */ hsl(200, 100%, 50%) 100%
+      /* Retorno ao azul neon */
   );
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 
-  /* Filtro de glow estático e sutil */
-  filter: drop-shadow(0 2px 12px rgba(0, 212, 255, 0.25));
+  /* Glow neon azul responsivo ao brilho */
+  filter: drop-shadow(0 2px 15px rgba(0, 212, 255, 0.4));
 
-  /* Ativa a animação: 6 segundos, linear, infinita */
-  animation: shineLoop 6s linear infinite;
+  /* Movimento ultra rápido estilo "scan" (1.2 segundos) */
+  animation: laserScan 1.2s ease-in-out infinite;
 }
 
-/* Regra de animação para mover o fundo do gradiente */
-@keyframes shineLoop {
+/* Animação que simula uma varredura de luz rápida atravessando o texto */
+@keyframes laserScan {
   0% {
-    background-position: 0% center;
+    background-position: -200% center;
   }
   100% {
     background-position: 200% center;
