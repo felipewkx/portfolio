@@ -173,7 +173,7 @@
   filter: drop-shadow(0 2px 15px rgba(0, 212, 255, 0.4));
 
   /* Movimento ultra rápido estilo "scan" (1.2 segundos) */
-  animation: laserScan 0.2s ease-in-out infinite;
+  animation: laserScan 6s ease-in-out infinite;
 }
 
 /* Animação que simula uma varredura de luz rápida atravessando o texto */
