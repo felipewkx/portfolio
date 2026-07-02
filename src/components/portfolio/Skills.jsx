@@ -143,7 +143,7 @@ export default function Skills() {
                   {c.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-full border border-[hsl(38_50%_80%)] bg-[hsl(42_60%_94%/0.7)] px-3 py-1 text-xs font-medium text-[hsl(34_40%_38%)]"
+                      className="rounded-full border border-blue-200 bg-white/70 px-3 py-1 text-xs font-medium text-blue-600"
                     >
                       {tag}
                     </span>
