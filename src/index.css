@@ -172,7 +172,7 @@
   /* Glow neon azul responsivo ao brilho */
   filter: drop-shadow(0 2px 15px rgba(0, 212, 255, 0.4));
 
-  /* Movimento ultra rápido estilo "scan" (1.2 segundos) */
+  /* Movimento estilo "scan" */
   animation: laserScan 6s ease-in-out infinite;
 }
 
