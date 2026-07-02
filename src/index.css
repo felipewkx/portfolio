@@ -156,11 +156,7 @@
 
 /* Gradiente futurista para palavras de destaque */
 .text-gradient-gold {
-  background: linear-gradient(
-    120deg,
-    hsl(180, 100%, 50%) 41%,
-    hsl(var(--cyber-lime)) 100%
-  );
+  background: linear-gradient(120deg, #e8bf5e 40%, hsl(var(--cyber-lime)) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
