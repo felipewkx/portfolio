@@ -158,7 +158,7 @@
 .text-gradient-gold {
   background: linear-gradient(
     120deg,
-    hsl(180, 100%, 50%) 40%,
+    hsl(180, 100%, 50%) 41%,
     hsl(var(--cyber-lime)) 100%
   );
   -webkit-background-clip: text;
