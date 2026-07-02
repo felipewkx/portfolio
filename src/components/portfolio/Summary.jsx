@@ -1,9 +1,9 @@
-import { motion } from "framer-motion"
-import { Code2, Palette, Target } from "lucide-react"
-import { useI18n } from "@/lib/i18n"
+import { motion } from "framer-motion";
+import { Code2, Palette, Target } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
 
 export default function Summary() {
-  const { t } = useI18n()
+  const { t } = useI18n();
 
   const points = [
     {
@@ -21,10 +21,13 @@ export default function Summary() {
       title: t.summary.point3Title,
       body: t.summary.point3Body,
     },
-  ]
+  ];
 
   return (
-    <section id="about" className="mx-auto max-w-6xl px-4 py-24 sm:px-6 sm:py-32">
+    <section
+      id="about"
+      className="mx-auto max-w-6xl px-4 py-24 sm:px-6 sm:py-32"
+    >
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -45,7 +48,7 @@ export default function Summary() {
 
       <div className="mt-14 grid gap-5 md:grid-cols-3">
         {points.map((p, i) => {
-          const Icon = p.icon
+          const Icon = p.icon;
           return (
             <motion.div
               key={p.title}
@@ -55,7 +58,7 @@ export default function Summary() {
               transition={{ duration: 0.6, delay: i * 0.12 }}
               className="glass-panel group rounded-3xl p-7 transition-all duration-400 hover:gold-glow hover:-translate-y-1"
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[hsl(42_75%_64%)] to-[hsl(36_58%_48%)] text-white shadow-[0_6px_18px_hsl(38_64%_52%/0.35)]">
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-400 to-blue-600 text-white shadow-[0_6px_18px_rgba(37,99,235,0.35)]">
                 <Icon size={22} />
               </div>
               <h3 className="mt-5 font-heading text-xl font-semibold">
@@ -65,9 +68,9 @@ export default function Summary() {
                 {p.body}
               </p>
             </motion.div>
-          )
+          );
         })}
       </div>
     </section>
-  )
+  );
 }

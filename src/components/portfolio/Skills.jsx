@@ -119,7 +119,7 @@ export default function Skills() {
             >
               <summary className="flex items-center justify-between gap-4 px-6 py-5 sm:px-8">
                 <div className="flex items-center gap-4">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(42_75%_64%)] to-[hsl(36_58%_48%)] font-heading text-sm font-bold text-white">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-blue-400 to-blue-600 font-heading text-sm font-bold text-white">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
