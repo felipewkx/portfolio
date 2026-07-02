@@ -8,14 +8,6 @@ export default function LanguageSwitcher() {
     { code: "pt", label: "BRAZIL" },
   ];
 
-  // Removeu-se a tipagem ": string" para rodar em JavaScript puro
-  const getActiveStyles = (code) => {
-    if (code === "pt") {
-      return "bg-gradient-to-br from-green-600 to-green-800 text-yellow-300 border border-yellow-500/40 shadow-[0_0_12px_rgba(34,197,94,0.3)]";
-    }
-    return "bg-gradient-to-br from-red-600 to-red-800 text-white border border-white/30 shadow-[0_0_12px_rgba(239,68,68,0.3)]";
-  };
-
   return (
     <div
       className="glass-panel inline-flex items-center gap-0.5 rounded-full p-0.5"
@@ -31,7 +23,9 @@ export default function LanguageSwitcher() {
             onClick={() => setLang(opt.code)}
             aria-pressed={active}
             className={`relative rounded-full px-3 py-1 text-xs font-semibold tracking-wide transition-all duration-300 ${active
-                ? getActiveStyles(opt.code)
+                ? opt.code === "pt"
+                  ? "bg-gradient-to-br from-green-600 to-green-800 text-yellow-300 border border-yellow-500/40 shadow-[0_0_12px_rgba(34,197,94,0.3)]"
+                  : "bg-gradient-to-br from-red-600 to-red-800 text-white border border-white/30 shadow-[0_0_12px_rgba(239,68,68,0.3)]"
                 : "text-muted-foreground hover:text-foreground"
               }`}
           >
