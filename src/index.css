@@ -154,12 +154,23 @@
     0 8px 32px hsla(220, 80%, 25%, 0.2);
 }
 
-/* Gradiente futurista para palavras de destaque */
+/* Gradiente futurista premium para palavras de destaque */
 .text-gradient-gold {
-  background: linear-gradient(120deg, #e8bf5e 40%, hsl(var(--cyber-lime)) 100%);
+  /* Usa 3 pontos de cor para criar reflexo, profundidade e transição limpa */
+  background: linear-gradient(
+    125deg,
+    #ffdf7a 0%,
+    /* Ouro claro/brilhante (ponto de luz) */ #e8bf5e 45%,
+    /* Ouro base (cor que você enviou) */ #bfa15f 65%,
+    /* Ouro sombra (traz profundidade metálica) */ hsl(var(--cyber-lime)) 100%
+      /* Seu lima cibernético */
+  );
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+
+  /* Filtro opcional para dar um leve "glow" de tela tecnológica */
+  filter: drop-shadow(0 2px 8px rgba(232, 191, 94, 0.15));
 }
 
 /* ═══════════════════════════════════════════════════════════════════
