@@ -131,7 +131,7 @@ export default function Skills() {
                 </div>
                 <ChevronDown
                   size={20}
-                  className="resume-chevron shrink-0 text-[hsl(36_55%_48%)] transition-transform duration-300"
+                  className="resume-chevron shrink-0 text-[hsl(217_91%_60%)] transition-transform duration-300"
                 />
               </summary>
               <div className="px-6 pb-6 pl-[4.75rem] sm:px-8 sm:pl-[5.25rem]">

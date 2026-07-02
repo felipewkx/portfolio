@@ -86,7 +86,7 @@ export default function Projects() {
                 </span>
               </div>
               <div className="flex flex-1 flex-col px-6 pb-6 pt-2">
-                <span className="text-xs font-semibold uppercase tracking-wider text-[hsl(36_55%_48%)]">
+                <span className="text-xs font-semibold uppercase tracking-wider text-[hsl(217_91%_60%)]">
                   {c.category}
                 </span>
                 <h3 className="mt-2 font-heading text-2xl font-semibold">

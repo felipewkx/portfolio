@@ -146,7 +146,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 h-px shimmer-line" />
+        <div className="mt-10 h-px w-full block shimmer-line" />
         <div className="mt-6 flex flex-col items-center justify-between gap-2 text-xs text-muted-foreground sm:flex-row">
           <span>
             © {year} - {t.footer.rights}
