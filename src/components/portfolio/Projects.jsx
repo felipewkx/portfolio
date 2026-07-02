@@ -61,7 +61,7 @@ export default function Projects() {
         <p className="mt-4 text-muted-foreground">{t.projects.subtitle}</p>
       </motion.div>
 
-      <div className="mx-auto mt-14 grid max-w-3xl gap-7 sm:grid-cols-2">
+      <div className="mx-auto mt-14 grid max-w-md gap-7 sm:grid-cols-2">
         {projects.map((p, i) => {
           const c = p[lang];
           return (
@@ -73,12 +73,12 @@ export default function Projects() {
               transition={{ duration: 0.6, delay: i * 0.12 }}
               className="glass-panel group flex flex-col overflow-hidden rounded-3xl transition-all duration-500 hover:gold-glow hover:-translate-y-2"
             >
-              <div className="relative overflow-hidden rounded-t-3xl p-3">
-                <div className="overflow-hidden rounded-2xl">
+              <div className="relative overflow-hidden rounded-t-3xl p-3 bg-black/20">
+                <div className="overflow-hidden rounded-2xl flex justify-center">
                   <img
                     src={p.image || "/placeholder.svg"}
                     alt={`${c.title} — ${c.category}`}
-                    className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="aspect-[4/3] w-1/2 object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
                 <span className="glass-strong absolute right-5 top-5 rounded-full px-3 py-1 text-xs font-semibold text-foreground">
