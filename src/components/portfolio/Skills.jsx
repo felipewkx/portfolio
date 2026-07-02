@@ -21,13 +21,13 @@ const disciplines = [
   {
     id: "systems",
     en: {
-      title: "Interactive Design & Multimedia Production",
+      title: "Interactive Design",
       summary:
         "Bringing film-grade motion and striking aesthetics together to shape captivating digital experiences.",
       tags: ["Motion", "Video", "Editing", "Storytelling", "Visual Design"],
     },
     pt: {
-      title: "Design Interativo & Produção Multimídia",
+      title: "Design Interativo",
       summary:
         "Unindo movimento com qualidade cinematográfica e uma estética marcante para criar experiências digitais cativantes.",
       tags: ["Animação", "Vídeo", "Edição", "Narrativa", "Design Visual"],
