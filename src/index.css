@@ -154,22 +154,37 @@
     0 8px 32px hsla(220, 80%, 25%, 0.2);
 }
 
-/* Gradiente futurista premium de alto brilho */
+/* Gradiente futurista premium com brilho em loop infinito lento */
 .text-gradient-gold {
   background: linear-gradient(
     125deg,
     #ffffff 0%,
-    /* Branco puro: ponto de luz extrema (brilho) */ #fff3d1 25%,
-    /* Ouro champagne clarinho: transição suave */ #e8bf5e 60%,
-    /* Ouro base brilhante */ hsl(var(--cyber-lime)) 100%
-      /* Seu lima cibernético */
+    /* Branco puro: ponto de luz */ #fff3d1 20%,
+    /* Ouro champagne clarinho */ #e8bf5e 50%,
+    /* Ouro base brilhante */ hsl(200, 100%, 50%) 80%,
+    /* Azul neon cibernético */ #ffffff 100%
+      /* Retorno ao ponto de luz para loop perfeito */
   );
+  background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 
-  /* Glow tecnológico ligeiramente intensificado */
-  filter: drop-shadow(0 2px 12px rgba(255, 243, 209, 0.25));
+  /* Filtro de glow estático e sutil */
+  filter: drop-shadow(0 2px 12px rgba(0, 212, 255, 0.25));
+
+  /* Ativa a animação: 6 segundos, linear, infinita */
+  animation: shineLoop 6s linear infinite;
+}
+
+/* Regra de animação para mover o fundo do gradiente */
+@keyframes shineLoop {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
 }
 
 /* ═══════════════════════════════════════════════════════════════════
