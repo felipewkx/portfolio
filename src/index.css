@@ -74,19 +74,25 @@
       /* Ponto de foco Verde Tech Superior Direito */
       radial-gradient(ellipse 50% 35% at 85% 15%, #0922012f, transparent 70%),
       /* Ponto de foco Azul Navy Tech Inferior Esquerdo */
-      radial-gradient(ellipse 60% 40% at 20% 80%,
-        hsla(220, 90%, 50%, 0.15),
-        transparent 70%),
+        radial-gradient(
+          ellipse 60% 40% at 20% 80%,
+          hsla(220, 90%, 50%, 0.15),
+          transparent 70%
+        ),
       /* Glow Verde Tech */
-      radial-gradient(ellipse 60% 40% at 50% -10%,
-        hsla(71, 100%, 50%, 0.07),
-        transparent 60%),
+        radial-gradient(
+          ellipse 60% 40% at 50% -10%,
+          hsla(71, 100%, 50%, 0.07),
+          transparent 60%
+        ),
       /* Gradiente principal indo do Cinza Escuro ao Preto Puro */
-      linear-gradient(to bottom,
-        #141418 0%,
-        #0d0d10 40%,
-        #08080a 70%,
-        #000000 100%);
+        linear-gradient(
+          to bottom,
+          #141418 0%,
+          #0d0d10 40%,
+          #08080a 70%,
+          #000000 100%
+        );
     background-attachment: scroll;
   }
 
@@ -102,9 +108,11 @@
    PREMIUM BENTO GRID & TERMINAL GLASS UTILITIES
    ═══════════════════════════════════════════════════════════════════ */
 .glass-panel {
-  background: linear-gradient(135deg,
-      rgba(18, 18, 22, 0.75),
-      rgba(10, 10, 12, 0.45));
+  background: linear-gradient(
+    135deg,
+    rgba(18, 18, 22, 0.75),
+    rgba(10, 10, 12, 0.45)
+  );
   backdrop-filter: blur(20px) saturate(120%);
   -webkit-backdrop-filter: blur(20px) saturate(120%);
   border: 1px solid rgba(255, 255, 255, 0.04);
@@ -114,9 +122,11 @@
 }
 
 .glass-strong {
-  background: linear-gradient(135deg,
-      rgba(15, 15, 15, 0.993),
-      rgba(2, 2, 2, 0.925));
+  background: linear-gradient(
+    135deg,
+    rgba(15, 15, 15, 0.993),
+    rgba(2, 2, 2, 0.925)
+  );
   backdrop-filter: blur(28px) saturate(130%);
   -webkit-backdrop-filter: blur(28px) saturate(130%);
   border: 1px solid rgba(255, 255, 255, 0.07);
@@ -146,7 +156,11 @@
 
 /* Gradiente futurista para palavras de destaque */
 .text-gradient-gold {
-  background: linear-gradient(120deg, #ffffff 40%, hsl(var(--cyber-lime)) 100%);
+  background: linear-gradient(
+    120deg,
+    hsl(180, 100%, 50%) 40%,
+    hsl(var(--cyber-lime)) 100%
+  );
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -156,7 +170,6 @@
    FLOATING + NEON SHIMMER MOTION
    ═══════════════════════════════════════════════════════════════════ */
 @keyframes float-slow {
-
   0%,
   100% {
     transform: translateY(0) rotate(0deg);
@@ -168,7 +181,6 @@
 }
 
 @keyframes float-medium {
-
   0%,
   100% {
     transform: translateY(0);
@@ -190,7 +202,6 @@
 }
 
 @keyframes soft-glow {
-
   0%,
   100% {
     opacity: 0.35;
@@ -215,10 +226,12 @@
 
 /* Linha de varredura que passa pelos cards (Efeito Matrix/Tech) */
 .shimmer-line {
-  background: linear-gradient(100deg,
-      transparent 20%,
-      hsla(71, 100%, 50%, 0.4) 50%,
-      transparent 80%);
+  background: linear-gradient(
+    100deg,
+    transparent 20%,
+    hsla(71, 100%, 50%, 0.4) 50%,
+    transparent 80%
+  );
   background-size: 200% 100%;
   animation: cyber-shimmer 4s linear infinite;
 }

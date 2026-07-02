@@ -8,43 +8,43 @@ const disciplines = [
     en: {
       title: "Programming",
       summary:
-        "Development of scalable and high-performance systems with a clean architecture.",
+        "Future-proof technology engineered for maximum speed and infinite scale.",
       tags: ["React", "Next.js", "JavaScript", "Node.js", "APIs"],
     },
     pt: {
       title: "Programação",
       summary:
-        "Desenvolvimento de sistemas escaláveis e de alta performance com uma arquitetura limpa.",
+        "Tecnologia preparada para o futuro, projetada para velocidade máxima e escalabilidade infinita.",
       tags: ["React", "Next.js", "JavaScript", "Node.js", "APIs"],
     },
   },
   {
     id: "systems",
     en: {
-      title: "UX/UI & Audiovisual",
+      title: "Interactive Design & Multimedia Production",
       summary:
-        "An audiovisual background driving refined visuals, motion and engaging interfaces.",
+        "Bringing film-grade motion and striking aesthetics together to shape captivating digital experiences.",
       tags: ["Motion", "Video", "Editing", "Storytelling", "Visual Design"],
     },
     pt: {
-      title: "UX/UI & Audiovisual",
+      title: "Design Interativo & Produção Multimídia",
       summary:
-        "Uma base audiovisual que impulsiona visuais refinados, movimento e interfaces envolventes.",
+        "Unindo movimento com qualidade cinematográfica e uma estética marcante para criar experiências digitais cativantes.",
       tags: ["Animação", "Vídeo", "Edição", "Narrativa", "Design Visual"],
     },
   },
   {
     id: "design",
     en: {
-      title: "Vibe Coding",
+      title: "AI-Driven",
       summary:
-        "Rapidly turning ideas into working products with AI-assisted, iterative development.",
+        "AI-powered engineering built to transform raw concepts into market-ready software.",
       tags: ["Neural Networks", "LLMs", "Automation", "AI Models", "Database"],
     },
     pt: {
-      title: "Vibe Coding",
+      title: "Impulsionado por IA",
       summary:
-        "Transformando ideias em produtos funcionais com desenvolvimento iterativo assistido por IA.",
+        "Engenharia impulsionada por IA, desenvolvida para transformar conceitos brutos em software pronto para o mercado.",
       tags: [
         "Redes Neurais",
         "LLMs",
