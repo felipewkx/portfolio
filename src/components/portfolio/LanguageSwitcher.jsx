@@ -4,7 +4,7 @@ export default function LanguageSwitcher() {
   const { lang, setLang } = useI18n();
 
   const options = [
-    { code: "en", label: "U.S.AA" },
+    { code: "en", label: "U.S.A" },
     { code: "pt", label: "BRAZIL" },
   ];
 
@@ -23,10 +23,10 @@ export default function LanguageSwitcher() {
             onClick={() => setLang(opt.code)}
             aria-pressed={active}
             className={`relative rounded-full px-3 py-1 text-xs font-semibold tracking-wide transition-all duration-300 ${active
-              ? opt.code === "pt"
-                ? "bg-gradient-to-br from-green-600 to-green-800 text-yellow-300 border border-yellow-500/40 shadow-[0_0_12px_rgba(34,197,94,0.3)]"
-                : "bg-gradient-to-br from-red-600 to-red-800 text-white border border-white/30 shadow-[0_0_12px_rgba(239,68,68,0.3)]"
-              : "text-muted-foreground hover:text-foreground"
+                ? opt.code === "pt"
+                  ? "bg-gradient-to-br from-green-600/30 via-green-700/20 to-yellow-500/20 backdrop-blur-md text-white border border-green-400/40 shadow-[0_0_15px_rgba(34,197,94,0.25)]"
+                  : "bg-gradient-to-br from-red-600/30 via-purple-700/10 to-blue-600/30 backdrop-blur-md text-white border border-red-400/40 shadow-[0_0_15px_rgba(239,68,68,0.25)]"
+                : "text-muted-foreground hover:text-foreground"
               }`}
           >
             {opt.label}
