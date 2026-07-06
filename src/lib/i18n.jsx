@@ -25,7 +25,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "About Me",
-      body: "My passion for art and technology started early on, as I divided my time between binge-watching movies, messing around on the computer, writing scripts, and pondering the mysteries of the universe. This creative streak still shows today in my love for programming, gaming, and the nostalgic culture of the '90s and 2000s.",
+      body: "I have always been driven by innovation and imagination. As a child, I split my time between watching movies and tinkering with computers. That essence remains alive today: I am a programmer and a cinephile, drawing on my background to create unique and creative solutions.",
       point1Title: "AI & System Development",
       point1Body:
         "Building scalable, high-performance systems powered by modern AI and clean architecture.",
@@ -40,7 +40,7 @@ const translations = {
       eyebrow: "Skills & Expertise",
       title: "Professional Summary",
       subtitle:
-        "Hybrid professional with over 10 years of experience connecting Audiovisual and Technology, focused on multiplatform content, Front-End development, and UX/UI. With a background in AI (UFMS), Audiovisual (Ulbra), and Systems Dev (SENAC), I utilize advanced prompt engineering to optimize code and automate editing workflows.",
+        "Technology and media professional with over a decade of experience blending audiovisual production with software engineering. My core strengths are multiplatform content, Front-End development, and intuitive UX/UI design. Supported by specialized academic training in Artificial Intelligence (UFMS), Audiovisual Production (Ulbra), and Systems Development (SENAC), I merge these areas to optimize code and automate complex workflows. By leveraging emerging AI tools, I deliver highly efficient and innovative digital products.",
     },
     projects: {
       eyebrow: "Featured Work",
@@ -86,7 +86,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "Sobre Mim",
-      body: "Meu gosto por artes e tecnologia nasceu logo cedo: dividindo o tempo entre maratonar filmes, mexer no computador, escrever roteiros e divagar sobre os mistérios do universo. Essa veia criativa se reflete até hoje no meu gosto por programação, games, e pela cultura nostálgica dos anos 90 e 2000.",
+      body: "Sempre fui movido pela inovação e pela imaginação. Na infância, dividia as horas entre assistir filmes e mexer em computadores. Hoje, essa essência continua viva: sou programador, cinéfilo e uso a minha bagagem para me inspirar a criar soluções únicas e criativas.",
       point1Title: "IA & Desenvolvimento",
       point1Body:
         "Construção de sistemas escaláveis e de alta performance com IA moderna e arquitetura limpa.",
@@ -101,7 +101,7 @@ const translations = {
       eyebrow: "Habilidades & Especialidades",
       title: "Resumo Profissional",
       subtitle:
-        "Profissional híbrido com mais de 10 anos de experiência conectando Audiovisual e Tecnologia, focado em conteúdo multiplataforma, desenvolvimento Front-End e UX/UI. Com formação em IA (UFMS), Audiovisual (Ulbra) e Dev de Sistemas (SENAC), utilizo engenharia de prompts avançada para otimizar códigos e automatizar fluxos de edição.",
+        "Profissional de tecnologia e mídia com mais de uma década de experiência na integração de produção audiovisual e engenharia de software. Minhas principais competências abrangem conteúdo multiplataforma, desenvolvimento Front-End e design de UX/UI intuitivo. Com base em uma formação acadêmica especializada em Inteligência Artificial (UFMS), Produção Audiovisual (Ulbra) e Desenvolvimento de Sistemas (SENAC), combino essas áreas para otimizar códigos e automatizar fluxos de trabalho complexos. Ao utilizar ferramentas emergentes de IA, entrego produtos digitais altamente eficientes e inovadores.",
     },
     projects: {
       eyebrow: "Trabalhos em Destaque",
