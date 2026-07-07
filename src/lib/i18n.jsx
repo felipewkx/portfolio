@@ -40,7 +40,7 @@ const translations = {
       eyebrow: "Skills & Expertise",
       title: "Professional Summary",
       subtitle:
-        "Technology professional with over a decade of experience bridging Audiovisual Production and Software Development. Focused on Artificial Intelligence, Front-End Development, and UX/UI Design, I leverage modern prompt engineering to streamline workflows, automate processes, and build efficient, scalable, and user-centered digital products. My background in Audiovisual Production (Ulbra), Systems Development (SENAC), and Artificial Intelligence (UFMS) enables me to combine creativity, technical expertise, and user experience to deliver innovative digital solutions.",
+        "Tech professional with over a decade of experience integrating multimedia and code. Focused on AI, Front-End, and UX/UI, I leverage modern prompts to program and optimize processes, automate workflows, and develop efficient, scalable, and intuitive digital products. My academic degrees in Audiovisual Production and Artificial Intelligence, combined with a certification in Systems Development, allow me to blend creativity, logic, and user experience into innovative solutions.",
     },
     projects: {
       eyebrow: "Featured Work",
@@ -101,7 +101,7 @@ const translations = {
       eyebrow: "Habilidades & Especialidades",
       title: "Resumo Profissional",
       subtitle:
-        "Profissional de Tecnologia com mais de uma década de experiência integrando Produção Audiovisual e Desenvolvimento de Sistemas. Focado em Inteligência Artificial, Front-End e UX/UI, utilizo prompts modernos para otimizar processos, automatizar fluxos de trabalho e desenvolver produtos digitais eficientes, escaláveis e intuitivos. Minha formação em Produção Audiovisual (Ulbra), Desenvolvimento de Sistemas (SENAC) e Inteligência Artificial (UFMS) me permite unir criatividade, lógica e experiência do usuário em soluções inovadoras.",
+        "Profissional de Tecnologia com mais de uma década de experiência integrando multimídia e códigos. Focado em I.A., Front-End e UX/UI, utilizo prompts modernos para programar e otimizar processos, automatizar fluxos de trabalho e desenvolver produtos digitais eficientes, escaláveis e intuitivos. Minhas formações acadêmicas em Produção Audiovisual e Inteligência Artificial, somadas à certificação em Desenvolvimento de Sistemas, me permitem unir criatividade, lógica e experiência do usuário em soluções inovadoras.",
     },
     projects: {
       eyebrow: "Trabalhos em Destaque",
