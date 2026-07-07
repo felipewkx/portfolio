@@ -40,7 +40,7 @@ const translations = {
       eyebrow: "Skills & Expertise",
       title: "Professional Summary",
       subtitle:
-        "Technology and media professional with over a decade of experience blending audiovisual production with software engineering. My core strengths are multiplatform content, Front-End development, and intuitive UX/UI design. Supported by specialized academic training in Artificial Intelligence (UFMS), Audiovisual Production (Ulbra), and Systems Development (SENAC), I merge these areas to optimize code and automate complex workflows. By leveraging emerging AI tools, I deliver highly efficient and innovative digital products.",
+        "Technology professional with over a decade of experience bridging Audiovisual Production and Software Development. Focused on Artificial Intelligence, Front-End Development, and UX/UI Design, I leverage modern prompt engineering to streamline workflows, automate processes, and build efficient, scalable, and user-centered digital products. My background in Audiovisual Production (Ulbra), Systems Development (SENAC), and Artificial Intelligence (UFMS) enables me to combine creativity, technical expertise, and user experience to deliver innovative digital solutions.",
     },
     projects: {
       eyebrow: "Featured Work",
@@ -101,7 +101,7 @@ const translations = {
       eyebrow: "Habilidades & Especialidades",
       title: "Resumo Profissional",
       subtitle:
-        "Profissional de tecnologia e mídia com mais de uma década de experiência na integração de produção audiovisual e engenharia de software. Minhas principais competências abrangem conteúdo multiplataforma, desenvolvimento Front-End e design de UX/UI intuitivo. Com base em uma formação acadêmica especializada em Inteligência Artificial (UFMS), Produção Audiovisual (Ulbra) e Desenvolvimento de Sistemas (SENAC), combino essas áreas para otimizar códigos e automatizar fluxos de trabalho complexos. Ao utilizar ferramentas emergentes de IA, entrego produtos digitais altamente eficientes e inovadores.",
+        "Profissional de Tecnologia com mais de uma década de experiência integrando Produção Audiovisual e Desenvolvimento de Sistemas. Focado em Inteligência Artificial, Front-End e UX/UI, utilizo prompts modernos para otimizar processos, automatizar fluxos de trabalho e desenvolver produtos digitais eficientes, escaláveis e intuitivos. Minha formação em Produção Audiovisual (Ulbra), Desenvolvimento de Sistemas (SENAC) e Inteligência Artificial (UFMS) me permite unir criatividade, lógica e experiência do usuário em soluções inovadoras.",
     },
     projects: {
       eyebrow: "Trabalhos em Destaque",
