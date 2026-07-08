@@ -25,7 +25,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "About Me",
-      body: "Innovation and creativity have always been the pillars of my journey. Since childhood, I have balanced an interest in technology with a passion for filmmaking. Today, I work as a programmer and use this cultural background as a source of inspiration to develop unique and efficient technological solutions.",
+      body: "Innovation and creativity have always been the pillars of my journey. Since childhood, I have balanced an interest in technology with a passion for cinema. Today, I work as a programmer and use this cultural background as a source of inspiration to develop unique and efficient technological solutions.",
       point1Title: "AI & System Development",
       point1Body:
         "Building scalable, high-performance systems powered by modern AI and clean architecture.",
@@ -86,7 +86,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "Sobre Mim",
-      body: "A inovação e a criatividade sempre foram os pilares da minha trajetória. Desde a infância, concilio o interesse pela tecnologia com a paixão pela cinematografia. Hoje, atuo como programador e trago esse repertório cultural como fonte de inspiração para o desenvolvimento de soluções tecnológicas únicas e eficientes.",
+      body: "A inovação e a criatividade sempre foram os pilares da minha trajetória. Desde a infância, concilio o interesse pela tecnologia com a paixão pelo cinema. Hoje, atuo como programador e trago esse repertório cultural como fonte de inspiração para o desenvolvimento de soluções tecnológicas únicas e eficientes.",
       point1Title: "IA & Desenvolvimento",
       point1Body:
         "Construção de sistemas escaláveis e de alta performance com IA moderna e arquitetura limpa.",
