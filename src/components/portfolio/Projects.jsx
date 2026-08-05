@@ -1,3 +1,4 @@
+import { useState } from "react"; // Importação adicionada aqui
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
@@ -103,6 +104,8 @@ const projects = [
 
 export default function Projects() {
   const { t, lang } = useI18n();
+  // Estado para controlar quantos projetos começam visíveis (no caso, 2)
+  const [visibleCount, setVisibleCount] = useState(2);
 
   return (
     <section
@@ -125,8 +128,9 @@ export default function Projects() {
         <p className="mt-4 text-muted-foreground">{t.projects.subtitle}</p>
       </motion.div>
 
+      {/* Grid de Projetos usando .slice() para renderizar apenas os visíveis */}
       <div className="mx-auto mt-14 grid max-w-md gap-7 sm:grid-cols-2">
-        {projects.map((p, i) => {
+        {projects.slice(0, visibleCount).map((p, i) => {
           const c = p[lang];
           return (
             <motion.article
@@ -176,6 +180,18 @@ export default function Projects() {
           );
         })}
       </div>
+
+      {/* Botão "Mostrar mais" condicional e centralizado adicionado aqui */}
+      {visibleCount < projects.length && (
+        <div className="mt-12 flex justify-center">
+          <button
+            onClick={() => setVisibleCount((prev) => prev + 2)}
+            className="rounded-full bg-[hsl(217_91%_45%)] px-6 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[hsl(217_91%_40%)] hover:shadow-lg active:scale-95"
+          >
+            {lang === "pt" ? "Mostrar mais" : "Show more"}
+          </button>
+        </div>
+      )}
     </section>
   );
 }
