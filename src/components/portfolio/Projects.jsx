@@ -43,7 +43,7 @@ const projects = [
     en: {
       title: "Blockbuster Hub",
       category: "Entertainment Platform",
-      desc: "Mount your Top 5.",
+      desc: "Make your Top 5.",
     },
     pt: {
       title: "Locadora Hub",
