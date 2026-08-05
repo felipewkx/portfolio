@@ -35,6 +35,54 @@ const projects = [
       desc: "Site profissional de psicologia.",
     },
   },
+  {
+    id: "p3",
+    image: "/project-3.png",
+    year: "2026",
+    href: "https://felipewkx.github.io/blockbuster-hub/",
+    en: {
+      title: "Blockbuster Hub",
+      category: "Entertainment Platform",
+      desc: "Mount your Top 5.",
+    },
+    pt: {
+      title: "Locadora Hub",
+      category: "Plataforma de Entretenimento",
+      desc: "Monte seus 5 favoritos.",
+    },
+  },
+  {
+    id: "p4",
+    image: "/project-4.png",
+    year: "2026",
+    href: "https://felipewkx.github.io/world-cup-2026/",
+    en: {
+      title: "World Cup 2026 Simulator",
+      category: "Championship Simulator",
+      desc: "Check who might win.",
+    },
+    pt: {
+      title: "Simulador Copa do Mundo 2026",
+      category: "Simulador de Campeonato",
+      desc: "Confira quem pode ganhar.",
+    },
+  },
+  {
+    id: "p5",
+    image: "/project-5.png",
+    year: "2026",
+    href: "https://felipewkx.github.io/poke-trunfo/",
+    en: {
+      title: "PokeTrumps",
+      category: "Card Game",
+      desc: "Play with Pokémon cards.",
+    },
+    pt: {
+      title: "PokeTrunfo",
+      category: "Jogo de Cartas",
+      desc: "Jogue com cartas Pokémon.",
+    },
+  },
 ];
 
 export default function Projects() {
