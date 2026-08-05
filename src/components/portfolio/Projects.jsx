@@ -83,6 +83,22 @@ const projects = [
       desc: "Jogue com cartas Pokémon.",
     },
   },
+  {
+    id: "p6",
+    image: "/project-6.png",
+    year: "2026",
+    href: "https://felipewkx.github.io/mosquito-game/",
+    en: {
+      title: "Mosquito Game",
+      category: "Clicking Game",
+      desc: "Play hunting mosquitoes.",
+    },
+    pt: {
+      title: "Jogo do Mosquito",
+      category: "Jogo de Clicar",
+      desc: "Jogue caçando mosquitos.",
+    },
+  },
 ];
 
 export default function Projects() {
