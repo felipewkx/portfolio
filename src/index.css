@@ -113,6 +113,9 @@
   html {
     scroll-behavior: smooth;
     background: hsl(var(--background));
+
+    /* Prevent any horizontal overflow */
+    overflow-x: hidden;
   }
 
   body {
@@ -124,9 +127,37 @@
     color: hsl(var(--foreground));
 
     /*
-      /public/bg.png
-      In Vite/React, files inside /public are referenced from the root.
+      IMPORTANT: no opaque background here.
+      The fixed background lives on body::before (z-index: -1). An opaque
+      background-color on <body> would paint OVER that negative-z-index
+      layer and hide /public/bg.png. html carries the dark canvas fallback.
     */
+
+    /* Prevent any horizontal overflow */
+    overflow-x: hidden;
+
+    line-height: 1.65;
+    letter-spacing: -0.01em;
+
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /*
+    Fixed full-viewport background layer.
+    /public/bg.png is 1249x700 (16:9). Rendering it as a fixed, inset: 0
+    cover layer makes it fill the viewport on every screen size without
+    stretching/squashing, without collapsing into a tiny strip, and without
+    relying on the problematic `background-attachment: fixed` on mobile.
+  */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
     background-color: hsl(var(--background));
     background-image:
       linear-gradient(
@@ -140,25 +171,15 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed;
+    background-attachment: scroll;
 
-    /*
-      Subtle ambient lighting layered over the image.
-    */
     background-blend-mode: normal, luminosity;
-
-    line-height: 1.65;
-    letter-spacing: -0.01em;
-
-    text-rendering: optimizeLegibility;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
   }
 
   /*
     Additional readability layer without blocking clicks.
   */
-  body::before {
+  body::after {
     content: "";
     position: fixed;
     inset: 0;
@@ -650,10 +671,3 @@ html {
   }
 }
 
-/* Prevent overly aggressive background behavior on mobile */
-@media (max-width: 768px) {
-  body {
-    background-attachment: scroll;
-    background-position: center center;
-  }
-}
