@@ -136,6 +136,9 @@
     /* Prevent any horizontal overflow */
     overflow-x: hidden;
 
+    /* Prevent scroll chaining / rubber-band bounce on mobile */
+    overscroll-behavior-y: none;
+
     line-height: 1.65;
     letter-spacing: -0.01em;
 
@@ -150,13 +153,35 @@
     cover layer makes it fill the viewport on every screen size without
     stretching/squashing, without collapsing into a tiny strip, and without
     relying on the problematic `background-attachment: fixed` on mobile.
+
+    Performance notes (mobile stability):
+    - height: 100dvh tracks the dynamic viewport so the layer resizes
+      smoothly when the mobile URL bar collapses/expands.
+    - transform: translateZ(0) + will-change: transform promote the layer
+      to the GPU, preventing repaints during scroll.
+    - contain: strict isolates the layer from document layout/paint.
+    - background-blend-mode: luminosity was removed — it is extremely
+      expensive on mobile GPUs and caused the visible "jump / blur".
   */
   body::before {
     content: "";
     position: fixed;
-    inset: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100dvh;
+    height: 100vh; /* fallback for older browsers */
     z-index: -1;
     pointer-events: none;
+
+    /* Force GPU compositing — prevents repaints/blur during scroll */
+    transform: translateZ(0);
+    will-change: transform;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+
+    /* Isolate this layer from document layout/paint */
+    contain: strict;
 
     background-color: hsl(var(--background));
     background-image:
@@ -172,8 +197,6 @@
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: scroll;
-
-    background-blend-mode: normal, luminosity;
   }
 
   /*
@@ -182,9 +205,22 @@
   body::after {
     content: "";
     position: fixed;
-    inset: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100dvh;
+    height: 100vh; /* fallback for older browsers */
     z-index: -1;
     pointer-events: none;
+
+    /* Force GPU compositing — prevents repaints/blur during scroll */
+    transform: translateZ(0);
+    will-change: transform;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+
+    /* Isolate this layer from document layout/paint */
+    contain: strict;
 
     background:
       radial-gradient(
@@ -202,8 +238,6 @@
         hsl(var(--emerald) / 0.08),
         transparent 30%
       );
-
-    mix-blend-mode: screen;
   }
 
   ::selection {
