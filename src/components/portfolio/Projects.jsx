@@ -40,6 +40,22 @@ const projects = [
     id: "p3",
     image: "/project-3.png",
     year: "2026",
+    href: "https://felipewkx.github.io/poke-trunfo/",
+    en: {
+      title: "PokeTrumps",
+      category: "Card Game",
+      desc: "Play with Pokémon cards.",
+    },
+    pt: {
+      title: "PokeTrunfo",
+      category: "Jogo de Cartas",
+      desc: "Jogue com cartas Pokémon.",
+    },
+  },
+  {
+    id: "p4",
+    image: "/project-4.png",
+    year: "2026",
     href: "https://felipewkx.github.io/blockbuster-hub/",
     en: {
       title: "Blockbuster Hub",
@@ -53,35 +69,19 @@ const projects = [
     },
   },
   {
-    id: "p4",
-    image: "/project-4.png",
+    id: "p5",
+    image: "/project-5.png",
     year: "2026",
     href: "https://felipewkx.github.io/world-cup-2026/",
     en: {
       title: "World Cup 2026 Simulator",
       category: "Championship Simulator",
-      desc: "Check who might win.",
+      desc: "Simulation of the 2026 World Cup.",
     },
     pt: {
       title: "Simulador Copa do Mundo 2026",
       category: "Simulador de Campeonato",
-      desc: "Confira quem pode ganhar.",
-    },
-  },
-  {
-    id: "p5",
-    image: "/project-5.png",
-    year: "2026",
-    href: "https://felipewkx.github.io/poke-trunfo/",
-    en: {
-      title: "PokeTrumps",
-      category: "Card Game",
-      desc: "Play with Pokémon cards.",
-    },
-    pt: {
-      title: "PokeTrunfo",
-      category: "Jogo de Cartas",
-      desc: "Jogue com cartas Pokémon.",
+      desc: "Simulação da Copa do Mundo 2026.",
     },
   },
   {
