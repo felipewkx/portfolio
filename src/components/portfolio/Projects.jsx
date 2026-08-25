@@ -1,6 +1,6 @@
-import { useState } from "react"; // Importação adicionada aqui
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ChevronDown } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 
 const projects = [
@@ -76,12 +76,12 @@ const projects = [
     en: {
       title: "World Cup 2026 Simulator",
       category: "Championship Simulator",
-      desc: "Simulation of the 2026 World Cup.",
+      desc: "Generate results.",
     },
     pt: {
       title: "Simulador Copa do Mundo 2026",
       category: "Simulador de Campeonato",
-      desc: "Simulação da Copa do Mundo 2026.",
+      desc: "Gere resultados.",
     },
   },
   {
@@ -104,13 +104,15 @@ const projects = [
 
 export default function Projects() {
   const { t, lang } = useI18n();
-  // Estado para controlar quantos projetos começam visíveis (no caso, 2)
-  const [visibleCount, setVisibleCount] = useState(2);
+  // Paginação unificada: começamos com 4 projetos
+  // e revelamos em blocos de 4 (4 → 8 → 12 …), para Mobile e Desktop.
+  const [visibleCount, setVisibleCount] = useState(4);
+  const PER_PAGE = 4;
 
   return (
     <section
       id="work"
-      className="mx-auto max-w-6xl px-4 py-24 sm:px-6 sm:py-32"
+      className="mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32"
     >
       <motion.div
         initial={{ opacity: 0, y: 24 }}
@@ -128,8 +130,8 @@ export default function Projects() {
         <p className="mt-4 text-muted-foreground">{t.projects.subtitle}</p>
       </motion.div>
 
-      {/* Grid de Projetos usando .slice() para renderizar apenas os visíveis */}
-      <div className="mx-auto mt-14 grid max-w-md gap-7 sm:grid-cols-2">
+      {/* Grid: 1 coluna no Mobile, 4 colunas no Desktop */}
+      <div className="mx-auto mt-14 grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-4">
         {projects.slice(0, visibleCount).map((p, i) => {
           const c = p[lang];
           return (
@@ -138,26 +140,37 @@ export default function Projects() {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.6, delay: i * 0.12 }}
-              className="glass-panel group flex flex-col overflow-hidden rounded-3xl transition-all duration-500 hover:gold-glow hover:-translate-y-2"
+              transition={{ duration: 0.6, delay: i * 0.08 }}
+              className="group glass-panel relative flex h-full flex-col overflow-hidden rounded-3xl transition-all duration-500 hover:gold-glow hover:-translate-y-2"
             >
-              <div className="relative overflow-hidden rounded-t-3xl p-3 bg-black/20">
-                <div className="overflow-hidden rounded-2xl flex justify-center">
+              {/* Linha de destaque no topo, revelada no hover */}
+              <span className="pointer-events-none absolute inset-x-8 top-0 z-10 h-px bg-gradient-to-r from-transparent via-[hsl(217_91%_65%)] to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+
+              {/* Imagem em largura total */}
+              <div className="relative m-3 mb-0 overflow-hidden rounded-2xl bg-black/25">
+                <div className="overflow-hidden">
                   <img
                     src={p.image || "/placeholder.svg"}
                     alt={`${c.title} — ${c.category}`}
-                    className="aspect-[4/3] w-1/2 object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="aspect-[4/3] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
                   />
                 </div>
-                <span className="glass-strong absolute right-5 top-5 rounded-full px-3 py-1 text-xs font-semibold text-foreground">
+
+                {/* Velatura suave sobre a imagem para legibilidade */}
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-black/10 to-transparent opacity-70 transition-opacity duration-500 group-hover:opacity-90" />
+
+                {/* Badge de ano */}
+                <span className="glass-strong absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-semibold text-foreground transition-colors duration-300 group-hover:border-[hsl(217_91%_60%/0.5)]">
                   {p.year}
                 </span>
               </div>
-              <div className="flex flex-1 flex-col px-6 pb-6 pt-2">
-                <span className="text-xs font-semibold uppercase tracking-wider text-[hsl(217_91%_60%)]">
+
+              {/* Conteúdo */}
+              <div className="flex flex-1 flex-col px-5 pb-6 pt-4">
+                <span className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[hsl(217_91%_62%)]">
                   {c.category}
                 </span>
-                <h3 className="mt-2 font-heading text-2xl font-semibold">
+                <h3 className="mt-2 font-heading text-xl font-bold leading-snug tracking-tight text-foreground">
                   {c.title}
                 </h3>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
@@ -167,12 +180,12 @@ export default function Projects() {
                   href={p.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-[hsl(217_91%_42%)] transition-colors hover:text-[hsl(217_91%_45%)]"
+                  className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-[hsl(217_91%_55%)] transition-all duration-300 hover:text-[hsl(217_91%_70%)]"
                 >
                   {t.projects.viewLabel}
                   <ArrowUpRight
                     size={16}
-                    className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
                   />
                 </a>
               </div>
@@ -181,14 +194,18 @@ export default function Projects() {
         })}
       </div>
 
-      {/* Botão "Mostrar mais" condicional e centralizado adicionado aqui */}
+      {/* Botão "Mostrar mais" com paginação de 4 em 4 */}
       {visibleCount < projects.length && (
-        <div className="mt-12 flex justify-center">
+        <div className="mt-14 flex justify-center">
           <button
-            onClick={() => setVisibleCount((prev) => prev + 2)}
-            className="rounded-full bg-[hsl(217_91%_45%)] px-6 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[hsl(217_91%_40%)] hover:shadow-lg active:scale-95"
+            onClick={() => setVisibleCount((prev) => prev + PER_PAGE)}
+            className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[hsl(217_91%_48%)] to-[hsl(217_91%_64%)] px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-[hsl(217_91%_55%/0.25)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-[hsl(217_91%_55%/0.35)] active:translate-y-0 active:scale-95"
           >
             {lang === "pt" ? "Mostrar mais" : "Show more"}
+            <ChevronDown
+              size={16}
+              className="transition-transform duration-300 group-hover:translate-y-0.5"
+            />
           </button>
         </div>
       )}
