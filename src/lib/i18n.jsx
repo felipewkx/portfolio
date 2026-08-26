@@ -40,7 +40,7 @@ const translations = {
       eyebrow: "Skills & Expertise",
       title: "Professional Summary",
       subtitle:
-        "Originally from Campo Grande, MS (Brazil), I now work worldwide as an audiovisual producer, multimedia manager, and systems developer (Dev/Programmer). My work focuses on using Artificial Intelligence to create images and videos, automate marketing and advertising processes, and build websites and applications, always integrating multimedia and code. Specializing in AI, Front-End, and UX/UI, I leverage modern prompts to program and optimize processes, automate workflows, and develop efficient, scalable, and intuitive digital products. My degrees in Audiovisual Production and Artificial Intelligence, combined with a certification in Systems Development, allow me to blend creativity, logic, and user experience into innovative solutions.",
+        "Originally from Campo Grande - MS, I work globally as an audiovisual producer, multimedia manager, and programmer. My focus is using artificial intelligence to build engaging projects. I specialize in front-end development and UX/UI design to turn ideas into easy-to-use digital products. Backed by my studies in audiovisual production, AI, and systems development, I blend creative design with technical skill to deliver smart, complete solutions.",
     },
     projects: {
       eyebrow: "Featured Work",
@@ -101,7 +101,7 @@ const translations = {
       eyebrow: "Habilidades & Especialidades",
       title: "Resumo Profissional",
       subtitle:
-        "Natural de Campo Grande, MS (Brasil), hoje atuo globalmente como produtor audiovisual, gerente multimídia e desenvolvedor de sistemas (Dev/Programador). Meu trabalho é focado no uso de Inteligência Artificial para criar imagens e vídeos, automatizar processos de marketing e publicidade, e construir sites e aplicativos, sempre integrando multimídia e código. Especializado em IA, Front-End e UX/UI, utilizo prompts modernos para programar e otimizar processos, automatizar fluxos de trabalho e desenvolver produtos digitais eficientes, escaláveis e intuitivos. Minhas formações em Produção Audiovisual e Inteligência Artificial, combinadas com uma certificação em Desenvolvimento de Sistemas, me permitem unir criatividade, lógica e experiência do usuário em soluções inovadoras.",
+        "Natural de Campo Grande - MS, atuo globalmente como produtor audiovisual, gestor multimídia e programador. Meu foco é usar a inteligência artificial para construir projetos envolventes. Sou especializado em desenvolvimento front-end e design UX/UI para transformar ideias em produtos digitais fáceis de usar. Com o apoio dos meus estudos em produção audiovisual, IA e desenvolvimento de sistemas, misturo design criativo com habilidade técnica para entregar soluções inteligentes e completas.",
     },
     projects: {
       eyebrow: "Trabalhos em Destaque",
