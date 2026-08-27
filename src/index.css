@@ -703,5 +703,12 @@ html {
     animation-duration: 10s !important;
     animation-iteration-count: infinite !important;
   }
+
+  /* Same for the divider shimmer line — otherwise desktop OSes with
+     reduce-motion enabled would freeze the sweep. */
+  .shimmer-line {
+    animation-duration: 5s !important;
+    animation-iteration-count: infinite !important;
+  }
 }
 
