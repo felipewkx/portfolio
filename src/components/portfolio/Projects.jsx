@@ -75,12 +75,12 @@ const projects = [
     href: "https://felipewkx.github.io/world-cup-2026/",
     en: {
       title: "World Cup 2026 Simulator",
-      category: "Championship Simulator",
+      category: "Championship Simulation",
       desc: "Generate results.",
     },
     pt: {
-      title: "Simulador Copa do Mundo 2026",
-      category: "Simulador de Campeonato",
+      title: "Simulador da Copa 2026",
+      category: "Simulação do Campeonato",
       desc: "Gere resultados.",
     },
   },
