@@ -80,7 +80,7 @@ const projects = [
     },
     pt: {
       title: "Simulador da Copa 2026",
-      category: "Simulação do Campeonato",
+      category: "Simulação de Campeonato",
       desc: "Gere resultados.",
     },
   },
