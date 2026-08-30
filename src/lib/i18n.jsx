@@ -25,7 +25,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "About Me",
-      body: "My passion for cinema and my curiosity about technology have been the driving forces in my life since childhood. I have always understood that technique and art need not be separate; rather, they should complement one another. Today, I draw upon this cinematic and narrative background to fuel my professional creativity. The practical result is the development of technological tools that are customized, effective, and dynamic, all while incorporating thoughtful aesthetic design.",
+      body: "My passion for cinema and technology has driven me since childhood, demonstrating how technique and art complement each other. Today, I leverage this narrative background to channel my professional creativity. The result is the development of technological tools that are personalized, effective, and dynamic, featuring high-quality aesthetic design.",
       point1Title: "AI & System Development",
       point1Body:
         "Building scalable, high-performance systems powered by modern AI and clean architecture.",
@@ -86,7 +86,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "Sobre Mim",
-      body: "Minha paixão pelo cinema e minha curiosidade pela tecnologia têm sido as forças motrizes da minha vida desde a infância. Sempre compreendi que técnica e arte não precisam estar separadas; pelo contrário, devem complementar-se. Hoje, recorro a essa bagagem cinematográfica e narrativa para impulsionar minha criatividade profissional. O resultado prático é o desenvolvimento de ferramentas tecnológicas personalizadas, eficazes e dinâmicas, sempre incorporando um design estético bem elaborado.",
+      body: "Minha paixão pelo cinema e pela tecnologia me move desde a infância, mostrando que técnica e arte se complementam. Hoje, uso essa bagagem narrativa para transferência de minha criatividade profissional. O resultado é o desenvolvimento de ferramentas tecnológicas personalizadas, eficazes, dinâmicas e com design estético bem feito.",
       point1Title: "IA & Desenvolvimento",
       point1Body:
         "Construção de sistemas escaláveis e de alta performance com IA moderna e arquitetura limpa.",
