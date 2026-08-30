@@ -86,7 +86,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "Sobre Mim",
-      body: "Minha paixão pelo cinema e pela tecnologia me move desde a infância, mostrando que técnica e arte se complementam. Hoje, uso essa bagagem narrativa para impulsionar minha criatividade profissional. O resultado é o desenvolvimento de ferramentas tecnológicas personalizadas, eficazes, dinâmicas e com design estético bem feito.",
+      body: "Minha paixão por cinema e tecnologia me impulsiona desde a infância, demonstrando como a técnica e a arte se complementam. Hoje, utilizo essa bagagem narrativa para potencializar minha criatividade profissional. O resultado é o desenvolvimento de ferramentas tecnológicas personalizadas, eficazes e dinâmicas, com um design estético de alta qualidade.",
       point1Title: "IA & Desenvolvimento",
       point1Body:
         "Construção de sistemas escaláveis e de alta performance com IA moderna e arquitetura limpa.",
