@@ -25,7 +25,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "About Me",
-      body: "My passion for cinema and technology has driven me since childhood, demonstrating how technique and art complement each other. Today, I leverage this narrative background to channel my professional creativity. The result is the development of technological tools that are personalized, effective, and dynamic, featuring high-quality aesthetic design.",
+      body: "My passion for cinema and technology has driven me since childhood, demonstrating how technique and art complement each other. Today, I leverage this narrative background to boost my professional creativity. The result is the development of technological tools that are personalized, effective, and dynamic, featuring high-quality aesthetic design.",
       point1Title: "AI & System Development",
       point1Body:
         "Building scalable, high-performance systems powered by modern AI and clean architecture.",
@@ -86,7 +86,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "Sobre Mim",
-      body: "Minha paixão pelo cinema e pela tecnologia me move desde a infância, mostrando que técnica e arte se complementam. Hoje, uso essa bagagem narrativa para transferência de minha criatividade profissional. O resultado é o desenvolvimento de ferramentas tecnológicas personalizadas, eficazes, dinâmicas e com design estético bem feito.",
+      body: "Minha paixão pelo cinema e pela tecnologia me move desde a infância, mostrando que técnica e arte se complementam. Hoje, uso essa bagagem narrativa para impulsionar minha criatividade profissional. O resultado é o desenvolvimento de ferramentas tecnológicas personalizadas, eficazes, dinâmicas e com design estético bem feito.",
       point1Title: "IA & Desenvolvimento",
       point1Body:
         "Construção de sistemas escaláveis e de alta performance com IA moderna e arquitetura limpa.",
