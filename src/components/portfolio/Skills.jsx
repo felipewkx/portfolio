@@ -96,7 +96,7 @@ export default function Skills() {
         transition={{ duration: 0.7 }}
         className="text-center"
       >
-        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(217_91%_45%)]">
+        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(330_75%_50%)]">
           {t.skills.eyebrow}
         </span>
         <h2 className="mt-4 text-balance font-heading text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
@@ -119,7 +119,8 @@ export default function Skills() {
             >
               <summary className="flex items-center justify-between gap-4 px-6 py-5 sm:px-8">
                 <div className="flex items-center gap-4">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-blue-400 to-blue-600 font-heading text-sm font-bold text-white">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(43_77%_60%)] to-[hsl(38_60%_38%)]
+ font-heading text-sm font-bold text-white">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
@@ -131,7 +132,7 @@ export default function Skills() {
                 </div>
                 <ChevronDown
                   size={20}
-                  className="resume-chevron shrink-0 text-[hsl(217_91%_60%)] transition-transform duration-300"
+                  className="resume-chevron shrink-0 text-[hsl(330_75%_50%/0.5)] transition-transform duration-300"
                 />
               </summary>
               <div className="px-6 pb-6 pl-[4.75rem] sm:px-8 sm:pl-[5.25rem]">

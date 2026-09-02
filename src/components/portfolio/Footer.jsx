@@ -74,21 +74,22 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#0A0A0C] via-[#021102] to-[#0A0A0C] border border-[#00FF41]/10 shadow-[0_0_15px_rgba(0,255,65,0.05)]">
-                <svg width="0" height="0" className="absolute">
-                  <linearGradient
-                    id="matrix-g"
-                    x1="0%"
-                    y1="100%"
-                    x2="0%"
-                    y2="0%"
-                  >
-                    <stop offset="0%" stopColor="#003B00" />
-                    <stop offset="100%" stopColor="#00FF41" />
-                  </linearGradient>
-                </svg>
-                <Zap className="h-5 w-5" stroke="url(#matrix-g)" />
-              </span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#0A0A0C] via-[#1A1405] to-[#0A0A0C] border border-[#FFD700]/20 shadow-[0_0_15px_rgba(255,215,0,0.15)]">
+  <svg width="0" height="0" className="absolute">
+    <linearGradient
+      id="matrix-g"
+      x1="0%"
+      y1="100%"
+      x2="0%"
+      y2="0%"
+    >
+      <stop offset="0%" stopColor="#B8860B" />
+      <stop offset="100%" stopColor="#FFD700" />
+    </linearGradient>
+  </svg>
+  <Zap className="h-5 w-5" stroke="url(#matrix-g)" />
+</span>
+
 
               <span className="font-heading text-lg font-semibold tracking-tight">
                 Felipe Walker
@@ -100,7 +101,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(217_91%_45%)]">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(330_75%_50%)]">
               {t.footer.nav}
             </h4>
             <ul className="mt-4 flex flex-col gap-2.5">
@@ -118,7 +119,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(217_91%_45%)]">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(330_75%_50%)]">
               {t.footer.social}
             </h4>
             <div className="mt-4 flex flex-col gap-2">

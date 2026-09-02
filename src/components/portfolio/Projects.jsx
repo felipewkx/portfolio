@@ -121,7 +121,7 @@ export default function Projects() {
         transition={{ duration: 0.7 }}
         className="mx-auto max-w-3xl text-center"
       >
-        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(217_91%_45%)]">
+        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(330_75%_50%)]">
           {t.projects.eyebrow}
         </span>
         <h2 className="mt-4 text-balance font-heading text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
@@ -160,14 +160,14 @@ export default function Projects() {
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-black/10 to-transparent opacity-70 transition-opacity duration-500 group-hover:opacity-90" />
 
                 {/* Badge de ano */}
-                <span className="glass-strong absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-semibold text-foreground transition-colors duration-300 group-hover:border-[hsl(217_91%_60%/0.5)]">
+                <span className="glass-strong absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-semibold text-foreground transition-colors duration-300 group-hover:border-[hsl(330_75%_50%/0.5)]">
                   {p.year}
                 </span>
               </div>
 
               {/* Conteúdo */}
               <div className="flex flex-1 flex-col px-5 pb-6 pt-4">
-                <span className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[hsl(217_91%_62%)]">
+                <span className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[hsl(330_75%_50%)]">
                   {c.category}
                 </span>
                 <h3 className="mt-2 font-heading text-xl font-bold leading-snug tracking-tight text-foreground">
@@ -180,7 +180,9 @@ export default function Projects() {
                   href={p.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-[hsl(217_91%_55%)] transition-all duration-300 hover:text-[hsl(217_91%_70%)]"
+className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-[hsl(330_75%_50%)] transition-all duration-300 hover:text-[hsl(330_85%_60%)]"
+
+
                 >
                   {t.projects.viewLabel}
                   <ArrowUpRight
@@ -199,7 +201,7 @@ export default function Projects() {
         <div className="mt-14 flex justify-center">
           <button
             onClick={() => setVisibleCount((prev) => prev + PER_PAGE)}
-            className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[hsl(217_91%_48%)] to-[hsl(217_91%_64%)] px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-[hsl(217_91%_55%/0.25)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-[hsl(217_91%_55%/0.35)] active:translate-y-0 active:scale-95"
+className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[hsl(43_77%_60%)] to-[hsl(38_60%_38%)] px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-[hsl(41_68%_49%/0.25)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-[hsl(41_68%_49%/0.35)] active:translate-y-0 active:scale-95"
           >
             {lang === "pt" ? "Mostrar mais" : "Show more"}
             <ChevronDown

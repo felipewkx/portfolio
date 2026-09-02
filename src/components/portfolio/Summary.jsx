@@ -35,7 +35,7 @@ export default function Summary() {
         transition={{ duration: 0.7 }}
         className="mx-auto max-w-3xl text-center"
       >
-        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(217_91%_45%)]">
+        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(330_75%_50%)]">
           {t.summary.eyebrow}
         </span>
         <h2 className="mt-4 text-balance font-heading text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
@@ -58,7 +58,8 @@ export default function Summary() {
               transition={{ duration: 0.6, delay: i * 0.12 }}
               className="glass-panel group rounded-3xl p-7 transition-all duration-400 hover:gold-glow hover:-translate-y-1"
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-400 to-blue-600 text-white shadow-[0_6px_18px_rgba(37,99,235,0.35)]">
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[hsl(43_77%_60%)] to-[hsl(38_60%_38%)]
+ text-white shadow-[0_6px_18px_rgba(37,99,235,0.35)]">
                 <Icon size={22} />
               </div>
               <h3 className="mt-5 font-heading text-xl font-semibold">
