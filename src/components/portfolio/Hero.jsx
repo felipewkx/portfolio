@@ -23,12 +23,12 @@ export default function Hero() {
         transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         className="flex-1 text-center lg:text-left"
       >
-<span className="glass-panel inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium tracking-wide text-[hsl(43_80%_42%)]">
+<span className="glass-panel inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium tracking-wide text-[hsl(75_100%_50%)]">
           <Sparkles size={14} />
           {t.hero.eyebrow}
         </span>
 
-        <h1 className="text-gradient-gold mt-6 text-balance font-heading text-5xl font-bold leading-[1.05] tracking-tight pr-4">
+        <h1 className="text-gradient-gold mt-6 text-balance font-heading text-4xl font-bold leading-[1.05] tracking-tight pr-4">
           {" "}
           {t.hero.titleA} <br /> {t.hero.titleB}{" "}
           <span className="text-gradient-gold pr-2"> {t.hero.titleC} </span>
