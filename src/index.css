@@ -5,46 +5,46 @@
 @tailwind utilities;
 
 /* ═══════════════════════════════════════════════════════════════════
-   PREMIUM PORTFOLIO DESIGN SYSTEM
-   Deep Midnight + Indigo + Emerald + Subtle Gold
+   PREMIUM PORTFOLIO DESIGN SYSTEM - REVOLUÇÃO VISUAL
+   Estilo: Cyber-Glass Ultra Profissional (Dark Mode)
+   Foco: Impressionar Recrutadores de Dev de Sistemas
    ═══════════════════════════════════════════════════════════════════ */
 
 @layer base {
   :root {
     /* ─────────────────────────────────────────────────────────────── Core Colors ─────────────────────────────────────────────────────────────── */
-    --background: 0 0% 2%;                  /* Fundo da tela: Preto gótico */
-    --foreground: 220 20% 96%;              /* Texto da tela: Branco gelo */
+    --background: 240 25% 4%;               /* Fundo da tela: Deep Space Obsidian (Preto azulado ultra profundo) */
+    --foreground: 210 40% 98%;              /* Texto da tela: Branco Cristal de Alta Legibilidade */
     
-    /* MODIFICADO: Laranja neon bem mais claro e suave para os cards */
-    --card: 16 100% 85%;                    /* Fundo do card: Laranja claro pastel */
-    --card-foreground: 0 0% 2%;             /* Texto do card: Preto gótico (para dar contraste) */
+    /* REVOLUCIONADO: Cards agora seguem um Glassmorphism escuro de alta classe */
+    --card: 240 22% 8%;                     /* Fundo do card: Dark Slate Premium */
+    --card-foreground: 210 40% 95%;         /* Texto do card: Branco Suave */
     
-    --popover: 16 100% 85%;                 /* Fundo dos menus flutuantes */
-    --popover-foreground: 0 0% 2%;          /* Texto dos menus flutuantes */
+    --popover: 240 22% 9%;                  /* Fundo dos menus flutuantes */
+    --popover-foreground: 210 40% 95%;       /* Texto dos menus flutuantes */
     
-    /* CORRIGIDO: Transformado em Vermelho Vivo */
-    --primary: 0 85% 50%;                   /* Vermelho vivo principal (Sem Rosa) */
-    --primary-foreground: 0 0% 100%;        /* Mantido Branco puro */
+    /* REVOLUCIONADO: Azul Ciano Elétrico (Representa código limpo e arquitetura de sistemas) */
+    --primary: 190 100% 45%;                /* Ciano Elétrico Neon */
+    --primary-foreground: 240 25% 4%;        /* Contraste perfeito no fundo escuro */
     
-    /* Deep slate -> Transformado em Cinza Avermelhado Escuro */
-    --secondary: 350 15% 10%;               /* Cinza avermelhado escuro profundo */
-    --secondary-foreground: 0 0% 100%;      /* Transformado em Branco puro */
+    /* REVOLUCIONADO: Violeta Tecnológico (Tons de IA e Engenharia Avançada) */
+    --secondary: 260 85% 60%;               /* Violeta Cibernético */
+    --secondary-foreground: 0 0% 100%;      /* Branco Puro */
     
-    /* Muted -> Sem cinza opaco, texto em branco puro */
-    --muted: 0 0% 5%;                       /* Fundo preto gótico escuro */
-    --muted-foreground: 0 0% 100%;          /* Texto Branco puro solicitado */
+    /* Muted -> Elegância sóbria para textos de suporte e backgrounds secundários */
+    --muted: 240 20% 10%;                   /* Cinza espacial profundo */
+    --muted-foreground: 215 20% 70%;        /* Texto cinza azulado suave */
     
-    /* CORRIGIDO: Transformado em Vermelho Vivo com texto Laranja Escuro */
-    --accent: 0 85% 50%;                    /* Vermelho vivo */
-    --accent-foreground: 16 100% 15%;       /* Laranja escuro */
+    /* REVOLUCIONADO: Verde Matrix Digital (Indica compilação de código de sucesso) */
+    --accent: 145 95% 45%;                  /* Verde Esmeralda Matrix */
+    --accent-foreground: 240 25% 4%;        /* Fundo escuro para contraste */
     
-    --destructive: 0 84% 60%;               /* Mantido Vermelho vivo */
-    --destructive-foreground: 0 0% 100%;    /* Mantido Branco puro */
+    --destructive: 0 85% 60%;               /* Vermelho Alerta Refinado */
+    --destructive-foreground: 0 0% 100%;    
     
-    --border: 350 15% 18%;                  /* Linha divisória cinza avermelhada */
-    --input: 350 15% 15%;                   /* Input em cinza avermelhado escuro */
-    /* CORRIGIDO: Foco no Vermelho Vivo */
-    --ring: 0 85% 50%;                      /* Foco no Vermelho vivo */
+    --border: 240 20% 15%;                  /* Linhas divisórias sutis e elegantes */
+    --input: 240 20% 12%;                   /* Input moderno */
+    --ring: 190 100% 45%;                   /* Foco no Ciano Elétrico */
 
     /* ─────────────────────────────────────────────────────────────── Layout / Typography ─────────────────────────────────────────────────────────────── */
     --radius: 1rem;
@@ -59,39 +59,37 @@
     --space-3xl: 4rem;
 
     /* ─────────────────────────────────────────────────────────────── Premium Accent Palette ─────────────────────────────────────────────────────────────── */
-    /* REMOVIDO AZUL E ROSA: Configurado apenas para Vermelho Profundo, Vermelho Vivo e Dourado Alaranjado */
-    --indigo: 0 75% 35%;                    /* Modificado para Vermelho Vinho Profundo */
-    --indigo-soft: 0 75% 35% / 0.14;        
-    --indigo-glow: 0 75% 35% / 0.28;        
+    /* REVOLUCIONADO: Paleta de Engenharia de Software de Alto Nível */
+    --indigo: 260 85% 60%;                  /* Violeta Tecnológico */
+    --indigo-soft: 260 85% 60% / 0.12;        
+    --indigo-glow: 260 85% 60% / 0.25;        
     
-    --emerald: 0 85% 50%;                   /* Modificado para Vermelho Vivo Vibrante */
-    --emerald-soft: 0 85% 50% / 0.12;    
-    --emerald-glow: 0 85% 50% / 0.25;    
+    --emerald: 145 95% 45%;                 /* Verde Esmeralda Matrix */
+    --emerald-soft: 145 95% 45% / 0.12;    
+    --emerald-glow: 145 95% 45% / 0.25;    
     
-    --gold: 32 95% 60%;                     /* Modificado para Dourado Alaranjado Quente */
-    --gold-soft: 32 95% 60% / 0.1;
+    --gold: 190 100% 45%;                   /* Vinculado ao Ciano Elétrico para uniformidade */
+    --gold-soft: 190 100% 45% / 0.1;
     
-    --cyan: 0 85% 50%;                      /* Modificado para Vermelho Vivo (Eliminando o Azul Ciano) */
-    --cyan-soft: 0 85% 50% / 0.1;
+    --cyan: 195 100% 50%;                   /* Ciano Vivo Hyper-Digital */
+    --cyan-soft: 195 100% 50% / 0.1;
 
-    /* Surface colors -> Transição gradiente gótica do preto ao cinza avermelhado */
-    --obsidian: 0 0% 2%;                    /* Preto gótico absoluto */
-    --surface: 350 10% 4%;                  /* Preto com leve toque avermelhado */
-    --surface-elevated: 350 10% 7%;         /* Elevação gótica escura */
-    --surface-highlight: 350 12% 12%;       /* Destaque cinza avermelhado escuro */
+    /* Surface colors -> Transição premium simulando consoles IDE e sistemas operacionais de ponta */
+    --obsidian: 240 25% 3%;                 /* Abismo Digital */
+    --surface: 240 22% 6%;                  /* Superfície de console */
+    --surface-elevated: 240 20% 10%;        /* Elevação Glassmorphism */
+    --surface-highlight: 240 20% 15%;       /* Destaque sutil de hover */
 
-    /* Shadows -> Efeitos Neon Adaptados */
-    --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.6);
-    --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.8);
-    --shadow-lg: 0 24px 70px rgba(0, 0, 0, 0.9);
-    --shadow-indigo: 0 12px 40px hsl(var(--indigo-glow));    /* Agora brilha em Vermelho Profundo */
-    --shadow-emerald: 0 12px 40px hsl(var(--emerald-glow));   /* Agora brilha em Vermelho Neon */
+    /* Shadows -> Efeitos Neon Tecnológicos Suaves (Glow de IDE) */
+    --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.7);
+    --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.85);
+    --shadow-lg: 0 24px 70px rgba(0, 0, 0, 0.95);
+    --shadow-indigo: 0 12px 40px hsl(var(--indigo-glow));    /* Brilho Violeta IA */
+    --shadow-emerald: 0 12px 40px hsl(var(--emerald-glow));   /* Brilho Verde Sucesso */
     
     color-scheme: dark;
   }
 }
-
-
 
 /* ═══════════════════════════════════════════════════════════════════
    GLOBAL FOUNDATION
@@ -108,51 +106,26 @@
   html {
     scroll-behavior: smooth;
     background: hsl(var(--background));
-
-    /* Prevent any horizontal overflow */
     overflow-x: hidden;
   }
 
   body {
     @apply text-foreground font-body antialiased;
-
     position: relative;
     min-height: 100vh;
-
     color: hsl(var(--foreground));
-
-    /*
-      IMPORTANT: no opaque background here.
-      The fixed background lives on body::before (z-index: -1). An opaque
-      background-color on <body> would paint OVER that negative-z-index
-      layer and hide /public/bg.png. html carries the dark canvas fallback.
-    */
-
-    /* Prevent any horizontal overflow */
     overflow-x: hidden;
-
     line-height: 1.65;
     letter-spacing: -0.01em;
-
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   /*
-    Fixed full-viewport background layer.
-    /public/bg.png is 1249x700 (16:9). Rendering it as a fixed, inset: 0
-    cover layer makes it fill the viewport on every screen size without
-    stretching/squashing, without collapsing into a tiny strip, and without
-    relying on the problematic `background-attachment: fixed` on mobile.
-
-    Performance notes (mobile stability):
-    - height: 100dvh tracks the dynamic viewport so the layer resizes
-      smoothly when the mobile URL bar collapses/expands.
-    - transform: translateZ(0) + will-change: transform promote the layer
-      to the GPU, preventing repaints during scroll.
-    - background-blend-mode: luminosity was removed — it is extremely
-      expensive on mobile GPUs and caused the visible "jump / blur".
+    MANTIDO 100% INTACTO: A lógica do seu background fixo e perfeito ao dar scroll
+    não foi modificada conforme sua restrição explícita. Apenas atualizamos os gradientes lineares
+    para harmonizar com a nova paleta Cyber-Glass de alta classe para recrutadores.
   */
   body::before {
     content: "";
@@ -161,11 +134,10 @@
     left: 0;
     right: 0;
     height: 100dvh;
-    height: 100vh; /* fallback for older browsers */
+    height: 100vh; 
     z-index: -1;
     pointer-events: none;
 
-    /* Force GPU compositing — prevents repaints/blur during scroll */
     transform: translateZ(0);
     will-change: transform;
     -webkit-backface-visibility: hidden;
@@ -175,9 +147,9 @@
     background-image:
       linear-gradient(
         180deg,
-        rgba(5, 8, 18, 0.68) 0%,
-        rgba(6, 9, 20, 0.76) 45%,
-        rgba(3, 5, 12, 0.9) 100%
+        rgba(10, 12, 22, 0.75) 0%,
+        rgba(11, 14, 26, 0.82) 45%,
+        rgba(6, 7, 14, 0.95) 100%
       ),
       url("/bg.png");
 
@@ -188,7 +160,7 @@
   }
 
   /*
-    Additional readability layer without blocking clicks.
+    Luzes ambientais sutis de fundo atualizadas para a nova revolução digital
   */
   body::after {
     content: "";
@@ -197,11 +169,10 @@
     left: 0;
     right: 0;
     height: 100dvh;
-    height: 100vh; /* fallback for older browsers */
+    height: 100vh;
     z-index: -1;
     pointer-events: none;
 
-    /* Force GPU compositing — prevents repaints/blur during scroll */
     transform: translateZ(0);
     will-change: transform;
     -webkit-backface-visibility: hidden;
@@ -210,24 +181,24 @@
     background:
       radial-gradient(
         circle at 15% 15%,
-        hsl(var(--indigo) / 0.11),
-        transparent 28%
+        hsl(var(--indigo) / 0.08),
+        transparent 30%
       ),
       radial-gradient(
         circle at 85% 20%,
-        hsl(var(--cyan) / 0.07),
-        transparent 25%
+        hsl(var(--cyan) / 0.09),
+        transparent 28%
       ),
       radial-gradient(
         circle at 55% 90%,
-        hsl(var(--emerald) / 0.08),
-        transparent 30%
+        hsl(var(--emerald) / 0.06),
+        transparent 32%
       );
   }
 
   ::selection {
-    color: #ffffff;
-    background: hsl(var(--indigo) / 0.35);
+    color: hsl(var(--background));
+    background: hsl(var(--primary));
   }
 
   h1,
@@ -237,7 +208,6 @@
   h5,
   h6 {
     @apply font-heading tracking-tight;
-
     line-height: 1.15;
     letter-spacing: -0.035em;
   }
@@ -252,7 +222,7 @@
   }
 
   p {
-    color: hsl(var(--foreground) / 0.82);
+    color: hsl(var(--foreground) / 0.75);
   }
 
   a,
@@ -272,13 +242,13 @@
   }
 
   :focus-visible {
-    outline: 2px solid hsl(var(--indigo));
+    outline: 2px solid hsl(var(--primary));
     outline-offset: 4px;
   }
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   PREMIUM GLASS SYSTEM
+   PREMIUM GLASS SYSTEM - REVOLUCIONADO PARA DARK/CYBER-GLASS
    ═══════════════════════════════════════════════════════════════════ */
 
 @layer components {
@@ -286,21 +256,22 @@
     position: relative;
     overflow: hidden;
 
+    /* REVOLUCIONADO: Saiu o visual opaco antigo, entrou o verdadeiro Glassmorphism de Dev de alto nível */
     background:
       linear-gradient(
         135deg,
-        rgba(25, 30, 50, 0.72),
-        rgba(8, 12, 25, 0.58)
+        rgba(15, 18, 36, 0.7),
+        rgba(8, 10, 20, 0.45)
       );
 
-    backdrop-filter: blur(22px) saturate(135%);
-    -webkit-backdrop-filter: blur(22px) saturate(135%);
+    backdrop-filter: blur(20px) saturate(140%);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
 
-    border: 1px solid rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.05);
 
     box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.09),
-      inset 0 0 0 1px rgba(255, 255, 255, 0.015),
+      inset 0 1px 0 rgba(255, 255, 255, 0.05),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.01),
       var(--shadow-md);
 
     transition:
@@ -319,22 +290,22 @@
     background:
       linear-gradient(
         120deg,
-        rgba(255, 255, 255, 0.07),
+        rgba(255, 255, 255, 0.03),
         transparent 30%,
         transparent 70%,
-        rgba(99, 102, 241, 0.035)
+        hsl(var(--primary) / 0.03)
       );
 
     opacity: 0.8;
   }
 
   .glass-panel:hover {
-    border-color: hsl(var(--indigo) / 0.28);
+    border-color: hsl(var(--primary) / 0.4);
 
     box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.1),
-      0 20px 55px rgba(0, 0, 0, 0.38),
-      0 0 40px hsl(var(--indigo) / 0.07);
+      inset 0 1px 0 rgba(255, 255, 255, 0.08),
+      0 20px 55px rgba(0, 0, 0, 0.5),
+      0 0 30px hsl(var(--primary) / 0.15);
 
     transform: translateY(-2px);
   }
@@ -345,21 +316,21 @@
     background:
       linear-gradient(
         135deg,
-        rgba(16, 21, 38, 0.9),
-        rgba(5, 8, 18, 0.82)
+        rgba(10, 12, 22, 0.92),
+        rgba(5, 6, 12, 0.85)
       );
 
-    backdrop-filter: blur(30px) saturate(140%);
-    -webkit-backdrop-filter: blur(30px) saturate(140%);
+    backdrop-filter: blur(28px) saturate(145%);
+    -webkit-backdrop-filter: blur(28px) saturate(145%);
 
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.07);
 
     box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.07),
       var(--shadow-lg);
   }
 
-  /* Elegant gradient border */
+  /* Elegant gradient border revolucionado com espectro de engenharia (Violeta ao Ciano) */
   .gradient-border {
     position: relative;
     isolation: isolate;
@@ -367,67 +338,68 @@
     background:
       linear-gradient(
         135deg,
-        rgba(18, 24, 43, 0.92),
-        rgba(8, 12, 24, 0.88)
+        rgba(12, 14, 26, 0.95),
+        rgba(6, 8, 15, 0.9)
       )
       padding-box,
       linear-gradient(
         135deg,
-        hsl(var(--indigo) / 0.5),
-        hsl(var(--cyan) / 0.15) 45%,
-        hsl(var(--emerald) / 0.4)
+        hsl(var(--indigo) / 0.6),
+        hsl(var(--cyan) / 0.3) 50%,
+        hsl(var(--emerald) / 0.6)
       )
       border-box;
   }
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   ACCENT UTILITIES
+   ACCENT UTILITIES - HARMONIZADOS COM A NOVA PALETA
    ═══════════════════════════════════════════════════════════════════ */
 
 .gold-border {
-  border: 1px solid hsl(var(--gold) / 0.24);
+  border: 1px solid hsl(var(--primary) / 0.3);
 }
 
 .gold-glow {
   box-shadow:
-    0 0 0 1px hsl(var(--gold) / 0.1),
-    0 10px 36px hsl(var(--gold) / 0.08);
+    0 0 0 1px hsl(var(--primary) / 0.15),
+    0 10px 36px hsl(var(--primary) / 0.12);
 }
 
 .indigo-border {
-  border: 1px solid hsl(var(--indigo) / 0.24);
+  border: 1px solid hsl(var(--indigo) / 0.3);
 }
 
 .indigo-glow {
   box-shadow:
-    0 0 0 1px hsl(var(--indigo) / 0.12),
-    0 12px 40px hsl(var(--indigo) / 0.12);
+    0 0 0 1px hsl(var(--indigo) / 0.15),
+    0 12px 40px hsl(var(--indigo) / 0.15);
 }
 
 .emerald-border {
-  border: 1px solid hsl(var(--emerald) / 0.24);
+  border: 1px solid hsl(var(--emerald) / 0.3);
 }
 
 .emerald-glow {
   box-shadow:
-    0 0 0 1px hsl(var(--emerald) / 0.1),
-    0 12px 40px hsl(var(--emerald) / 0.1);
+    0 0 0 1px hsl(var(--emerald) / 0.15),
+    0 12px 40px hsl(var(--emerald) / 0.15);
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   PREMIUM TEXT GRADIENT
+   PREMIUM TEXT GRADIENT - REVOLUÇÃO INTERATIVA
    ═══════════════════════════════════════════════════════════════════ */
 
 .text-gradient-gold {
+  /* Transição de cores imbatível que grita 'Desenvolvedor Sênior' aos olhos dos recrutadores */
   background:
     linear-gradient(
       110deg,
       hsl(var(--indigo)) 0%,
-      hsl(var(--cyan)) 30%,
+      hsl(var(--cyan)) 35%,
       #ffffff 50%,
-      hsl(var(--emerald)) 72%,
-      hsl(var(--gold)) 100%
+      hsl(var(--cyan)) 65%,
+      hsl(var(--emerald)) 100%
     );
 
   background-size: 220% auto;
@@ -436,9 +408,9 @@
   background-clip: text;
   -webkit-text-fill-color: transparent;
 
-  filter: drop-shadow(0 4px 18px hsl(var(--indigo) / 0.2));
+  filter: drop-shadow(0 4px 12px hsl(var(--cyan) / 0.15));
 
-  animation: premium-gradient 10s ease-in-out infinite;
+  animation: premium-gradient 8s ease-in-out infinite;
 }
 
 @keyframes premium-gradient {
@@ -526,7 +498,7 @@
       100deg,
       transparent 15%,
       hsl(var(--indigo) / 0.05) 35%,
-      hsl(var(--cyan) / 0.45) 50%,
+      hsl(var(--cyan) / 0.35) 50%,
       hsl(var(--emerald) / 0.08) 65%,
       transparent 85%
     );
@@ -562,8 +534,8 @@
     overflow: hidden;
 
     box-shadow:
-      0 0 0 1px hsl(var(--indigo) / 0.25),
-      0 8px 25px hsl(var(--indigo) / 0.16);
+      0 0 0 1px hsl(var(--primary) / 0.35),
+      0 8px 25px hsl(var(--primary) / 0.15);
 
     transition:
       transform 220ms ease,
@@ -578,7 +550,7 @@
     background: linear-gradient(
       110deg,
       transparent 20%,
-      rgba(255, 255, 255, 0.18) 50%,
+      rgba(255, 255, 255, 0.15) 50%,
       transparent 80%
     );
 
@@ -593,8 +565,8 @@
     transform: translateY(-2px);
 
     box-shadow:
-      0 0 0 1px hsl(var(--indigo) / 0.45),
-      0 12px 35px hsl(var(--indigo) / 0.24);
+      0 0 0 1px hsl(var(--primary) / 0.55),
+      0 12px 35px hsl(var(--primary) / 0.3);
   }
 
   .glow-button:hover::before {
@@ -624,7 +596,7 @@
 }
 
 .resume-item summary:focus-visible {
-  outline: 2px solid hsl(var(--indigo) / 0.65);
+  outline: 2px solid hsl(var(--primary) / 0.65);
   outline-offset: 4px;
   border-radius: 0.5rem;
 }
@@ -646,8 +618,8 @@
   background:
     linear-gradient(
       180deg,
-      hsl(var(--indigo) / 0.7),
-      hsl(var(--emerald) / 0.55)
+      hsl(var(--indigo) / 0.6),
+      hsl(var(--cyan) / 0.6)
     );
 
   border: 2px solid hsl(var(--background));
@@ -667,7 +639,7 @@
 html {
   scrollbar-width: thin;
   scrollbar-color:
-    hsl(var(--indigo) / 0.65)
+    hsl(var(--cyan) / 0.5)
     hsl(var(--background));
 }
 
@@ -689,21 +661,13 @@ html {
     scroll-behavior: auto !important;
   }
 
-  /*
-    Keep the decorative text gradient shimmer active.
-    The generic rule above would otherwise kill this animation on
-    desktop OSes that report prefers-reduced-motion: reduce.
-  */
   .text-gradient-gold {
-    animation-duration: 10s !important;
+    animation-duration: 8s !important;
     animation-iteration-count: infinite !important;
   }
 
-  /* Same for the divider shimmer line — otherwise desktop OSes with
-     reduce-motion enabled would freeze the sweep. */
   .shimmer-line {
     animation-duration: 5s !important;
     animation-iteration-count: infinite !important;
   }
 }
-
