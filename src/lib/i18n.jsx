@@ -12,9 +12,9 @@ const translations = {
     },
     hero: {
       eyebrow: "AI · System Development · Audiovisual",
-      titleA: "Creative Spirit.",
+      titleA: "CREATIVE SPIRIT.",
       titleB: "",
-      titleC: "Trusted Results.",
+      titleC: "TRUSTED RESULTS.",
       lead: "Combining Software Development, Artificial Intelligence and Audiovisual to build high-quality digital products.",
       ctaPrimary: "Main Projects",
       ctaSecondary: "Get in Touch",
@@ -73,9 +73,9 @@ const translations = {
     },
     hero: {
       eyebrow: "IA · Desenvolvimento de Sistemas · Audiovisual",
-      titleA: "Espírito Criativo.",
+      titleA: "ESPÍRITO CRIATIVO.",
       titleB: "",
-      titleC: "Resultados Confiáveis.",
+      titleC: "RESULTADOS CONFIÁVEIS.",
       lead: "Combinando Desenvolvimento de Sistemas, Inteligência Artificial e Audiovisual para construir produtos digitais de alta qualidade.",
       ctaPrimary: "Principais Projetos",
       ctaSecondary: "Entrar em Contato",
