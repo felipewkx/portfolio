@@ -28,7 +28,7 @@ export default function Hero() {
           {t.hero.eyebrow}
         </span>
 
-        <h1 className="text-gradient-gold mt-6 text-balance font-heading text-4xl font-bold leading-[1.05] tracking-tight pr-4">
+        <h1 className="text-gradient-gold mt-6 text-balance font-heading text-4xl md:text-6xl font-bold leading-[1.05] tracking-tight pr-4">
           {" "}
           {t.hero.titleA} <br /> {t.hero.titleB}{" "}
           <span className="text-gradient-gold pr-2"> {t.hero.titleC} </span>
