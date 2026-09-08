@@ -5,46 +5,44 @@
 @tailwind utilities;
 
 /* ═══════════════════════════════════════════════════════════════════
-   PREMIUM PORTFOLIO DESIGN SYSTEM - REVOLUÇÃO VISUAL
-   Estilo: Cyber-Glass Ultra Profissional (Dark Mode)
-   Foco: Impressionar Recrutadores de Dev de Sistemas
+   PREMIUM PORTFOLIO DESIGN SYSTEM - SOPHISTICATED DARK MODE
+   Style: Dark Gray Foundation + Elegant Beige UI + Neon High-Impact Accents
    ═══════════════════════════════════════════════════════════════════ */
 
 @layer base {
   :root {
     /* ─────────────────────────────────────────────────────────────── Core Colors ─────────────────────────────────────────────────────────────── */
-    --background: 240 25% 4%;               /* Fundo da tela: Deep Space Obsidian (Preto azulado ultra profundo) */
-    --foreground: 210 40% 98%;              /* Texto da tela: Branco Cristal de Alta Legibilidade */
+    --background: 220 15% 10%;              /* Deep Dark Gray Foundation */
+    --foreground: 0 0% 100%;                /* Pure White Body Text for optimal contrast */
     
-    /* REVOLUCIONADO: Cards agora seguem um Glassmorphism escuro de alta classe */
-    --card: 240 22% 8%;                     /* Fundo do card: Dark Slate Premium */
-    --card-foreground: 210 40% 95%;         /* Texto do card: Branco Suave */
+    /* Beige Tones for UI Elements, Cards, and Containers */
+    --card: 35 20% 15%;                     /* Dark Warm Beige/Charcoal Card Base */
+    --card-foreground: 38 30% 92%;          /* Soft Off-White/Light Beige Card Text */
     
-    --popover: 240 22% 9%;                  /* Fundo dos menus flutuantes */
-    --popover-foreground: 210 40% 95%;       /* Texto dos menus flutuantes */
+    --popover: 35 18% 13%;                  /* Dark Beige Popover Surface */
+    --popover-foreground: 38 30% 92%;       /* Soft Light Beige Text */
     
-    /* REVOLUCIONADO: Azul Ciano Elétrico (Representa código limpo e arquitetura de sistemas) */
-    --primary: 190 100% 45%;                /* Ciano Elétrico Neon */
-    --primary-foreground: 240 25% 4%;        /* Contraste perfeito no fundo escuro */
+    /* High-Impact Interactive States & Highlights */
+    --primary: 22 100% 52%;                 /* Electric Neon Orange */
+    --primary-foreground: 0 0% 0%;          /* Pure Black for maximum visual contrast */
     
-    /* REVOLUCIONADO: Violeta Tecnológico (Tons de IA e Engenharia Avançada) */
-    --secondary: 260 85% 60%;               /* Violeta Cibernético */
-    --secondary-foreground: 0 0% 100%;      /* Branco Puro */
+    --secondary: 35 25% 22%;                /* Medium Warm Beige Surface */
+    --secondary-foreground: 38 40% 96%;     /* Lighter Warm Beige Accent Text */
     
-    /* Muted -> Elegância sóbria para textos de suporte e backgrounds secundários */
-    --muted: 240 20% 10%;                   /* Cinza espacial profundo */
-    --muted-foreground: 215 20% 70%;        /* Texto cinza azulado suave */
+    /* Muted Text & Supporting UI */
+    --muted: 35 12% 18%;                    /* Deep Muted Beige/Gray Surface */
+    --muted-foreground: 35 15% 70%;         /* Soft Light Gray-Beige */
     
-    /* REVOLUCIONADO: Verde Matrix Digital (Indica compilação de código de sucesso) */
-    --accent: 145 95% 45%;                  /* Verde Esmeralda Matrix */
-    --accent-foreground: 240 25% 4%;        /* Fundo escuro para contraste */
+    /* High-Impact Status / Badge / Callout Element */
+    --accent: 135 100% 50%;                 /* Vibrant Neon Green */
+    --accent-foreground: 0 0% 0%;           /* Pure Black for maximum contrast */
     
-    --destructive: 0 85% 60%;               /* Vermelho Alerta Refinado */
+    --destructive: 0 85% 60%;               /* Alert Red */
     --destructive-foreground: 0 0% 100%;    
     
-    --border: 240 20% 15%;                  /* Linhas divisórias sutis e elegantes */
-    --input: 240 20% 12%;                   /* Input moderno */
-    --ring: 190 100% 45%;                   /* Foco no Ciano Elétrico */
+    --border: 35 15% 24%;                   /* Subtle Refined Beige-Gray Border */
+    --input: 35 15% 20%;                    /* Input Background */
+    --ring: 22 100% 52%;                    /* Focus Ring: Neon Orange */
 
     /* ─────────────────────────────────────────────────────────────── Layout / Typography ─────────────────────────────────────────────────────────────── */
     --radius: 1rem;
@@ -59,33 +57,32 @@
     --space-3xl: 4rem;
 
     /* ─────────────────────────────────────────────────────────────── Premium Accent Palette ─────────────────────────────────────────────────────────────── */
-    /* REVOLUCIONADO: Paleta de Engenharia de Software de Alto Nível */
-    --indigo: 260 85% 60%;                  /* Violeta Tecnológico */
-    --indigo-soft: 260 85% 60% / 0.12;        
-    --indigo-glow: 260 85% 60% / 0.25;        
+    --indigo: 22 100% 52%;                  /* Mapped to Neon Orange for primary highlights */
+    --indigo-soft: 22 100% 52% / 0.12;        
+    --indigo-glow: 22 100% 52% / 0.25;        
     
-    --emerald: 145 95% 45%;                 /* Verde Esmeralda Matrix */
-    --emerald-soft: 145 95% 45% / 0.12;    
-    --emerald-glow: 145 95% 45% / 0.25;    
+    --emerald: 135 100% 50%;                /* Mapped to Neon Green */
+    --emerald-soft: 135 100% 50% / 0.12;    
+    --emerald-glow: 135 100% 50% / 0.25;    
     
-    --gold: 190 100% 45%;                   /* Vinculado ao Ciano Elétrico para uniformidade */
-    --gold-soft: 190 100% 45% / 0.1;
+    --gold: 40 85% 55%;                     /* Rich Gold Accent */
+    --gold-soft: 40 85% 55% / 0.12;
     
-    --cyan: 195 100% 50%;                   /* Ciano Vivo Hyper-Digital */
-    --cyan-soft: 195 100% 50% / 0.1;
+    --cyan: 38 40% 88%;                     /* Light Warm Beige Text/Accent */
+    --cyan-soft: 38 40% 88% / 0.1;
 
-    /* Surface colors -> Transição premium simulando consoles IDE e sistemas operacionais de ponta */
-    --obsidian: 240 25% 3%;                 /* Abismo Digital */
-    --surface: 240 22% 6%;                  /* Superfície de console */
-    --surface-elevated: 240 20% 10%;        /* Elevação Glassmorphism */
-    --surface-highlight: 240 20% 15%;       /* Destaque sutil de hover */
+    /* Surface colors -> Dark Gray Foundation & Beige UI Tiering */
+    --obsidian: 0 0% 0%;                    /* Pure Black reserved for deep shadows */
+    --surface: 220 12% 13%;                 /* Primary Dark Gray Surface */
+    --surface-elevated: 35 18% 18%;         /* Elevated Beige-Gray Surface */
+    --surface-highlight: 35 22% 25%;        /* Subtle Beige Hover Highlight */
 
-    /* Shadows -> Efeitos Neon Tecnológicos Suaves (Glow de IDE) */
+    /* Shadows -> Pure Black for Depth & Neon Glows */
     --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.7);
     --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.85);
     --shadow-lg: 0 24px 70px rgba(0, 0, 0, 0.95);
-    --shadow-indigo: 0 12px 40px hsl(var(--indigo-glow));    /* Brilho Violeta IA */
-    --shadow-emerald: 0 12px 40px hsl(var(--emerald-glow));   /* Brilho Verde Sucesso */
+    --shadow-indigo: 0 12px 40px hsl(var(--indigo-glow));    /* Neon Orange Glow */
+    --shadow-emerald: 0 12px 40px hsl(var(--emerald-glow));   /* Neon Green Glow */
     
     color-scheme: dark;
   }
@@ -123,9 +120,8 @@
   }
 
   /*
-    MANTIDO 100% INTACTO: A lógica do seu background fixo e perfeito ao dar scroll
-    não foi modificada conforme sua restrição explícita. Apenas atualizamos os gradientes lineares
-    para harmonizar com a nova paleta Cyber-Glass de alta classe para recrutadores.
+    PRESERVED INTACT: Background mechanics, opacity, position, and scroll
+    behavior remain untouched. Only background tint dark grays are updated.
   */
   body::before {
     content: "";
@@ -147,9 +143,9 @@
     background-image:
       linear-gradient(
         180deg,
-        rgba(10, 12, 22, 0.75) 0%,
-        rgba(11, 14, 26, 0.82) 45%,
-        rgba(6, 7, 14, 0.95) 100%
+        rgba(22, 25, 30, 0.85) 0%,
+        rgba(18, 20, 24, 0.90) 45%,
+        rgba(12, 14, 16, 0.98) 100%
       ),
       url("/bg.png");
 
@@ -160,7 +156,7 @@
   }
 
   /*
-    Luzes ambientais sutis de fundo atualizadas para a nova revolução digital
+    Ambient background glow adjusted to beige & subtle neon highlights
   */
   body::after {
     content: "";
@@ -181,23 +177,23 @@
     background:
       radial-gradient(
         circle at 15% 15%,
-        hsl(var(--indigo) / 0.08),
+        hsl(var(--primary) / 0.05),
         transparent 30%
       ),
       radial-gradient(
         circle at 85% 20%,
-        hsl(var(--cyan) / 0.09),
+        hsl(38 30% 70% / 0.04),
         transparent 28%
       ),
       radial-gradient(
         circle at 55% 90%,
-        hsl(var(--emerald) / 0.06),
+        hsl(var(--accent) / 0.04),
         transparent 32%
       );
   }
 
   ::selection {
-    color: hsl(var(--background));
+    color: #000000;
     background: hsl(var(--primary));
   }
 
@@ -222,7 +218,7 @@
   }
 
   p {
-    color: hsl(var(--foreground) / 0.75);
+    color: #ffffff;
   }
 
   a,
@@ -248,7 +244,7 @@
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   PREMIUM GLASS SYSTEM - REVOLUCIONADO PARA DARK/CYBER-GLASS
+   PREMIUM GLASS SYSTEM - BEIGE & DARK GRAY PANELS
    ═══════════════════════════════════════════════════════════════════ */
 
 @layer components {
@@ -256,21 +252,20 @@
     position: relative;
     overflow: hidden;
 
-    /* REVOLUCIONADO: Saiu o visual opaco antigo, entrou o verdadeiro Glassmorphism de Dev de alto nível */
     background:
       linear-gradient(
         135deg,
-        rgba(15, 18, 36, 0.7),
-        rgba(8, 10, 20, 0.45)
+        rgba(42, 38, 34, 0.65),
+        rgba(26, 24, 22, 0.50)
       );
 
     backdrop-filter: blur(20px) saturate(140%);
     -webkit-backdrop-filter: blur(20px) saturate(140%);
 
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(210, 195, 175, 0.12);
 
     box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.05),
+      inset 0 1px 0 rgba(235, 220, 200, 0.08),
       inset 0 0 0 1px rgba(255, 255, 255, 0.01),
       var(--shadow-md);
 
@@ -290,7 +285,7 @@
     background:
       linear-gradient(
         120deg,
-        rgba(255, 255, 255, 0.03),
+        rgba(240, 230, 215, 0.04),
         transparent 30%,
         transparent 70%,
         hsl(var(--primary) / 0.03)
@@ -300,12 +295,12 @@
   }
 
   .glass-panel:hover {
-    border-color: hsl(var(--primary) / 0.4);
+    border-color: hsl(var(--primary) / 0.5);
 
     box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.08),
-      0 20px 55px rgba(0, 0, 0, 0.5),
-      0 0 30px hsl(var(--primary) / 0.15);
+      inset 0 1px 0 rgba(255, 255, 255, 0.12),
+      0 20px 55px rgba(0, 0, 0, 0.85),
+      0 0 30px hsl(var(--primary) / 0.20);
 
     transform: translateY(-2px);
   }
@@ -316,21 +311,21 @@
     background:
       linear-gradient(
         135deg,
-        rgba(10, 12, 22, 0.92),
-        rgba(5, 6, 12, 0.85)
+        rgba(32, 30, 28, 0.92),
+        rgba(20, 18, 16, 0.88)
       );
 
     backdrop-filter: blur(28px) saturate(145%);
     -webkit-backdrop-filter: blur(28px) saturate(145%);
 
-    border: 1px solid rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(210, 195, 175, 0.15);
 
     box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.07),
+      inset 0 1px 0 rgba(235, 220, 200, 0.10),
       var(--shadow-lg);
   }
 
-  /* Elegant gradient border revolucionado com espectro de engenharia (Violeta ao Ciano) */
+  /* Elegant gradient border with beige, neon orange, and gold highlights */
   .gradient-border {
     position: relative;
     isolation: isolate;
@@ -338,68 +333,68 @@
     background:
       linear-gradient(
         135deg,
-        rgba(12, 14, 26, 0.95),
-        rgba(6, 8, 15, 0.9)
+        rgba(30, 28, 26, 0.95),
+        rgba(18, 16, 15, 0.9)
       )
       padding-box,
       linear-gradient(
         135deg,
-        hsl(var(--indigo) / 0.6),
-        hsl(var(--cyan) / 0.3) 50%,
-        hsl(var(--emerald) / 0.6)
+        hsl(var(--primary) / 0.6),
+        hsl(38 35% 70% / 0.4) 50%,
+        hsl(var(--accent) / 0.6)
       )
       border-box;
   }
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   ACCENT UTILITIES - HARMONIZADOS COM A NOVA PALETA
+   ACCENT UTILITIES - BEIGE & NEON HARMONY
    ═══════════════════════════════════════════════════════════════════ */
 
 .gold-border {
-  border: 1px solid hsl(var(--primary) / 0.3);
+  border: 1px solid hsl(var(--gold) / 0.4);
 }
 
 .gold-glow {
   box-shadow:
-    0 0 0 1px hsl(var(--primary) / 0.15),
-    0 10px 36px hsl(var(--primary) / 0.12);
+    0 0 0 1px hsl(var(--gold) / 0.20),
+    0 10px 36px hsl(var(--gold) / 0.15);
 }
 
 .indigo-border {
-  border: 1px solid hsl(var(--indigo) / 0.3);
+  border: 1px solid hsl(var(--primary) / 0.4);
 }
 
 .indigo-glow {
   box-shadow:
-    0 0 0 1px hsl(var(--indigo) / 0.15),
-    0 12px 40px hsl(var(--indigo) / 0.15);
+    0 0 0 1px hsl(var(--primary) / 0.20),
+    0 12px 40px hsl(var(--primary) / 0.18);
 }
 
 .emerald-border {
-  border: 1px solid hsl(var(--emerald) / 0.3);
+  border: 1px solid hsl(var(--accent) / 0.4);
 }
 
 .emerald-glow {
   box-shadow:
-    0 0 0 1px hsl(var(--emerald) / 0.15),
-    0 12px 40px hsl(var(--emerald) / 0.15);
+    0 0 0 1px hsl(var(--accent) / 0.20),
+    0 12px 40px hsl(var(--accent) / 0.18);
 }
 
 /* ═══════════════════════════════════════════════════════════════════
-   PREMIUM TEXT GRADIENT - REVOLUÇÃO INTERATIVA
+   ANIMATED TITLE GRADIENT
+   Smooth transition: White -> Neon Green -> Rich Gold
    ═══════════════════════════════════════════════════════════════════ */
 
 .text-gradient-gold {
-  /* Transição de cores imbatível que grita 'Desenvolvedor Sênior' aos olhos dos recrutadores */
   background:
     linear-gradient(
       110deg,
-      hsl(var(--indigo)) 0%,
-      hsl(var(--cyan)) 35%,
-      #ffffff 50%,
-      hsl(var(--cyan)) 65%,
-      hsl(var(--emerald)) 100%
+      #ffffff 0%,
+      hsl(135 100% 50%) 30%,
+      hsl(40 85% 55%) 50%,
+      hsl(135 100% 50%) 70%,
+      #ffffff 100%
     );
 
   background-size: 220% auto;
@@ -408,7 +403,7 @@
   background-clip: text;
   -webkit-text-fill-color: transparent;
 
-  filter: drop-shadow(0 4px 12px hsl(var(--cyan) / 0.15));
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.6));
 
   animation: premium-gradient 8s ease-in-out infinite;
 }
@@ -497,9 +492,9 @@
     linear-gradient(
       100deg,
       transparent 15%,
-      hsl(var(--indigo) / 0.05) 35%,
-      hsl(var(--cyan) / 0.35) 50%,
-      hsl(var(--emerald) / 0.08) 65%,
+      hsl(var(--primary) / 0.08) 35%,
+      hsl(var(--accent) / 0.35) 50%,
+      hsl(var(--gold) / 0.12) 65%,
       transparent 85%
     );
 
@@ -534,8 +529,8 @@
     overflow: hidden;
 
     box-shadow:
-      0 0 0 1px hsl(var(--primary) / 0.35),
-      0 8px 25px hsl(var(--primary) / 0.15);
+      0 0 0 1px hsl(var(--primary) / 0.45),
+      0 8px 25px hsl(var(--primary) / 0.20);
 
     transition:
       transform 220ms ease,
@@ -550,7 +545,7 @@
     background: linear-gradient(
       110deg,
       transparent 20%,
-      rgba(255, 255, 255, 0.15) 50%,
+      rgba(255, 255, 255, 0.25) 50%,
       transparent 80%
     );
 
@@ -565,8 +560,8 @@
     transform: translateY(-2px);
 
     box-shadow:
-      0 0 0 1px hsl(var(--primary) / 0.55),
-      0 12px 35px hsl(var(--primary) / 0.3);
+      0 0 0 1px hsl(var(--primary) / 0.70),
+      0 12px 35px hsl(var(--primary) / 0.35);
   }
 
   .glow-button:hover::before {
@@ -596,7 +591,7 @@
 }
 
 .resume-item summary:focus-visible {
-  outline: 2px solid hsl(var(--primary) / 0.65);
+  outline: 2px solid hsl(var(--primary) / 0.85);
   outline-offset: 4px;
   border-radius: 0.5rem;
 }
@@ -618,8 +613,8 @@
   background:
     linear-gradient(
       180deg,
-      hsl(var(--indigo) / 0.6),
-      hsl(var(--cyan) / 0.6)
+      hsl(var(--primary) / 0.7),
+      hsl(var(--accent) / 0.7)
     );
 
   border: 2px solid hsl(var(--background));
@@ -630,8 +625,8 @@
   background:
     linear-gradient(
       180deg,
-      hsl(var(--indigo)),
-      hsl(var(--cyan))
+      hsl(var(--primary)),
+      hsl(var(--accent))
     );
 }
 
@@ -639,7 +634,7 @@
 html {
   scrollbar-width: thin;
   scrollbar-color:
-    hsl(var(--cyan) / 0.5)
+    hsl(var(--primary) / 0.6)
     hsl(var(--background));
 }
 
