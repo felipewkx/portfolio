@@ -12,9 +12,9 @@ const translations = {
     },
     hero: {
       eyebrow: "AI · System Development · Audiovisual",
-      titleA: "CREATIVE SPIRIT.",
+      titleA: "Creative Spirit.",
       titleB: "",
-      titleC: "TRUSTED RESULTS.",
+      titleC: "Trusted Results.",
       lead: "Combining Software Development, Artificial Intelligence and Audiovisual to build high-quality digital products.",
       ctaPrimary: "Main Projects",
       ctaSecondary: "Get in Touch",
@@ -73,9 +73,9 @@ const translations = {
     },
     hero: {
       eyebrow: "IA · Desenvolvimento de Sistemas · Audiovisual",
-      titleA: "ESPÍRITO CRIATIVO.",
+      titleA: "Espírito Criativo.",
       titleB: "",
-      titleC: "RESULTADOS CONFIÁVEIS.",
+      titleC: "Resultados Confiáveis.",
       lead: "Combinando Desenvolvimento de Sistemas, Inteligência Artificial e Audiovisual para construir produtos digitais de alta qualidade.",
       ctaPrimary: "Principais Projetos",
       ctaSecondary: "Entrar em Contato",
@@ -86,7 +86,7 @@ const translations = {
     summary: {
       eyebrow: "Felipe Walker",
       title: "Sobre Mim",
-      body: "Movido pela paixão de infância pelo cinema e pela tecnologia, aprendi cedo que arte e técnica caminham juntas. Hoje, aplico essa visão narrativa e analítica no meu trabalho. O resultado é o desenvolvimento de ferramentas tecnológicas personalizadas, eficazes e dinâmicas, com um design estético de alta qualidade.",
+      body: "Movido pela paixão de infância pelo cinema e pela tecnologia, aprendi cedo que a arte e a técnica caminham juntas. Hoje, aplico essa visão narrativa e analítica no meu trabalho. O resultado é o desenvolvimento de ferramentas tecnológicas personalizadas, eficazes e dinâmicas, com um design estético de alta qualidade.",
       point1Title: "IA & Desenvolvimento",
       point1Body:
         "Construção de sistemas escaláveis e de alta performance com IA moderna e arquitetura limpa.",
