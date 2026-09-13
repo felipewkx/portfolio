@@ -60,7 +60,7 @@ export default function Hero() {
               key={s.label}
               className="glass-panel rounded-2xl px-3 py-4 text-center"
             >
-              <div className="text-gradient-gold font-heading text-3xl font-bold pr-2">
+              <div className="text-gradient-gold font-heading text-3xl font-bold inline-block pr-1">
                 {" "}
                 {s.value}{" "}
               </div>
