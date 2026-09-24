@@ -88,6 +88,22 @@ const projects = [
     id: "p6",
     image: "/project-6.png",
     year: "2026",
+    href: "https://felipewkx.github.io/homework-reminder/",
+    en: {
+      title: "Homework Reminder",
+      category: "Productivity App",
+      desc: "Never forget your homework again.",
+    },
+    pt: {
+      title: "Lembrete de Tarefas",
+      category: "App de Produtividade",
+      desc: "Nunca mais esqueça suas tarefas.",
+    },
+  },
+  {
+    id: "p7",
+    image: "/project-7.png",
+    year: "2026",
     href: "https://felipewkx.github.io/mosquito-game/",
     en: {
       title: "Mosquito Game",
@@ -180,9 +196,7 @@ export default function Projects() {
                   href={p.href}
                   target="_blank"
                   rel="noopener noreferrer"
-className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-[hsl(330_75%_50%)] transition-all duration-300 hover:text-[hsl(330_85%_60%)]"
-
-
+                  className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-[hsl(330_75%_50%)] transition-all duration-300 hover:text-[hsl(330_85%_60%)]"
                 >
                   {t.projects.viewLabel}
                   <ArrowUpRight
@@ -201,7 +215,7 @@ className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibol
         <div className="mt-14 flex justify-center">
           <button
             onClick={() => setVisibleCount((prev) => prev + PER_PAGE)}
-className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[hsl(43_77%_60%)] to-[hsl(38_60%_38%)] px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-[hsl(41_68%_49%/0.25)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-[hsl(41_68%_49%/0.35)] active:translate-y-0 active:scale-95"
+            className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[hsl(43_77%_60%)] to-[hsl(38_60%_38%)] px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-[hsl(41_68%_49%/0.25)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-[hsl(41_68%_49%/0.35)] active:translate-y-0 active:scale-95"
           >
             {lang === "pt" ? "Mostrar mais" : "Show more"}
             <ChevronDown
