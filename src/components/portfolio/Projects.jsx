@@ -137,7 +137,7 @@ export default function Projects() {
         transition={{ duration: 0.7 }}
         className="mx-auto max-w-3xl text-center"
       >
-        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(330_75%_50%)]">
+        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(var(--color-pink))]">
           {t.projects.eyebrow}
         </span>
         <h2 className="mt-4 text-balance font-heading text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
@@ -153,17 +153,17 @@ export default function Projects() {
           return (
             <motion.article
               key={p.id}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.6, delay: i * 0.08 }}
-              className="group glass-panel relative flex h-full flex-col overflow-hidden rounded-3xl transition-all duration-500 hover:gold-glow hover:-translate-y-2"
+              transition={{ duration: 0.55, delay: i * 0.08 }}
+              className="card-fade-in group glass-panel relative flex h-full flex-col overflow-hidden rounded-3xl transition-all duration-500 hover:gold-glow hover:-translate-y-2"
             >
               {/* Linha de destaque no topo, revelada no hover */}
-              <span className="pointer-events-none absolute inset-x-8 top-0 z-10 h-px bg-gradient-to-r from-transparent via-[hsl(217_91%_65%)] to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+              <span className="pointer-events-none absolute inset-x-8 top-0 z-10 h-px bg-gradient-to-r from-transparent via-[hsl(var(--color-blue))] to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 
               {/* Imagem em largura total */}
-              <div className="relative m-3 mb-0 overflow-hidden rounded-2xl bg-black/25">
+              <div className="relative m-3 mb-0 overflow-hidden rounded-2xl bg-[var(--color-image-overlay)]">
                 <div className="overflow-hidden">
                   <img
                     src={p.image || "/placeholder.svg"}
@@ -173,17 +173,17 @@ export default function Projects() {
                 </div>
 
                 {/* Velatura suave sobre a imagem para legibilidade */}
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-black/10 to-transparent opacity-70 transition-opacity duration-500 group-hover:opacity-90" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[var(--color-image-overlay-strong)] via-[var(--color-image-overlay-soft)] to-transparent opacity-70 transition-opacity duration-500 group-hover:opacity-90" />
 
                 {/* Badge de ano */}
-                <span className="glass-strong absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-semibold text-foreground transition-colors duration-300 group-hover:border-[hsl(330_75%_50%/0.5)]">
+                <span className="glass-strong absolute right-3 top-3 rounded-full px-3 py-1 text-xs font-semibold text-foreground transition-colors duration-300 group-hover:border-[hsl(var(--color-pink)/0.5)]">
                   {p.year}
                 </span>
               </div>
 
               {/* Conteúdo */}
               <div className="flex flex-1 flex-col px-5 pb-6 pt-4">
-                <span className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[hsl(330_75%_50%)]">
+                <span className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[hsl(var(--color-pink))]">
                   {c.category}
                 </span>
                 <h3 className="mt-2 font-heading text-xl font-bold leading-snug tracking-tight text-foreground">
@@ -196,7 +196,7 @@ export default function Projects() {
                   href={p.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-[hsl(330_75%_50%)] transition-all duration-300 hover:text-[hsl(330_85%_60%)]"
+                  className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-[hsl(var(--color-pink))] transition-all duration-300 hover:text-[hsl(var(--color-pink-bright))]"
                 >
                   {t.projects.viewLabel}
                   <ArrowUpRight
@@ -215,7 +215,7 @@ export default function Projects() {
         <div className="mt-14 flex justify-center">
           <button
             onClick={() => setVisibleCount((prev) => prev + PER_PAGE)}
-            className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[hsl(43_77%_60%)] to-[hsl(38_60%_38%)] px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-[hsl(41_68%_49%/0.25)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-[hsl(41_68%_49%/0.35)] active:translate-y-0 active:scale-95"
+            className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[hsl(var(--color-gold-start))] to-[hsl(var(--color-gold-end))] px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-[hsl(var(--color-gold-button-shadow))] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-[hsl(var(--color-gold-button-shadow-hover))] active:translate-y-0 active:scale-95"
           >
             {lang === "pt" ? "Mostrar mais" : "Show more"}
             <ChevronDown

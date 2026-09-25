@@ -37,16 +37,21 @@ export default function Header() {
         }`}
       >
         <a href="#top" className="flex items-center gap-2.5">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#0A0A0C] via-[#1A1405] to-[#0A0A0C] border border-[#FFD700]/20 shadow-[0_0_15px_rgba(255,215,0,0.15)]">
-  <svg width="0" height="0" className="absolute">
-    <linearGradient id="gold-gradient" x1="0%" y1="100%" x2="0%" y2="0%">
-      <stop offset="0%" stopColor="#B8860B" />
-      <stop offset="100%" stopColor="#FFD700" />
-    </linearGradient>
-  </svg>
-  <Zap className="h-5 w-5" stroke="url(#gold-gradient)" />
-</span>
-
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[var(--color-icon-dark)] via-[var(--color-icon-mid)] to-[var(--color-icon-dark)] border border-[var(--color-icon-border)] shadow-[0_0_15px_var(--color-icon-shadow)]">
+            <svg width="0" height="0" className="absolute">
+              <linearGradient
+                id="gold-gradient"
+                x1="0%"
+                y1="100%"
+                x2="0%"
+                y2="0%"
+              >
+                <stop offset="0%" stopColor="var(--color-gold-dark)" />
+                <stop offset="100%" stopColor="var(--color-gold-bright)" />
+              </linearGradient>
+            </svg>
+            <Zap className="h-5 w-5" stroke="url(#gold-gradient)" />
+          </span>
 
           <span className="font-heading text-lg font-semibold tracking-tight">
             Felipe Walker
@@ -93,7 +98,7 @@ export default function Header() {
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="block rounded-xl px-4 py-3 text-sm font-medium text-foreground transition-colors hover:bg-[hsl(42_60%_92%/0.6)]"
+                className="block rounded-xl px-4 py-3 text-sm font-medium text-foreground transition-colors hover:bg-[hsl(var(--color-menu-hover))]"
               >
                 {l.label}
               </a>

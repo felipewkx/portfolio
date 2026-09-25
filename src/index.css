@@ -12,37 +12,103 @@
 @layer base {
   :root {
     /* ─────────────────────────────────────────────────────────────── Core Colors ─────────────────────────────────────────────────────────────── */
-    --background: 220 15% 10%;              /* Deep Dark Gray Foundation */
-    --foreground: 0 0% 100%;                /* Pure White Body Text for optimal contrast */
-    
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-background-start: rgba(22, 25, 30, 0.85);
+    --color-background-middle: rgba(18, 20, 24, 0.9);
+    --color-background-end: rgba(12, 14, 16, 0.98);
+    --color-glass-start: rgba(42, 38, 34, 0.65);
+    --color-glass-end: rgba(26, 24, 22, 0.5);
+    --color-glass-strong-start: rgba(32, 30, 28, 0.92);
+    --color-glass-strong-end: rgba(20, 18, 16, 0.88);
+    --color-glass-border: rgba(210, 195, 175, 0.12);
+    --color-glass-strong-border: rgba(210, 195, 175, 0.15);
+    --color-glass-highlight: rgba(235, 220, 200, 0.08);
+    --color-glass-strong-highlight: rgba(235, 220, 200, 0.1);
+    --color-white-highlight: rgba(255, 255, 255, 0.12);
+    --color-white-hairline: rgba(255, 255, 255, 0.01);
+    --color-glass-sheen: rgba(240, 230, 215, 0.04);
+    --color-black-shadow: rgba(0, 0, 0, 0.85);
+    --color-black-gradient-start: rgba(30, 28, 26, 0.95);
+    --color-black-gradient-end: rgba(18, 16, 15, 0.9);
+    --color-white-sheen: rgba(255, 255, 255, 0.25);
+    --color-pink: 330 75% 50%;
+    --color-pink-bright: 330 85% 60%;
+    --color-lime: 75 100% 50%;
+    --color-gold-start: 43 77% 60%;
+    --color-gold-end: 38 60% 38%;
+    --color-green-start: 142 60% 40%;
+    --color-green-end: 142 65% 32%;
+    --color-blue: 217 91% 65%;
+    --color-blue-soft: 210 100% 50% / 0.25;
+    --color-blue-deep: 220 90% 35% / 0.15;
+    --color-navy-glow-start: 220 80% 20% / 0.7;
+    --color-navy-glow-end: 240 70% 10% / 0.4;
+    --color-tag-border: #bfdbfe;
+    --color-tag-background: rgba(255, 255, 255, 0.7);
+    --color-tag-text: #2563eb;
+    --color-icon-dark: #0a0a0c;
+    --color-icon-mid: #1a1405;
+    --color-icon-border: rgba(255, 215, 0, 0.2);
+    --color-icon-shadow: rgba(255, 215, 0, 0.15);
+    --color-gold-dark: #b8860b;
+    --color-gold-bright: #ffd700;
+    --color-github-start: #9ca3af;
+    --color-linkedin-start: #0077b5;
+    --color-linkedin-end: #00a0dc;
+    --color-instagram-start: #f9ce34;
+    --color-instagram-middle: #ee2a7b;
+    --color-instagram-end: #6228d7;
+    --color-language-pt-start: 142 71% 45% / 0.3;
+    --color-language-pt-middle: 142 72% 36% / 0.2;
+    --color-language-pt-end: 48 96% 53% / 0.2;
+    --color-language-pt-border: 142 69% 58% / 0.4;
+    --color-language-pt-shadow: rgba(34, 197, 94, 0.25);
+    --color-language-en-start: 0 84% 60% / 0.3;
+    --color-language-en-middle: 271 81% 56% / 0.1;
+    --color-language-en-end: 217 91% 60% / 0.3;
+    --color-language-en-border: 0 86% 70% / 0.4;
+    --color-language-en-shadow: rgba(239, 68, 68, 0.25);
+    --color-menu-hover: 42 60% 92% / 0.6;
+    --color-cta-shadow: 215 100% 45% / 0.15;
+    --color-cta-shadow-hover: 215 100% 45% / 0.25;
+    --color-image-overlay: rgba(0, 0, 0, 0.25);
+    --color-image-overlay-strong: rgba(0, 0, 0, 0.45);
+    --color-image-overlay-soft: rgba(0, 0, 0, 0.1);
+    --color-gold-button-shadow: 41 68% 49% / 0.25;
+    --color-gold-button-shadow-hover: 41 68% 49% / 0.35;
+    --color-summary-icon-shadow: rgba(12, 12, 12, 0.5);
+    --background: 220 15% 10%; /* Deep Dark Gray Foundation */
+    --foreground: 0 0% 100%; /* Pure White Body Text for optimal contrast */
+
     /* Beige Tones for UI Elements, Cards, and Containers */
-    --card: 35 20% 15%;                     /* Dark Warm Beige/Charcoal Card Base */
-    --card-foreground: 38 30% 92%;          /* Soft Off-White/Light Beige Card Text */
-    
-    --popover: 35 18% 13%;                  /* Dark Beige Popover Surface */
-    --popover-foreground: 38 30% 92%;       /* Soft Light Beige Text */
-    
+    --card: 35 20% 15%; /* Dark Warm Beige/Charcoal Card Base */
+    --card-foreground: 38 30% 92%; /* Soft Off-White/Light Beige Card Text */
+
+    --popover: 35 18% 13%; /* Dark Beige Popover Surface */
+    --popover-foreground: 38 30% 92%; /* Soft Light Beige Text */
+
     /* High-Impact Interactive States & Highlights */
-    --primary: 22 100% 52%;                 /* Electric Neon Orange */
-    --primary-foreground: 0 0% 0%;          /* Pure Black for maximum visual contrast */
-    
-    --secondary: 35 25% 22%;                /* Medium Warm Beige Surface */
-    --secondary-foreground: 38 40% 96%;     /* Lighter Warm Beige Accent Text */
-    
+    --primary: 22 100% 52%; /* Electric Neon Orange */
+    --primary-foreground: 0 0% 0%; /* Pure Black for maximum visual contrast */
+
+    --secondary: 35 25% 22%; /* Medium Warm Beige Surface */
+    --secondary-foreground: 38 40% 96%; /* Lighter Warm Beige Accent Text */
+
     /* Muted Text & Supporting UI */
-    --muted: 35 12% 18%;                    /* Deep Muted Beige/Gray Surface */
-    --muted-foreground: 35 15% 70%;         /* Soft Light Gray-Beige */
-    
+    --muted: 35 12% 18%; /* Deep Muted Beige/Gray Surface */
+    --muted-foreground: 35 15% 70%; /* Soft Light Gray-Beige */
+
     /* High-Impact Status / Badge / Callout Element */
-    --accent: 135 100% 50%;                 /* Vibrant Neon Green */
-    --accent-foreground: 0 0% 0%;           /* Pure Black for maximum contrast */
-    
-    --destructive: 0 85% 60%;               /* Alert Red */
-    --destructive-foreground: 0 0% 100%;    
-    
-    --border: 35 15% 24%;                   /* Subtle Refined Beige-Gray Border */
-    --input: 35 15% 20%;                    /* Input Background */
-    --ring: 22 100% 52%;                    /* Focus Ring: Neon Orange */
+    --accent: 135 100% 50%; /* Vibrant Neon Green */
+    --accent-foreground: 0 0% 0%; /* Pure Black for maximum contrast */
+
+    --destructive: 0 85% 60%; /* Alert Red */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 15% 24%; /* Subtle Refined Beige-Gray Border */
+    --input: 35 15% 20%; /* Input Background */
+    --ring: 22 100% 52%; /* Focus Ring: Neon Orange */
 
     /* ─────────────────────────────────────────────────────────────── Layout / Typography ─────────────────────────────────────────────────────────────── */
     --radius: 1rem;
@@ -60,33 +126,33 @@
     --space-3xl: 4rem;
 
     /* ─────────────────────────────────────────────────────────────── Premium Accent Palette ─────────────────────────────────────────────────────────────── */
-    --indigo: 22 100% 52%;                  /* Mapped to Neon Orange for primary highlights */
-    --indigo-soft: 22 100% 52% / 0.12;        
-    --indigo-glow: 22 100% 52% / 0.25;        
-    
-    --emerald: 135 100% 50%;                /* Mapped to Neon Green */
-    --emerald-soft: 135 100% 50% / 0.12;    
-    --emerald-glow: 135 100% 50% / 0.25;    
-    
-    --gold: 40 85% 55%;                     /* Rich Gold Accent */
+    --indigo: 22 100% 52%; /* Mapped to Neon Orange for primary highlights */
+    --indigo-soft: 22 100% 52% / 0.12;
+    --indigo-glow: 22 100% 52% / 0.25;
+
+    --emerald: 135 100% 50%; /* Mapped to Neon Green */
+    --emerald-soft: 135 100% 50% / 0.12;
+    --emerald-glow: 135 100% 50% / 0.25;
+
+    --gold: 40 85% 55%; /* Rich Gold Accent */
     --gold-soft: 40 85% 55% / 0.12;
-    
-    --cyan: 38 40% 88%;                     /* Light Warm Beige Text/Accent */
+
+    --cyan: 38 40% 88%; /* Light Warm Beige Text/Accent */
     --cyan-soft: 38 40% 88% / 0.1;
 
     /* Surface colors -> Dark Gray Foundation & Beige UI Tiering */
-    --obsidian: 0 0% 0%;                    /* Pure Black reserved for deep shadows */
-    --surface: 220 12% 13%;                 /* Primary Dark Gray Surface */
-    --surface-elevated: 35 18% 18%;         /* Elevated Beige-Gray Surface */
-    --surface-highlight: 35 22% 25%;        /* Subtle Beige Hover Highlight */
+    --obsidian: 0 0% 0%; /* Pure Black reserved for deep shadows */
+    --surface: 220 12% 13%; /* Primary Dark Gray Surface */
+    --surface-elevated: 35 18% 18%; /* Elevated Beige-Gray Surface */
+    --surface-highlight: 35 22% 25%; /* Subtle Beige Hover Highlight */
 
     /* Shadows -> Pure Black for Depth & Neon Glows */
     --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.7);
     --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.85);
     --shadow-lg: 0 24px 70px rgba(0, 0, 0, 0.95);
-    --shadow-indigo: 0 12px 40px hsl(var(--indigo-glow));    /* Neon Orange Glow */
-    --shadow-emerald: 0 12px 40px hsl(var(--emerald-glow));   /* Neon Green Glow */
-    
+    --shadow-indigo: 0 12px 40px hsl(var(--indigo-glow)); /* Neon Orange Glow */
+    --shadow-emerald: 0 12px 40px hsl(var(--emerald-glow)); /* Neon Green Glow */
+
     color-scheme: dark;
   }
 }
@@ -133,7 +199,7 @@
     left: 0;
     right: 0;
     height: 100dvh;
-    height: 100vh; 
+    height: 100vh;
     z-index: -1;
     pointer-events: none;
 
@@ -146,9 +212,9 @@
     background-image:
       linear-gradient(
         180deg,
-        rgba(22, 25, 30, 0.85) 0%,
-        rgba(18, 20, 24, 0.90) 45%,
-        rgba(12, 14, 16, 0.98) 100%
+        var(--color-background-start) 0%,
+        var(--color-background-middle) 45%,
+        var(--color-background-end) 100%
       ),
       url("/bg.png");
 
@@ -196,7 +262,7 @@
   }
 
   ::selection {
-    color: #000000;
+    color: var(--color-black);
     background: hsl(var(--primary));
   }
 
@@ -221,7 +287,7 @@
   }
 
   p {
-    color: #ffffff;
+    color: var(--color-white);
   }
 
   a,
@@ -251,25 +317,30 @@
    ═══════════════════════════════════════════════════════════════════ */
 
 @layer components {
+  .card-fade-in {
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    will-change: opacity, transform;
+  }
+
   .glass-panel {
     position: relative;
     overflow: hidden;
 
-    background:
-      linear-gradient(
-        135deg,
-        rgba(42, 38, 34, 0.65),
-        rgba(26, 24, 22, 0.50)
-      );
+    background: linear-gradient(
+      135deg,
+      var(--color-glass-start),
+      var(--color-glass-end)
+    );
 
     backdrop-filter: blur(20px) saturate(140%);
     -webkit-backdrop-filter: blur(20px) saturate(140%);
 
-    border: 1px solid rgba(210, 195, 175, 0.12);
+    border: 1px solid var(--color-glass-border);
 
     box-shadow:
-      inset 0 1px 0 rgba(235, 220, 200, 0.08),
-      inset 0 0 0 1px rgba(255, 255, 255, 0.01),
+      inset 0 1px 0 var(--color-glass-highlight),
+      inset 0 0 0 1px var(--color-white-hairline),
       var(--shadow-md);
 
     transition:
@@ -285,14 +356,13 @@
     inset: 0;
     pointer-events: none;
 
-    background:
-      linear-gradient(
-        120deg,
-        rgba(240, 230, 215, 0.04),
-        transparent 30%,
-        transparent 70%,
-        hsl(var(--primary) / 0.03)
-      );
+    background: linear-gradient(
+      120deg,
+      var(--color-glass-sheen),
+      transparent 30%,
+      transparent 70%,
+      hsl(var(--primary) / 0.03)
+    );
 
     opacity: 0.8;
   }
@@ -301,9 +371,9 @@
     border-color: hsl(var(--primary) / 0.5);
 
     box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.12),
-      0 20px 55px rgba(0, 0, 0, 0.85),
-      0 0 30px hsl(var(--primary) / 0.20);
+      inset 0 1px 0 var(--color-white-highlight),
+      0 20px 55px var(--color-black-shadow),
+      0 0 30px hsl(var(--primary) / 0.2);
 
     transform: translateY(-2px);
   }
@@ -311,20 +381,19 @@
   .glass-strong {
     position: relative;
 
-    background:
-      linear-gradient(
-        135deg,
-        rgba(32, 30, 28, 0.92),
-        rgba(20, 18, 16, 0.88)
-      );
+    background: linear-gradient(
+      135deg,
+      var(--color-glass-strong-start),
+      var(--color-glass-strong-end)
+    );
 
     backdrop-filter: blur(28px) saturate(145%);
     -webkit-backdrop-filter: blur(28px) saturate(145%);
 
-    border: 1px solid rgba(210, 195, 175, 0.15);
+    border: 1px solid var(--color-glass-strong-border);
 
     box-shadow:
-      inset 0 1px 0 rgba(235, 220, 200, 0.10),
+      inset 0 1px 0 var(--color-glass-strong-highlight),
       var(--shadow-lg);
   }
 
@@ -335,18 +404,18 @@
     border: 1px solid transparent;
     background:
       linear-gradient(
-        135deg,
-        rgba(30, 28, 26, 0.95),
-        rgba(18, 16, 15, 0.9)
-      )
-      padding-box,
+          135deg,
+          var(--color-black-gradient-start),
+          var(--color-black-gradient-end)
+        )
+        padding-box,
       linear-gradient(
-        135deg,
-        hsl(var(--primary) / 0.6),
-        hsl(38 35% 70% / 0.4) 50%,
-        hsl(var(--accent) / 0.6)
-      )
-      border-box;
+          135deg,
+          hsl(var(--primary) / 0.6),
+          hsl(38 35% 70% / 0.4) 50%,
+          hsl(var(--accent) / 0.6)
+        )
+        border-box;
   }
 }
 
@@ -360,7 +429,7 @@
 
 .gold-glow {
   box-shadow:
-    0 0 0 1px hsl(var(--gold) / 0.20),
+    0 0 0 1px hsl(var(--gold) / 0.2),
     0 10px 36px hsl(var(--gold) / 0.15);
 }
 
@@ -370,7 +439,7 @@
 
 .indigo-glow {
   box-shadow:
-    0 0 0 1px hsl(var(--primary) / 0.20),
+    0 0 0 1px hsl(var(--primary) / 0.2),
     0 12px 40px hsl(var(--primary) / 0.18);
 }
 
@@ -380,7 +449,7 @@
 
 .emerald-glow {
   box-shadow:
-    0 0 0 1px hsl(var(--accent) / 0.20),
+    0 0 0 1px hsl(var(--accent) / 0.2),
     0 12px 40px hsl(var(--accent) / 0.18);
 }
 
@@ -390,15 +459,14 @@
    ═══════════════════════════════════════════════════════════════════ */
 
 .text-gradient-gold {
-  background:
-    linear-gradient(
-      110deg,
-      #ffffff 0%,
-      hsl(135 100% 50%) 30%,
-      hsl(40 85% 55%) 50%,
-      hsl(135 100% 50%) 70%,
-      #ffffff 100%
-    );
+  background: linear-gradient(
+    110deg,
+    var(--color-white) 0%,
+    hsl(var(--emerald)) 30%,
+    hsl(var(--gold)) 50%,
+    hsl(var(--emerald)) 70%,
+    var(--color-white) 100%
+  );
 
   background-size: 220% auto;
 
@@ -491,15 +559,14 @@
    ═══════════════════════════════════════════════════════════════════ */
 
 .shimmer-line {
-  background:
-    linear-gradient(
-      100deg,
-      transparent 15%,
-      hsl(var(--primary) / 0.08) 35%,
-      hsl(var(--accent) / 0.35) 50%,
-      hsl(var(--gold) / 0.12) 65%,
-      transparent 85%
-    );
+  background: linear-gradient(
+    100deg,
+    transparent 15%,
+    hsl(var(--primary) / 0.08) 35%,
+    hsl(var(--accent) / 0.35) 50%,
+    hsl(var(--gold) / 0.12) 65%,
+    transparent 85%
+  );
 
   background-size: 200% 100%;
   animation: shimmer 5s linear infinite;
@@ -533,7 +600,7 @@
 
     box-shadow:
       0 0 0 1px hsl(var(--primary) / 0.45),
-      0 8px 25px hsl(var(--primary) / 0.20);
+      0 8px 25px hsl(var(--primary) / 0.2);
 
     transition:
       transform 220ms ease,
@@ -548,7 +615,7 @@
     background: linear-gradient(
       110deg,
       transparent 20%,
-      rgba(255, 255, 255, 0.25) 50%,
+      var(--color-white-sheen) 50%,
       transparent 80%
     );
 
@@ -563,7 +630,7 @@
     transform: translateY(-2px);
 
     box-shadow:
-      0 0 0 1px hsl(var(--primary) / 0.70),
+      0 0 0 1px hsl(var(--primary) / 0.7),
       0 12px 35px hsl(var(--primary) / 0.35);
   }
 
@@ -613,32 +680,24 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background:
-    linear-gradient(
-      180deg,
-      hsl(var(--primary) / 0.7),
-      hsl(var(--accent) / 0.7)
-    );
+  background: linear-gradient(
+    180deg,
+    hsl(var(--primary) / 0.7),
+    hsl(var(--accent) / 0.7)
+  );
 
   border: 2px solid hsl(var(--background));
   border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background:
-    linear-gradient(
-      180deg,
-      hsl(var(--primary)),
-      hsl(var(--accent))
-    );
+  background: linear-gradient(180deg, hsl(var(--primary)), hsl(var(--accent)));
 }
 
 /* Firefox */
 html {
   scrollbar-width: thin;
-  scrollbar-color:
-    hsl(var(--primary) / 0.6)
-    hsl(var(--background));
+  scrollbar-color: hsl(var(--primary) / 0.6) hsl(var(--background));
 }
 
 /* ═══════════════════════════════════════════════════════════════════

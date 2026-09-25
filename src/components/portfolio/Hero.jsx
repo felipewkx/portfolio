@@ -23,7 +23,7 @@ export default function Hero() {
         transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         className="flex-1 text-center lg:text-left"
       >
-        <span className="glass-panel inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium tracking-wide text-[hsl(75_100%_50%)]">
+        <span className="glass-panel inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium tracking-wide text-[hsl(var(--color-lime))]">
           <Sparkles size={14} />
           {t.hero.eyebrow}
         </span>
@@ -41,7 +41,7 @@ export default function Hero() {
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
           <a
             href="#work"
-            className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-[hsl(210_100%_50%/0.25)] to-[hsl(220_90%_35%/0.15)] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_8px_28px_hsl(215_100%_45%/0.15)] transition-all duration-300 hover:shadow-[0_12px_36px_hsl(215_100%_45%/0.25)] hover:brightness-105"
+            className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-[hsl(var(--color-blue-soft))] to-[hsl(var(--color-blue-deep))] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_8px_28px_hsl(var(--color-cta-shadow))] transition-all duration-300 hover:shadow-[0_12px_36px_hsl(var(--color-cta-shadow-hover))] hover:brightness-105"
           >
             {t.hero.ctaPrimary}
           </a>
@@ -80,7 +80,7 @@ export default function Hero() {
         className="relative mt-14 flex-1 lg:mt-0"
       >
         <div className="relative mx-auto max-w-sm">
-          <div className="absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-br from-[hsl(220_80%_20%/0.7)] to-[hsl(240_70%_10%/0.4)] blur-2xl animate-soft-glow" />
+          <div className="absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-br from-[hsl(var(--color-navy-glow-start))] to-[hsl(var(--color-navy-glow-end))] blur-2xl animate-soft-glow" />
           <div className="animate-float-slow">
             <div className="glass-strong overflow-hidden rounded-[2rem] p-3 navy-glow">
               <img

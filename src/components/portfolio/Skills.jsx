@@ -96,7 +96,7 @@ export default function Skills() {
         transition={{ duration: 0.7 }}
         className="text-center"
       >
-        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(330_75%_50%)]">
+        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(var(--color-pink))]">
           {t.skills.eyebrow}
         </span>
         <h2 className="mt-4 text-balance font-heading text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
@@ -111,16 +111,18 @@ export default function Skills() {
           return (
             <motion.details
               key={d.id}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.5, delay: i * 0.08 }}
-              className="resume-item glass-panel group overflow-hidden rounded-3xl transition-all duration-300 hover:gold-glow"
+              transition={{ duration: 0.55, delay: i * 0.08 }}
+              className="card-fade-in resume-item glass-panel group overflow-hidden rounded-3xl transition-all duration-300 hover:gold-glow"
             >
               <summary className="flex items-center justify-between gap-4 px-6 py-5 sm:px-8">
                 <div className="flex items-center gap-4">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(43_77%_60%)] to-[hsl(38_60%_38%)]
- font-heading text-sm font-bold text-white">
+                  <span
+                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(var(--color-gold-start))] to-[hsl(var(--color-gold-end))]
+ font-heading text-sm font-bold text-white"
+                  >
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
@@ -132,7 +134,7 @@ export default function Skills() {
                 </div>
                 <ChevronDown
                   size={20}
-                  className="resume-chevron shrink-0 text-[hsl(330_75%_50%/0.5)] transition-transform duration-300"
+                  className="resume-chevron shrink-0 text-[hsl(var(--color-pink)/0.5)] transition-transform duration-300"
                 />
               </summary>
               <div className="px-6 pb-6 pl-[4.75rem] sm:px-8 sm:pl-[5.25rem]">
@@ -144,7 +146,7 @@ export default function Skills() {
                   {c.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-full border border-blue-200 bg-white/70 px-3 py-1 text-xs font-medium text-blue-600"
+                      className="rounded-full border-[var(--color-tag-border)] bg-[var(--color-tag-background)] px-3 py-1 text-xs font-medium text-[var(--color-tag-text)]"
                     >
                       {tag}
                     </span>

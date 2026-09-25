@@ -17,7 +17,7 @@ export default function Contact() {
         transition={{ duration: 0.8 }}
         className="glass-strong relative overflow-hidden rounded-[2.5rem] px-6 py-14 text-center gold-glow sm:px-14 sm:py-20"
       >
-        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(330_75%_50%)]">
+        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(var(--color-pink))]">
           {t.contact.eyebrow}
         </span>
         <h2 className="mx-auto mt-4 max-w-2xl text-balance font-heading text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
@@ -29,7 +29,8 @@ export default function Contact() {
 
         <a
           href="mailto:felipewlk@hotmail.com"
-className="group mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-[hsl(142_60%_40%)] to-[hsl(142_65%_32%)] px-8 py-4 text-sm font-semibold text-white shadow-[0_8px_28px_hsl(142_65%_32%/0.2)] transition-all duration-300 hover:shadow-[0_12px_36px_hsl(142_60%_40%/0.3)] hover:-translate-y-0.5"        >
+          className="group mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-[hsl(var(--color-green-start))] to-[hsl(var(--color-green-end))] px-8 py-4 text-sm font-semibold text-white shadow-[0_8px_28px_hsl(var(--color-green-end)/0.2)] transition-all duration-300 hover:shadow-[0_12px_36px_hsl(var(--color-green-start)/0.3)] hover:-translate-y-0.5"
+        >
           {t.contact.cta}
           <ArrowUpRight
             size={16}
@@ -39,7 +40,7 @@ className="group mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to
 
         <div className="mt-12 grid gap-4 sm:grid-cols-2">
           <div className="glass-panel flex items-center gap-4 rounded-2xl px-6 py-5 text-left">
-<span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(43_77%_60%)] to-[hsl(38_60%_38%)] text-white">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(var(--color-gold-start))] to-[hsl(var(--color-gold-end))] text-white">
               <Mail size={18} />
             </span>
             <div>
@@ -48,14 +49,14 @@ className="group mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to
               </div>
               <a
                 href="mailto:felipewlk@hotmail.com"
-                className="font-medium text-foreground transition-colors hover:text-[hsl(330_75%_50%)]"
+                className="font-medium text-foreground transition-colors hover:text-[hsl(var(--color-pink))]"
               >
                 felipewlk@hotmail.com
               </a>
             </div>
           </div>
           <div className="glass-panel flex items-center gap-4 rounded-2xl px-6 py-5 text-left">
-<span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(43_77%_60%)] to-[hsl(38_60%_38%)] text-white">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[hsl(var(--color-gold-start))] to-[hsl(var(--color-gold-end))] text-white">
               <MapPin size={18} />
             </span>
             <div>

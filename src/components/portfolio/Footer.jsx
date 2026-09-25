@@ -20,8 +20,8 @@ export default function Footer() {
           <svg width="0" height="0" className="absolute">
             <defs>
               <linearGradient id="git-g" x1="0%" y1="100%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="#9ca3af" />
-                <stop offset="100%" stopColor="#ffffff" />
+                <stop offset="0%" stopColor="var(--color-github-start)" />
+                <stop offset="100%" stopColor="var(--color-white)" />
               </linearGradient>
             </defs>
           </svg>
@@ -37,8 +37,8 @@ export default function Footer() {
           <svg width="0" height="0" className="absolute">
             <defs>
               <linearGradient id="lnk-g" x1="0%" y1="100%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="#0077B5" />
-                <stop offset="100%" stopColor="#00A0DC" />
+                <stop offset="0%" stopColor="var(--color-linkedin-start)" />
+                <stop offset="100%" stopColor="var(--color-linkedin-end)" />
               </linearGradient>
             </defs>
           </svg>
@@ -54,9 +54,9 @@ export default function Footer() {
           <svg width="0" height="0" className="absolute">
             <defs>
               <linearGradient id="ins-g" x1="0%" y1="100%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="#f9ce34" />
-                <stop offset="50%" stopColor="#ee2a7b" />
-                <stop offset="100%" stopColor="#6228d7" />
+                <stop offset="0%" stopColor="var(--color-instagram-start)" />
+                <stop offset="50%" stopColor="var(--color-instagram-middle)" />
+                <stop offset="100%" stopColor="var(--color-instagram-end)" />
               </linearGradient>
             </defs>
           </svg>
@@ -74,22 +74,21 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#0A0A0C] via-[#1A1405] to-[#0A0A0C] border border-[#FFD700]/20 shadow-[0_0_15px_rgba(255,215,0,0.15)]">
-  <svg width="0" height="0" className="absolute">
-    <linearGradient
-      id="matrix-g"
-      x1="0%"
-      y1="100%"
-      x2="0%"
-      y2="0%"
-    >
-      <stop offset="0%" stopColor="#B8860B" />
-      <stop offset="100%" stopColor="#FFD700" />
-    </linearGradient>
-  </svg>
-  <Zap className="h-5 w-5" stroke="url(#matrix-g)" />
-</span>
-
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[var(--color-icon-dark)] via-[var(--color-icon-mid)] to-[var(--color-icon-dark)] border border-[var(--color-icon-border)] shadow-[0_0_15px_var(--color-icon-shadow)]">
+                <svg width="0" height="0" className="absolute">
+                  <linearGradient
+                    id="matrix-g"
+                    x1="0%"
+                    y1="100%"
+                    x2="0%"
+                    y2="0%"
+                  >
+                    <stop offset="0%" stopColor="var(--color-gold-dark)" />
+                    <stop offset="100%" stopColor="var(--color-gold-bright)" />
+                  </linearGradient>
+                </svg>
+                <Zap className="h-5 w-5" stroke="url(#matrix-g)" />
+              </span>
 
               <span className="font-heading text-lg font-semibold tracking-tight">
                 Felipe Walker
@@ -101,7 +100,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(330_75%_50%)]">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--color-pink))]">
               {t.footer.nav}
             </h4>
             <ul className="mt-4 flex flex-col gap-2.5">
@@ -119,7 +118,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(330_75%_50%)]">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--color-pink))]">
               {t.footer.social}
             </h4>
             <div className="mt-4 flex flex-col gap-2">
