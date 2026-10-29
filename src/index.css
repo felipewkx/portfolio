@@ -32,83 +32,83 @@
     --color-black-gradient-start: rgba(30, 28, 26, 0.95);
     --color-black-gradient-end: rgba(18, 16, 15, 0.9);
     --color-white-sheen: rgba(255, 255, 255, 0.25);
-    --color-pink: 330 75% 50%;
-    --color-pink-bright: 330 85% 60%;
-    --color-lime: 75 100% 50%;
-    --color-gold-start: 43 77% 60%;
-    --color-gold-end: 38 60% 38%;
-    --color-green-start: 142 60% 40%;
-    --color-green-end: 142 65% 32%;
-    --color-blue: 217 91% 65%;
-    --color-blue-soft: 210 100% 50% / 0.25;
-    --color-blue-deep: 220 90% 35% / 0.15;
-    --color-navy-glow-start: 220 80% 20% / 0.7;
-    --color-navy-glow-end: 240 70% 10% / 0.4;
-    --color-tag-border: #bfdbfe;
+    --color-pink: 350 100% 88%;
+    --color-pink-bright: 350 100% 93%;
+    --color-lime: 197 71% 73%;
+    --color-gold-start: 197 71% 73%;
+    --color-gold-end: 197 60% 50%;
+    --color-green-start: 0 0% 90%;
+    --color-green-end: 0 0% 80%;
+    --color-blue: 197 71% 73%;
+    --color-blue-soft: 197 71% 73% / 0.25;
+    --color-blue-deep: 197 71% 50% / 0.15;
+    --color-navy-glow-start: 197 50% 20% / 0.7;
+    --color-navy-glow-end: 197 40% 10% / 0.4;
+    --color-tag-border: #bae6fd;
     --color-tag-background: rgba(255, 255, 255, 0.7);
-    --color-tag-text: #2563eb;
+    --color-tag-text: #0284c7;
     --color-icon-dark: #0a0a0c;
-    --color-icon-mid: #1a1405;
-    --color-icon-border: rgba(255, 215, 0, 0.2);
-    --color-icon-shadow: rgba(255, 215, 0, 0.15);
-    --color-gold-dark: #b8860b;
-    --color-gold-bright: #ffd700;
+    --color-icon-mid: #141a1f;
+    --color-icon-border: rgba(135, 206, 235, 0.2);
+    --color-icon-shadow: rgba(135, 206, 235, 0.15);
+    --color-gold-dark: #0284c7;
+    --color-gold-bright: #87ceeb;
     --color-github-start: #9ca3af;
     --color-linkedin-start: #0077b5;
     --color-linkedin-end: #00a0dc;
-    --color-instagram-start: #f9ce34;
-    --color-instagram-middle: #ee2a7b;
-    --color-instagram-end: #6228d7;
-    --color-language-pt-start: 142 71% 45% / 0.3;
-    --color-language-pt-middle: 142 72% 36% / 0.2;
-    --color-language-pt-end: 48 96% 53% / 0.2;
-    --color-language-pt-border: 142 69% 58% / 0.4;
-    --color-language-pt-shadow: rgba(34, 197, 94, 0.25);
-    --color-language-en-start: 0 84% 60% / 0.3;
-    --color-language-en-middle: 271 81% 56% / 0.1;
-    --color-language-en-end: 217 91% 60% / 0.3;
-    --color-language-en-border: 0 86% 70% / 0.4;
-    --color-language-en-shadow: rgba(239, 68, 68, 0.25);
-    --color-menu-hover: 42 60% 92% / 0.6;
-    --color-cta-shadow: 215 100% 45% / 0.15;
-    --color-cta-shadow-hover: 215 100% 45% / 0.25;
+    --color-instagram-start: #f4c2c2;
+    --color-instagram-middle: #e5e4e2;
+    --color-instagram-end: #87ceeb;
+    --color-language-pt-start: 197 71% 73% / 0.3;
+    --color-language-pt-middle: 197 71% 63% / 0.2;
+    --color-language-pt-end: 350 100% 88% / 0.2;
+    --color-language-pt-border: 197 71% 73% / 0.4;
+    --color-language-pt-shadow: rgba(135, 206, 235, 0.25);
+    --color-language-en-start: 350 100% 88% / 0.3;
+    --color-language-en-middle: 0 0% 90% / 0.1;
+    --color-language-en-end: 197 71% 73% / 0.3;
+    --color-language-en-border: 350 100% 88% / 0.4;
+    --color-language-en-shadow: rgba(244, 194, 194, 0.25);
+    --color-menu-hover: 197 71% 95% / 0.6;
+    --color-cta-shadow: 197 71% 73% / 0.15;
+    --color-cta-shadow-hover: 197 71% 73% / 0.25;
     --color-image-overlay: rgba(0, 0, 0, 0.25);
     --color-image-overlay-strong: rgba(0, 0, 0, 0.45);
     --color-image-overlay-soft: rgba(0, 0, 0, 0.1);
-    --color-gold-button-shadow: 41 68% 49% / 0.25;
-    --color-gold-button-shadow-hover: 41 68% 49% / 0.35;
+    --color-gold-button-shadow: 197 71% 73% / 0.25;
+    --color-gold-button-shadow-hover: 197 71% 73% / 0.35;
     --color-summary-icon-shadow: rgba(12, 12, 12, 0.5);
     --background: 220 15% 10%; /* Deep Dark Gray Foundation */
     --foreground: 0 0% 100%; /* Pure White Body Text for optimal contrast */
 
     /* Beige Tones for UI Elements, Cards, and Containers */
-    --card: 35 20% 15%; /* Dark Warm Beige/Charcoal Card Base */
-    --card-foreground: 38 30% 92%; /* Soft Off-White/Light Beige Card Text */
+    --card: 0 0% 15%; /* Dark Warm Platinum/Charcoal Card Base */
+    --card-foreground: 0 0% 95%; /* Soft Off-White/Light Platinum Card Text */
 
-    --popover: 35 18% 13%; /* Dark Beige Popover Surface */
-    --popover-foreground: 38 30% 92%; /* Soft Light Beige Text */
+    --popover: 0 0% 13%; /* Dark Platinum Popover Surface */
+    --popover-foreground: 0 0% 95%; /* Soft Light Platinum Text */
 
     /* High-Impact Interactive States & Highlights */
-    --primary: 22 100% 52%; /* Electric Neon Orange */
+    --primary: 197 71% 73%; /* Sky Blue */
     --primary-foreground: 0 0% 0%; /* Pure Black for maximum visual contrast */
 
-    --secondary: 35 25% 22%; /* Medium Warm Beige Surface */
-    --secondary-foreground: 38 40% 96%; /* Lighter Warm Beige Accent Text */
+    --secondary: 0 0% 22%; /* Medium Warm Platinum Surface */
+    --secondary-foreground: 0 0% 96%; /* Lighter Warm Platinum Accent Text */
 
     /* Muted Text & Supporting UI */
-    --muted: 35 12% 18%; /* Deep Muted Beige/Gray Surface */
-    --muted-foreground: 35 15% 70%; /* Soft Light Gray-Beige */
+    --muted: 0 0% 18%; /* Deep Muted Platinum/Gray Surface */
+    --muted-foreground: 0 0% 70%; /* Soft Light Gray-Platinum */
 
     /* High-Impact Status / Badge / Callout Element */
-    --accent: 135 100% 50%; /* Vibrant Neon Green */
+    --accent: 350 100% 88%; /* Baby Pink */
     --accent-foreground: 0 0% 0%; /* Pure Black for maximum contrast */
 
     --destructive: 0 85% 60%; /* Alert Red */
     --destructive-foreground: 0 0% 100%;
 
-    --border: 35 15% 24%; /* Subtle Refined Beige-Gray Border */
-    --input: 35 15% 20%; /* Input Background */
-    --ring: 22 100% 52%; /* Focus Ring: Neon Orange */
+    --border: 0 0% 24%; /* Subtle Refined Platinum-Gray Border */
+    --input: 0 0% 20%; /* Input Background */
+    --ring: 197 71% 73%; /* Focus Ring: Sky Blue */
 
     /* ─────────────────────────────────────────────────────────────── Layout / Typography ─────────────────────────────────────────────────────────────── */
     --radius: 1rem;
@@ -126,32 +126,32 @@
     --space-3xl: 4rem;
 
     /* ─────────────────────────────────────────────────────────────── Premium Accent Palette ─────────────────────────────────────────────────────────────── */
-    --indigo: 22 100% 52%; /* Mapped to Neon Orange for primary highlights */
-    --indigo-soft: 22 100% 52% / 0.12;
-    --indigo-glow: 22 100% 52% / 0.25;
+    --indigo: 197 71% 73%; /* Mapped to Sky Blue for primary highlights */
+    --indigo-soft: 197 71% 73% / 0.12;
+    --indigo-glow: 197 71% 73% / 0.25;
 
-    --emerald: 135 100% 50%; /* Mapped to Neon Green */
-    --emerald-soft: 135 100% 50% / 0.12;
-    --emerald-glow: 135 100% 50% / 0.25;
+    --emerald: 350 100% 88%; /* Mapped to Baby Pink */
+    --emerald-soft: 350 100% 88% / 0.12;
+    --emerald-glow: 350 100% 88% / 0.25;
 
-    --gold: 40 85% 55%; /* Rich Gold Accent */
-    --gold-soft: 40 85% 55% / 0.12;
+    --gold: 0 0% 90%; /* Platinum Accent */
+    --gold-soft: 0 0% 90% / 0.12;
 
-    --cyan: 38 40% 88%; /* Light Warm Beige Text/Accent */
-    --cyan-soft: 38 40% 88% / 0.1;
+    --cyan: 0 0% 88%; /* Light Platinum Text/Accent */
+    --cyan-soft: 0 0% 88% / 0.1;
 
     /* Surface colors -> Dark Gray Foundation & Beige UI Tiering */
     --obsidian: 0 0% 0%; /* Pure Black reserved for deep shadows */
     --surface: 220 12% 13%; /* Primary Dark Gray Surface */
-    --surface-elevated: 35 18% 18%; /* Elevated Beige-Gray Surface */
-    --surface-highlight: 35 22% 25%; /* Subtle Beige Hover Highlight */
+    --surface-elevated: 0 0% 18%; /* Elevated Platinum-Gray Surface */
+    --surface-highlight: 0 0% 25%; /* Subtle Platinum Hover Highlight */
 
     /* Shadows -> Pure Black for Depth & Neon Glows */
     --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.7);
     --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.85);
     --shadow-lg: 0 24px 70px rgba(0, 0, 0, 0.95);
-    --shadow-indigo: 0 12px 40px hsl(var(--indigo-glow)); /* Neon Orange Glow */
-    --shadow-emerald: 0 12px 40px hsl(var(--emerald-glow)); /* Neon Green Glow */
+    --shadow-indigo: 0 12px 40px hsl(var(--indigo-glow)); /* Sky Blue Glow */
+    --shadow-emerald: 0 12px 40px hsl(var(--emerald-glow)); /* Baby Pink Glow */
 
     color-scheme: dark;
   }
@@ -249,11 +249,7 @@
         hsl(var(--primary) / 0.05),
         transparent 30%
       ),
-      radial-gradient(
-        circle at 85% 20%,
-        hsl(38 30% 70% / 0.04),
-        transparent 28%
-      ),
+      radial-gradient(circle at 85% 20%, hsl(0 0% 90% / 0.04), transparent 28%),
       radial-gradient(
         circle at 55% 90%,
         hsl(var(--accent) / 0.04),
@@ -412,7 +408,7 @@
       linear-gradient(
           135deg,
           hsl(var(--primary) / 0.6),
-          hsl(38 35% 70% / 0.4) 50%,
+          hsl(0 0% 90% / 0.4) 50%,
           hsl(var(--accent) / 0.6)
         )
         border-box;

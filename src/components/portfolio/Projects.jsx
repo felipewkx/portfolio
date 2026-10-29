@@ -84,38 +84,6 @@ const projects = [
       desc: "Gere resultados.",
     },
   },
-  {
-    id: "p6",
-    image: "/project-6.png",
-    year: "2026",
-    href: "https://felipewkx.github.io/homework-reminder/",
-    en: {
-      title: "Homework Reminder",
-      category: "Productivity App",
-      desc: "Never forget your homework again.",
-    },
-    pt: {
-      title: "Lembrete de Tarefas",
-      category: "App de Produtividade",
-      desc: "Nunca mais esqueça suas tarefas.",
-    },
-  },
-  {
-    id: "p7",
-    image: "/project-7.png",
-    year: "2026",
-    href: "https://felipewkx.github.io/mosquito-game/",
-    en: {
-      title: "Mosquito Game",
-      category: "Clicking Game",
-      desc: "Play hunting mosquitoes.",
-    },
-    pt: {
-      title: "Jogo do Mosquito",
-      category: "Jogo de Clicar",
-      desc: "Jogue caçando mosquitos.",
-    },
-  },
 ];
 
 export default function Projects() {
