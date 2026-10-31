@@ -29,7 +29,7 @@ export default function Contact() {
 
         <a
           href="mailto:felipewlk@hotmail.com"
-          className="group mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-[hsl(var(--color-green-start))] to-[hsl(var(--color-green-end))] px-8 py-4 text-sm font-semibold text-white shadow-[0_8px_28px_hsl(var(--color-green-end)/0.2)] transition-all duration-300 hover:shadow-[0_12px_36px_hsl(var(--color-green-start)/0.3)] hover:-translate-y-0.5"
+          className="group mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-green-500 to-green-600 px-8 py-4 text-sm font-semibold text-white shadow-[0_8px_28px_rgba(22,163,74,0.2)] transition-all duration-300 hover:shadow-[0_12px_36px_rgba(34,197,94,0.3)] hover:-translate-y-0.5"
         >
           {t.contact.cta}
           <ArrowUpRight
