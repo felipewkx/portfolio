@@ -1,28 +1,25 @@
 import { motion } from "framer-motion";
 import { Code2, Palette, Target } from "lucide-react";
-import { useI18n } from "@/lib/i18n";
 
 export default function Summary() {
-  const { t } = useI18n();
-
   const points = [
     {
       id: "ai-systems",
       icon: Code2,
-      title: t.summary.point1Title,
-      body: t.summary.point1Body,
+      title: "AI & System Development",
+      body: "Building scalable, high-performance systems powered by modern AI and clean architecture.",
     },
     {
       id: "ux-audiovisual",
       icon: Palette,
-      title: t.summary.point2Title,
-      body: t.summary.point2Body,
+      title: "UX/UI & Audiovisual",
+      body: "An audiovisual background driving refined visuals, motion and engaging interfaces.",
     },
     {
       id: "vibe-coding",
       icon: Target,
-      title: t.summary.point3Title,
-      body: t.summary.point3Body,
+      title: "Vibe Coding",
+      body: "Rapidly turning ideas into working products with AI-assisted, iterative development.",
     },
   ];
 
@@ -39,13 +36,13 @@ export default function Summary() {
         className="mx-auto max-w-3xl text-center"
       >
         <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(var(--color-pink))]">
-          {t.summary.eyebrow}
+          Felipe Walker
         </span>
         <h2 className="mt-4 text-balance font-heading text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
-          {t.summary.title}
+          About Me
         </h2>
         <p className="mt-6 text-pretty text-lg leading-relaxed text-muted-foreground">
-          {t.summary.body}
+          Driven by a childhood passion for cinema and technology, I learned early on that art and technique go hand in hand. Today, I apply this narrative and analytical perspective to my work. The result is the development of effective, dynamic, and customized technological tools featuring high-quality aesthetic design.
         </p>
       </motion.div>
 

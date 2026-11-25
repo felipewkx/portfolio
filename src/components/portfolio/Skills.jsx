@@ -1,89 +1,43 @@
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
-import { useI18n } from "@/lib/i18n";
 
 const disciplines = [
   {
     id: "ai",
-    en: {
-      title: "Programming",
-      summary:
-        "Future-proof technology engineered for maximum speed and infinite scale.",
-      tags: ["React", "Next.js", "JavaScript", "Node.js", "APIs"],
-    },
-    pt: {
-      title: "Programação",
-      summary:
-        "Tecnologia preparada para o futuro, projetada para velocidade máxima e escalabilidade infinita.",
-      tags: ["React", "Next.js", "JavaScript", "Node.js", "APIs"],
-    },
+    title: "Programming",
+    summary:
+      "Future-proof technology engineered for maximum speed and infinite scale.",
+    tags: ["React", "Next.js", "JavaScript", "Node.js", "APIs"],
   },
   {
     id: "systems",
-    en: {
-      title: "Interactive Design",
-      summary:
-        "Bringing film-grade motion and striking aesthetics together to shape captivating digital experiences.",
-      tags: ["Motion", "Video", "Editing", "Storytelling", "Visual Design"],
-    },
-    pt: {
-      title: "Design Interativo",
-      summary:
-        "Unindo movimento com qualidade cinematográfica e uma estética marcante para criar experiências digitais cativantes.",
-      tags: ["Animação", "Vídeo", "Edição", "Narrativa", "Design Visual"],
-    },
+    title: "Interactive Design",
+    summary:
+      "Bringing film-grade motion and striking aesthetics together to shape captivating digital experiences.",
+    tags: ["Motion", "Video", "Editing", "Storytelling", "Visual Design"],
   },
   {
     id: "design",
-    en: {
-      title: "AI-Driven",
-      summary:
-        "AI-powered engineering built to transform raw concepts into market-ready software.",
-      tags: ["Neural Networks", "LLMs", "Automation", "AI Models", "Database"],
-    },
-    pt: {
-      title: "Impulsionado por IA",
-      summary:
-        "Engenharia impulsionada por IA, desenvolvida para transformar conceitos brutos em software pronto para o mercado.",
-      tags: [
-        "Redes Neurais",
-        "LLMs",
-        "Automação",
-        "Modelos de I.A",
-        "Banco de Dados",
-      ],
-    },
+    title: "AI-Driven",
+    summary:
+      "AI-powered engineering built to transform raw concepts into market-ready software.",
+    tags: ["Neural Networks", "LLMs", "Automation", "AI Models", "Database"],
   },
   {
     id: "audiovisual",
-    en: {
-      title: "Unlimited Curiosity",
-      summary: "A creative eye for every detail!",
-      tags: [
-        "Writing",
-        "Exploration",
-        "Creativity",
-        "Innovation",
-        "Artistic Direction",
-      ],
-    },
-    pt: {
-      title: "Curiosidade Ilimitada",
-      summary: "Um olhar criativo para cada detalhe!",
-      tags: [
-        "Escrita",
-        "Exploração",
-        "Criatividade",
-        "Inovação",
-        "Direção Artística",
-      ],
-    },
+    title: "Unlimited Curiosity",
+    summary: "A creative eye for every detail!",
+    tags: [
+      "Writing",
+      "Exploration",
+      "Creativity",
+      "Innovation",
+      "Artistic Direction",
+    ],
   },
 ];
 
 export default function Skills() {
-  const { t, lang } = useI18n();
-
   return (
     <section
       id="expertise"
@@ -97,17 +51,18 @@ export default function Skills() {
         className="text-center"
       >
         <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(var(--color-pink))]">
-          {t.skills.eyebrow}
+          Skills & Expertise
         </span>
         <h2 className="mt-4 text-balance font-heading text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
-          {t.skills.title}
+          Professional Summary
         </h2>
-        <p className="mt-4 text-muted-foreground">{t.skills.subtitle}</p>
+        <p className="mt-4 text-muted-foreground">
+          I work globally as an audiovisual producer, multimedia manager, and programmer. My focus is using artificial intelligence to build engaging projects. I specialize in front-end development and UX/UI design to turn ideas into easy-to-use digital products. Backed by my studies in audiovisual production, AI, and systems development, I blend creative design with technical skill to deliver smart, complete solutions.
+        </p>
       </motion.div>
 
       <div className="mt-12 flex flex-col gap-4">
         {disciplines.map((d, i) => {
-          const c = d[lang];
           return (
             <motion.details
               key={d.id}
@@ -127,9 +82,9 @@ export default function Skills() {
                   </span>
                   <div>
                     <h3 className="font-heading text-xl font-semibold leading-tight">
-                      {c.title}
+                      {d.title}
                     </h3>
-                    <p className="text-sm text-muted-foreground">{c.summary}</p>
+                    <p className="text-sm text-muted-foreground">{d.summary}</p>
                   </div>
                 </div>
                 <ChevronDown
@@ -139,11 +94,9 @@ export default function Skills() {
               </summary>
               <div className="px-6 pb-6 pl-[4.75rem] sm:px-8 sm:pl-[5.25rem]">
                 <div className="mb-4 h-px shimmer-line" />
-                <p className="text-pretty leading-relaxed text-muted-foreground">
-                  {c.body}
-                </p>
+                <p className="text-pretty leading-relaxed text-muted-foreground"></p>
                 <div className="mt-4 flex flex-wrap gap-2">
-                  {c.tags.map((tag) => (
+                  {d.tags.map((tag) => (
                     <span
                       key={tag}
                       className="rounded-full border-[var(--color-tag-border)] bg-[var(--color-tag-background)] px-3 py-1 text-xs font-medium text-[var(--color-tag-text)]"

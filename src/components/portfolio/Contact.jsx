@@ -1,10 +1,7 @@
 import { motion } from "framer-motion";
 import { Mail, MapPin, ArrowUpRight } from "lucide-react";
-import { useI18n } from "@/lib/i18n";
 
 export default function Contact() {
-  const { t } = useI18n();
-
   return (
     <section
       id="contact"
@@ -18,20 +15,20 @@ export default function Contact() {
         className="glass-strong relative overflow-hidden rounded-[2.5rem] px-6 py-14 text-center gold-glow sm:px-14 sm:py-20"
       >
         <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[hsl(var(--color-pink))]">
-          {t.contact.eyebrow}
+          Let's Talk
         </span>
         <h2 className="mx-auto mt-4 max-w-2xl text-balance font-heading text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
-          {t.contact.title}
+          Contact
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-pretty leading-relaxed text-muted-foreground">
-          {t.contact.body}
+          Available for select projects and collaborations. Reach out and let's create something memorable together.
         </p>
 
         <a
           href="mailto:felipewlk@hotmail.com"
           className="group mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-green-500 to-green-600 px-8 py-4 text-sm font-semibold text-white shadow-[0_8px_28px_rgba(22,163,74,0.2)] transition-all duration-300 hover:shadow-[0_12px_36px_rgba(34,197,94,0.3)] hover:-translate-y-0.5"
         >
-          {t.contact.cta}
+          Send a message
           <ArrowUpRight
             size={16}
             className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
@@ -45,7 +42,7 @@ export default function Contact() {
             </span>
             <div>
               <div className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                {t.contact.email}
+                Email
               </div>
               <a
                 href="mailto:felipewlk@hotmail.com"
@@ -61,10 +58,10 @@ export default function Contact() {
             </span>
             <div>
               <div className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                {t.contact.location}
+                Location
               </div>
               <div className="font-medium text-foreground">
-                {t.contact.locationValue}
+                Brazil · Remote
               </div>
             </div>
           </div>

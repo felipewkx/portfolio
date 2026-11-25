@@ -1,12 +1,9 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
-import { useI18n } from "@/lib/i18n";
-import LanguageSwitcher from "@/components/portfolio/LanguageSwitcher";
 import { Zap } from "lucide-react";
 
 export default function Header() {
-  const { t } = useI18n();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -18,10 +15,10 @@ export default function Header() {
   }, []);
 
   const links = [
-    { href: "#about", label: t.nav.summary },
-    { href: "#expertise", label: t.nav.skills },
-    { href: "#work", label: t.nav.projects },
-    { href: "#contact", label: t.nav.contact },
+    { href: "#about", label: "About" },
+    { href: "#expertise", label: "Expertise" },
+    { href: "#work", label: "Work" },
+    { href: "#contact", label: "Contact" },
   ];
 
   return (
@@ -70,18 +67,15 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
-          <LanguageSwitcher />
-          <button
-            type="button"
-            onClick={() => setOpen((v) => !v)}
-            aria-label="Toggle menu"
-            aria-expanded={open}
-            className="glass-panel flex h-9 w-9 items-center justify-center rounded-full text-foreground md:hidden"
-          >
-            {open ? <X size={18} /> : <Menu size={18} />}
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={() => setOpen((v) => !v)}
+          aria-label="Toggle menu"
+          aria-expanded={open}
+          className="glass-panel flex h-9 w-9 items-center justify-center rounded-full text-foreground md:hidden"
+        >
+          {open ? <X size={18} /> : <Menu size={18} />}
+        </button>
       </div>
 
       <AnimatePresence>

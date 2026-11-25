@@ -1,14 +1,11 @@
 import { motion } from "framer-motion";
 import { Sparkles } from "lucide-react";
-import { useI18n } from "@/lib/i18n";
 
 export default function Hero() {
-  const { t } = useI18n();
-
   const stats = [
-    { value: "5+", label: t.hero.stat1 },
-    { value: "10+", label: t.hero.stat2 },
-    { value: "100%", label: t.hero.stat3 },
+    { value: "5+", label: "Degrees & Certifications" },
+    { value: "10+", label: "Years of Experience" },
+    { value: "100%", label: "Satisfied Clients" },
   ];
 
   return (
@@ -25,17 +22,17 @@ export default function Hero() {
       >
         <span className="glass-panel inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium tracking-wide text-[hsl(var(--color-lime))]">
           <Sparkles size={14} />
-          {t.hero.eyebrow}
+          AI · System Development · Audiovisual
         </span>
 
         <h1 className="text-gradient-gold mt-6 text-balance font-heading text-4xl md:text-5xl font-bold leading-[1.05] tracking-tight pr-4">
           {" "}
-          {t.hero.titleA} <br /> {t.hero.titleB}{" "}
-          <span className="text-gradient-gold pr-2"> {t.hero.titleC} </span>
+          Creative Spirit. <br />{" "}
+          <span className="text-gradient-gold pr-2"> Trusted Results. </span>
         </h1>
 
         <p className="mx-auto mt-6 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg lg:mx-0">
-          {t.hero.lead}
+          Combining Software Development, Artificial Intelligence and Audiovisual to build high-quality digital products.
         </p>
 
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
@@ -43,14 +40,14 @@ export default function Hero() {
             href="#work"
             className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-br from-[hsl(var(--color-blue-soft))] to-[hsl(var(--color-blue-deep))] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_8px_28px_hsl(var(--color-cta-shadow))] transition-all duration-300 hover:shadow-[0_12px_36px_hsl(var(--color-cta-shadow-hover))] hover:brightness-105"
           >
-            {t.hero.ctaPrimary}
+            Main Projects
           </a>
 
           <a
             href="#contact"
             className="glass-panel inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-foreground transition-all duration-300 hover:gold-glow"
           >
-            {t.hero.ctaSecondary}
+            Get in Touch
           </a>
         </div>
 

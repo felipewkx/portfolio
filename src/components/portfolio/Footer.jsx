@@ -1,16 +1,14 @@
 import { Github, Linkedin, Instagram } from "lucide-react";
-import { useI18n } from "@/lib/i18n";
 import { Zap } from "lucide-react";
 
 export default function Footer() {
-  const { t } = useI18n();
   const year = new Date().getFullYear();
 
   const navLinks = [
-    { href: "#about", label: t.nav.summary },
-    { href: "#expertise", label: t.nav.skills },
-    { href: "#work", label: t.nav.projects },
-    { href: "#contact", label: t.nav.contact },
+    { href: "#about", label: "About" },
+    { href: "#expertise", label: "Expertise" },
+    { href: "#work", label: "Work" },
+    { href: "#contact", label: "Contact" },
   ];
 
   const socials = [
@@ -95,13 +93,13 @@ export default function Footer() {
               </span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
-              {t.footer.tagline}
+              Creative Spirit. Trusted Results.
             </p>
           </div>
 
           <div>
             <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--color-pink))]">
-              {t.footer.nav}
+              Navigation
             </h4>
             <ul className="mt-4 flex flex-col gap-2.5">
               {navLinks.map((l) => (
@@ -119,7 +117,7 @@ export default function Footer() {
 
           <div>
             <h4 className="text-xs font-semibold uppercase tracking-wider text-[hsl(var(--color-pink))]">
-              {t.footer.social}
+              Connect
             </h4>
             <div className="mt-4 flex flex-col gap-2">
               {socials.map((s) => {
@@ -149,7 +147,7 @@ export default function Footer() {
         <div className="mt-10 h-px w-full block shimmer-line" />
         <div className="mt-6 flex flex-col items-center justify-between gap-2 text-xs text-muted-foreground sm:flex-row">
           <span>
-            © {year} - {t.footer.rights}
+            © {year} - All rights reserved.
           </span>
           <span className="font-heading italic"></span>
         </div>
