@@ -5,7 +5,7 @@ import { ArrowUpRight, ChevronDown } from "lucide-react";
 const projects = [
   {
     id: "p1",
-    image: "/project-1.png",
+    image: "project-1.png",
     year: "2026",
     href: "https://orioncoldres.com.br/",
     title: "Orion Coldres",
@@ -15,7 +15,7 @@ const projects = [
   },
   {
     id: "p2",
-    image: "/project-2.png",
+    image: "project-2.png",
     year: "2026",
     href: "https://psicoferwalker.vercel.app/",
     title: "Psychologist Fernanda",
@@ -25,7 +25,7 @@ const projects = [
   },
   {
     id: "p3",
-    image: "/project-3.png",
+    image: "project-3.png",
     year: "2026",
     href: "https://felipewkx.github.io/poke-trunfo/",
     title: "PokeTrumps",
@@ -35,7 +35,7 @@ const projects = [
   },
   {
     id: "p4",
-    image: "/project-4.png",
+    image: "project-4.png",
     year: "2026",
     href: "https://felipewkx.github.io/blockbuster-hub/",
     title: "Blockbuster Hub",
@@ -45,7 +45,7 @@ const projects = [
   },
   {
     id: "p5",
-    image: "/project-5.png",
+    image: "project-5.png",
     year: "2026",
     href: "https://felipewkx.github.io/world-cup-2026/",
     title: "World Cup 2026 Simulator",
@@ -148,7 +148,7 @@ export default function Projects() {
                   <div className="relative m-3 mb-0 overflow-hidden rounded-2xl bg-[var(--color-image-overlay)]">
                     <div className="overflow-hidden">
                       <img
-                        src={p.image || "/placeholder.svg"}
+                        src={`${import.meta.env.BASE_URL}${p.image || "placeholder.svg"}`}
                         alt={`${p.title} — ${p.category}`}
                         className="aspect-[4/3] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
                       />

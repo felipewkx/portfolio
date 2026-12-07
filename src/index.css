@@ -206,7 +206,7 @@
         var(--color-background-middle) 45%,
         var(--color-background-end) 100%
       ),
-      url("/bg.png");
+      var(--background-image-url);
 
     background-size: cover;
     background-position: center;

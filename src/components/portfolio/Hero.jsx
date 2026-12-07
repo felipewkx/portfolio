@@ -81,7 +81,7 @@ export default function Hero() {
           <div className="animate-float-slow">
             <div className="glass-strong overflow-hidden rounded-[2rem] p-3 navy-glow">
               <img
-                src="/hero-portrait.png"
+                src={`${import.meta.env.BASE_URL}hero-portrait.png`}
                 alt="Portrait of Felipe Walker"
                 className="h-auto w-full rounded-[1.4rem] object-cover"
               />
